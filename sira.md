@@ -2,6 +2,7 @@
 En üstteki boş kutu sıradaki belgeseldir. Kullanıcı istediği zaman ekleyebilir.
 
 - [ ] Kedi (ev kedisi; insan karakter olabilir)
+- [ ] Sifonafor (Hamza istedi; koloni hayvanı, örn. Portekiz savaş gemisi / dev sifonafor)
 - [ ] Köpek (insan karakter olabilir)
 - [ ] Ahtapot
 - [ ] Fil
