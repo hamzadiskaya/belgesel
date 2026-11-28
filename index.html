@@ -47,6 +47,7 @@ flam:`<path d="M0,150 Q160,140 320,150 V190 H0Z" fill="#7fc3e3"/><g transform="t
 bocek:`<rect y="130" width="320" height="60" fill="#c9a27a"/><g transform="translate(160,110)"><path d="M-80,0 C-80,-30 70,-34 90,0 C70,26 -80,30 -80,0Z" fill="#b8c2cc" stroke="${K}" stroke-width="5"/>${[-50,-20,10,40].map(x=>`<path d="M${x},-24 Q${x+6},0 ${x},24" fill="none" stroke="#8a96a3" stroke-width="4"/>`).join('')}<path d="M88,-4 Q120,-30 140,-24 M88,4 Q120,30 140,24" fill="none" stroke="${K}" stroke-width="4" stroke-linecap="round"/><path d="M-80,-4 L-130,-20 M-80,0 L-134,0 M-80,4 L-130,20" stroke="${K}" stroke-width="4" stroke-linecap="round"/><circle cx="74" cy="-8" r="4" fill="${K}"/></g>`
 };
 const L=[
+// YENI-KART
 {t:'Dev Panda',u:'panda/?v=3',c:'#b8f08a',b:'#d6ecef',a:'panda',new:1},
 {t:'İmparator Penguen',u:'penguen/?v=3',c:'#7fd4ff',b:'#16203d',a:'peng'},
 {t:'Deniz Kaplumbağası',u:'kaplumbaga/?v=3',c:'#9be08a',b:'#24476e',a:'kap'},
@@ -54,6 +55,6 @@ const L=[
 {t:'Deniz Samuru',u:'samur/?v=3',c:'#8fd3ff',b:'#bfe6f5',a:'samur'},
 {t:'Flamingo',u:'flamingo/?v=3',c:'#ff9ec4',b:'#fff3d6',a:'flam'},
 {t:'Gümüş Böceği',u:'bocek/?v=3',c:'#c9b8ff',b:'#f4e6cf',a:'bocek'}];
-document.getElementById('g').innerHTML=L.map(x=>`<a class="c w" href="${x.u}" style="--c:${x.c};--b:${x.b}">${x.new?'<span class="new">YENİ</span>':''}<svg viewBox="0 0 320 190" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${A[x.a]}</svg><div class="n"><b>Sen Bir ${x.t}</b><span class="p"><svg viewBox="0 0 24 24" width="24" height="24" style="height:24px;background:none"><path d="M8 5 L19 12 L8 19Z" fill="#111"/></svg></span></div></a>`).join('');
+document.getElementById('g').innerHTML=L.map(x=>`<a class="c w" href="${x.u}" style="--c:${x.c};--b:${x.b}">${x.new?'<span class="new">YENİ</span>':''}${x.img?`<img src="${x.img}" alt="" style="width:100%;height:190px;object-fit:cover;display:block;background:var(--b)">`:`<svg viewBox="0 0 320 190" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${A[x.a]}</svg>`}<div class="n"><b>Sen Bir ${x.t}</b><span class="p"><svg viewBox="0 0 24 24" width="24" height="24" style="height:24px;background:none"><path d="M8 5 L19 12 L8 19Z" fill="#111"/></svg></span></div></a>`).join('');
 }
 </script></body></html>
