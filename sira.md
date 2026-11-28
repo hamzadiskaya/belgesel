@@ -5,8 +5,8 @@ En üstteki boş kutu sıradaki belgeseldir. Kullanıcı istediği zaman ekleyeb
 - [ ] Sifonafor (Hamza istedi; koloni hayvanı, örn. Portekiz savaş gemisi / dev sifonafor)
 - [ ] Sincap (Hamza istedi)
 - [ ] Bal porsuğu (Hamza istedi)
+- [ ] Ahtapot (Hamza istedi)
 - [ ] Köpek (insan karakter olabilir)
-- [ ] Ahtapot
 - [ ] Fil
 - [ ] Bal arısı
 - [ ] Çita
