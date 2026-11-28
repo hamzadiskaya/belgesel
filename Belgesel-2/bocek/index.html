@@ -1,0 +1,300 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body><a href="../" style="position:fixed;top:10px;left:10px;z-index:99;font:800 18px/1 'Baloo 2',system-ui,sans-serif;background:#ffd34d;color:#111;border:4px solid #111;border-radius:14px;padding:10px 14px;text-decoration:none;box-shadow:0 4px 0 #111">← Belgeseller</a><div style="height:58px"></div>
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Belgeseller"><meta name="theme-color" content="#ffe9a8"><link rel="apple-touch-icon" href="../icon-180.png"><title>Sen Bir Gümüş Böceği</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700&family=Nunito:wght@400;600;700&display=swap">
+<style>
+/* Layout: tek sütun oynatıcı — 16:9 sahne, altında seviye çipi, anlatım metni ve büyük kontroller */
+:root{
+  --bg:#eaf2f5; --panel:#ffffff; --fg:#17232b; --muted:#5a6b76; --line:#cfdde3;
+  --accent:#2f6f8c; --accent-fg:#ffffff; --chip:#ffd34d; --chip-fg:#3b2a00;
+  --display:"Baloo 2","Nunito",system-ui,sans-serif; --body:"Nunito",system-ui,sans-serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#10181d; --panel:#18232a; --fg:#e6eef2; --muted:#9db0bb; --line:#2a3a44;
+  --accent:#6fb3d2; --accent-fg:#0c171d; --chip:#ffd34d; --chip-fg:#3b2a00; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#10181d; --panel:#18232a; --fg:#e6eef2; --muted:#9db0bb; --line:#2a3a44;
+  --accent:#6fb3d2; --accent-fg:#0c171d; --chip:#ffd34d; --chip-fg:#3b2a00; color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font-family:var(--body);font-size:16px;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:20px 32px}
+.wrap{max-width:980px;margin:0 auto;display:flex;flex-direction:column;gap:14px}
+.stage{width:100%;aspect-ratio:16/9;max-width:100%;border-radius:18px;overflow:hidden;border:3px solid #111;background:#20242b}
+.stage svg{display:block;width:100%;height:100%}
+.meta{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.chip{background:var(--chip);color:var(--chip-fg);font-family:var(--display);font-weight:700;font-size:18px;padding:4px 14px;border-radius:999px;border:2px solid #111;letter-spacing:.02em}
+.count{color:var(--muted);font-variant-numeric:tabular-nums;font-weight:600}
+.text{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px 20px;font-size:19px;line-height:1.6;min-height:5.5em;text-wrap:pretty}
+.controls{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+button{font-family:var(--display);font-weight:700;font-size:18px;border-radius:12px;border:2px solid var(--line);background:var(--panel);color:var(--fg);padding:10px 18px;cursor:pointer;min-height:48px}
+button:hover{border-color:var(--accent)}
+button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+button.main{background:var(--accent);color:var(--accent-fg);border-color:var(--accent);min-width:150px}
+button.on{border-color:var(--accent);color:var(--accent)}
+.spacer{flex:1}
+.dots{display:flex;flex-wrap:wrap;gap:6px}
+.dot{width:26px;height:26px;min-height:0;padding:0;border-radius:8px;font-size:12px;font-family:var(--body);font-weight:700;color:var(--muted)}
+.dot.cur{background:var(--chip);color:var(--chip-fg);border-color:#111}
+.note{color:var(--muted);font-size:14px;line-height:1.5}
+/* sahne animasyonları */
+.ant{transform-box:fill-box;transform-origin:0% 90%;animation:ant 1s ease-in-out infinite alternate}
+@keyframes ant{from{transform:rotate(-7deg)}to{transform:rotate(7deg)}}
+.tail{transform-box:fill-box;transform-origin:100% 50%;animation:tail .8s ease-in-out infinite alternate}
+@keyframes tail{from{transform:rotate(-5deg)}to{transform:rotate(5deg)}}
+.bob{animation:bob 2.4s ease-in-out infinite}@keyframes bob{50%{transform:translateX(-10px)}}
+.eye{transform-box:fill-box;transform-origin:center;animation:blink 4s infinite}
+@keyframes blink{0%,94%,100%{transform:scaleY(1)}97%{transform:scaleY(.1)}}
+.wink{transform-box:fill-box;transform-origin:center;animation:blink2 2.2s 1.5s infinite}
+@keyframes blink2{0%,70%,100%{transform:scaleY(1)}80%,88%{transform:scaleY(.08)}}
+.pop{transform-box:fill-box;transform-origin:center;animation:pop .55s cubic-bezier(.3,1.6,.5,1) both}
+@keyframes pop{from{transform:scale(0);opacity:0}to{transform:scale(1);opacity:1}}
+.dropin{animation:dropin .7s cubic-bezier(.3,1.4,.5,1) both}@keyframes dropin{from{transform:translateY(-700px)}to{transform:none}}
+.fall{animation:fall 2.4s ease-in infinite}
+@keyframes fall{0%{transform:translateY(0);opacity:0}10%{opacity:1}85%{opacity:1}100%{transform:translateY(480px);opacity:0}}
+.shake{transform-box:fill-box;transform-origin:50% 100%;animation:shake 1s ease-in-out infinite}
+@keyframes shake{0%,100%{transform:rotate(0)}25%{transform:rotate(-6deg)}75%{transform:rotate(6deg)}}
+.march{animation:march 1s linear infinite}@keyframes march{to{stroke-dashoffset:-64}}
+.awayL{animation:awayL 1.1s ease-in 1.3s both}@keyframes awayL{to{transform:translateX(1100px)}}
+.awayR{animation:awayR 1.1s ease-in 1s both}@keyframes awayR{to{transform:translateX(1400px)}}
+.intoGap{animation:intoGap 3.5s ease-in-out .6s both}
+@keyframes intoGap{0%{transform:none;opacity:1}75%{transform:translateX(900px);opacity:1}100%{transform:translateX(1300px);opacity:0}}
+.slideR{animation:slideR 3s ease-in-out .6s both}@keyframes slideR{from{transform:translateX(-200px)}to{transform:translateX(90px)}}
+.fadein{animation:fadein 2.5s ease 1.2s both}@keyframes fadein{from{opacity:0}to{opacity:1}}
+.lighton{animation:lighton .4s ease 1s both}@keyframes lighton{from{opacity:.85}to{opacity:0}}
+.squeeze{transform-box:fill-box;transform-origin:center;animation:sq 1s ease-in-out infinite}@keyframes sq{50%{transform:scale(1.07,.9)}}
+.look{transform-box:fill-box;transform-origin:center;animation:look 2.4s steps(1) infinite}@keyframes look{50%{transform:scaleX(-1)}}
+.bounce{transform-box:fill-box;transform-origin:50% 100%;animation:bounce .8s ease-in-out infinite alternate}@keyframes bounce{to{transform:translateY(-22px) scale(1.08)}}
+.tw{transform-box:fill-box;transform-origin:center;animation:tw 1.4s ease-in-out infinite}@keyframes tw{0%,100%{transform:scale(.2);opacity:0}50%{transform:scale(1);opacity:1}}
+.legs{transform-box:fill-box;transform-origin:50% 0%;animation:legs .25s ease-in-out infinite alternate}@keyframes legs{from{transform:rotate(-12deg)}to{transform:rotate(12deg)}}
+.wave{transform-box:fill-box;transform-origin:center;animation:wave .35s ease-in-out infinite alternate}@keyframes wave{from{transform:rotate(-5deg)}to{transform:rotate(5deg)}}
+.enter{animation:enter 2.6s ease-out .6s both}@keyframes enter{from{transform:translateX(700px)}to{transform:none}}
+.flyp{animation:flyp 2.2s ease-in infinite}@keyframes flyp{0%{transform:translate(0,0) rotate(0);opacity:0}15%{opacity:1}100%{transform:translate(260px,-420px) rotate(40deg);opacity:0}}
+.scat{animation:scat 1.1s ease-out .8s both}@keyframes scat{to{transform:translate(var(--dx),var(--dy));opacity:0}}
+.streak{animation:streak .5s ease-in-out infinite alternate}@keyframes streak{from{opacity:.3;transform:translateX(0)}to{opacity:1;transform:translateX(-18px)}}
+.strain{animation:strain .5s ease-in-out infinite alternate}@keyframes strain{from{opacity:.2}to{opacity:1}}
+.crackopen{transform-box:fill-box;transform-origin:50% 100%;animation:crk .6s ease-out .8s both}@keyframes crk{from{transform:translate(0,40px) rotate(0)}to{transform:translate(40px,-50px) rotate(35deg)}}
+@media (prefers-reduced-motion: reduce){.stage *{animation-duration:.01s!important;animation-iteration-count:1!important}}
+@media (max-width:560px){.text{font-size:17px}button{font-size:16px;padding:8px 12px}}
+.spd{display:inline-flex;gap:4px}.spd button{min-width:56px;padding:10px 10px}
+</style>
+
+<div class="wrap">
+  <div class="stage" id="stage" aria-live="polite"></div>
+  <div class="meta">
+    <span class="chip" id="level">Giriş</span>
+    <span class="count" id="count">1 / 24</span>
+  </div>
+  <div class="text" id="text"></div>
+  <div class="controls">
+    <button id="prev" aria-label="Önceki sahne">◀ Önceki</button>
+    <button id="play" class="main">▶ Oynat</button>
+    <button id="next" aria-label="Sonraki sahne">Sonraki ▶</button>
+    <span class="spacer"></span>
+    <span class="spd" role="group" aria-label="Oynatma hızı"><button data-r="1" class="on">1x</button><button data-r="1.5">1.5x</button><button data-r="2">2x</button></span>
+    <button id="voice" class="on" aria-pressed="true">Ses: açık</button>
+  </div>
+  <div class="dots" id="dots"></div>
+  <p class="note">Bütün sahneler Ryan’ın sesiyle oynuyor; her sahne kendi sesi bitince bir sonrakine geçer. Toplam süre yaklaşık 4 buçuk dakika. Kaldığınız sahne hatırlanır.</p>
+</div>
+
+<style>
+.ringx{transform-box:fill-box;transform-origin:center;animation:rg 1.8s ease-out infinite}@keyframes rg{from{transform:scale(.4);opacity:1}to{transform:scale(3.2);opacity:0}}
+.wv{transform-box:fill-box;transform-origin:0% 100%;animation:wvv .5s ease-in-out infinite alternate}@keyframes wvv{from{transform:rotate(-14deg)}to{transform:rotate(14deg)}}
+</style>
+<script>
+const K='#111';
+function bug(x,y,s,o={}){
+  const c=o.white?['#eef2f5','#ffffff','#b8c2cc']:['#b8c3ce','#dbe2e9','#7f8b98'];
+  const sx=o.flip?-s:s, e=o.eye||'open';
+  let eye='',mouth='<path d="M64,10 Q73,16 82,10" fill="none" stroke="#111" stroke-width="3" stroke-linecap="round"/>';
+  if(e==='open'||e==='wink') eye=`<g class="${e==='wink'?'wink':'eye'}"><circle cx="72" cy="-8" r="15" fill="#fff" stroke="#111" stroke-width="3.5"/><circle cx="76" cy="-8" r="7.5" fill="#111"/><circle cx="78.5" cy="-11" r="2.6" fill="#fff"/></g>`;
+  if(e==='scared'){eye=`<circle cx="72" cy="-8" r="17" fill="#fff" stroke="#111" stroke-width="3.5"/><circle cx="74" cy="-8" r="4" fill="#111"/><path d="M56,-32 Q70,-42 86,-33" fill="none" stroke="#111" stroke-width="3.5" stroke-linecap="round"/>`;mouth='<ellipse cx="80" cy="13" rx="5" ry="6.5" fill="#111"/>';}
+  if(e==='happy'){eye='<path d="M59,-6 Q72,-22 85,-6" fill="none" stroke="#111" stroke-width="4" stroke-linecap="round"/>';mouth='<path d="M62,8 Q73,20 84,8" fill="none" stroke="#111" stroke-width="3.5" stroke-linecap="round"/>';}
+  return `<g transform="translate(${x},${y}) scale(${sx},${s})"><g class="${o.cls||'bob'}">
+  <g stroke="#111" stroke-width="4.5" stroke-linecap="round" fill="none"><path d="M70,20 L81,40"/><path d="M55,22 L59,42"/><path d="M27,24 L23,44"/><path d="M13,24 L5,43"/><path d="M-17,20 L-29,38"/><path d="M-33,18 L-47,34"/></g>
+  <g class="tail" stroke="#111" stroke-width="4" stroke-linecap="round" fill="none"><path d="M-93,-3 Q-133,-18 -171,-26"/><path d="M-95,0 Q-139,0 -181,3"/><path d="M-93,4 Q-133,20 -169,31"/></g>
+  <path d="M97,0 C97,-19 77,-28 47,-27 L-63,-15 C-83,-12 -95,-6 -97,0 C-95,6 -83,12 -63,15 L47,27 C77,28 97,19 97,0 Z" fill="${c[0]}" stroke="#111" stroke-width="4.5" stroke-linejoin="round"/>
+  <path d="M45,-22 C68,-22 82,-16 86,-8 L-55,-6 C-65,-10 -55,-15 -35,-17 Z" fill="${c[1]}"/>
+  <g stroke="${c[2]}" stroke-width="3" fill="none" stroke-linecap="round"><path d="M33,-24 Q27,0 33,25"/><path d="M7,-21 Q1,0 7,22"/><path d="M-19,-18 Q-24,0 -19,19"/><path d="M-43,-16 Q-47,0 -43,16"/><path d="M-67,-13 Q-70,0 -67,13"/></g>
+  ${eye}${mouth}
+  <g class="ant" stroke="#111" stroke-width="4" stroke-linecap="round" fill="none"><path d="M93,-12 Q135,-50 190,-64"/><path d="M95,-4 Q143,-22 201,-18"/></g>
+  </g></g>`;
+}
+function ghost(x,y,s,k){const c=k?'#4f6673':'#8aa0ad',w=k?7:3;return `<g transform="translate(${x},${y}) scale(${s})" opacity="${k?1:.75}"><g stroke="${c}" stroke-width="${w}" stroke-linecap="round" fill="none" stroke-dasharray="6 6"><path d="M-93,-3 Q-133,-18 -171,-26"/><path d="M-95,0 Q-139,0 -181,3"/><path d="M-93,4 Q-133,20 -169,31"/><path d="M93,-12 Q135,-50 190,-64"/><path d="M95,-4 Q143,-22 201,-18"/></g><path d="M97,0 C97,-19 77,-28 47,-27 L-63,-15 C-83,-12 -95,-6 -97,0 C-95,6 -83,12 -63,15 L47,27 C77,28 97,19 97,0 Z" fill="rgba(255,255,255,${k?.85:.45})" stroke="${c}" stroke-width="${k?8:4}" stroke-dasharray="${k?'16 10':'10 7'}"/></g>`;}
+const tiles=()=>{let g='<rect width="1280" height="720" fill="#e3f1f5"/><g stroke="#b9d3dc" stroke-width="7">';for(let x=160;x<1280;x+=160)g+=`<line x1="${x}" y1="0" x2="${x}" y2="720"/>`;for(let y=180;y<720;y+=180)g+=`<line x1="0" y1="${y}" x2="1280" y2="${y}"/>`;return g+'</g>';};
+const dark=()=>{let g='<rect width="1280" height="720" fill="#20242b"/><g fill="#2e343d">';for(let i=0;i<40;i++)g+=`<circle cx="${(i*263)%1280}" cy="${(i*149)%720}" r="${3+(i%3)}"/>`;return g+'</g>';};
+const crack=()=>'<polygon points="380,560 470,470 560,500 640,430 760,470 860,430 930,520 900,610 760,585 640,625 520,595 400,625" fill="#262a31" stroke="#111" stroke-width="6" stroke-linejoin="round"/>';
+const egg=(x,y,s,cls='')=>`<g transform="translate(${x},${y}) scale(${s})"><g class="${cls}"><ellipse rx="52" ry="66" fill="#f7f7f3" stroke="#111" stroke-width="6"/><ellipse cx="-16" cy="-24" rx="10" ry="16" fill="#fff"/></g></g>`;
+const drop=x=>`<g class="fall"><path d="M${x},40 C${x-10},58 ${x-15},68 ${x-15},76 C${x-15},86 ${x-8},92 ${x},92 C${x+8},92 ${x+15},86 ${x+15},76 C${x+15},68 ${x+10},58 ${x},40 Z" fill="#7cc7e8" stroke="#111" stroke-width="4"/><ellipse cx="${x-5}" cy="76" rx="4" ry="7" fill="#fff"/></g>`;
+function card(t,x,y,size=54,d=0,cls='pop'){const w=t.length*size*.6+56,h=size*1.7;return `<g transform="translate(${x},${y})"><g class="${cls}" style="animation-delay:${d}s"><rect x="${-w/2}" y="${-h/2}" width="${w}" height="${h}" rx="16" fill="#fffdf8" stroke="#111" stroke-width="6"/><text y="${size*.36}" text-anchor="middle" font-family="Baloo 2,Nunito,sans-serif" font-weight="700" font-size="${size}" fill="#111">${t}</text></g></g>`;}
+const heart=(x,y,s)=>`<g transform="translate(${x},${y}) scale(${s})"><g class="bounce"><path d="M0,30 C-60,-10 -40,-62 0,-30 C40,-62 60,-10 0,30Z" fill="#e04f5f" stroke="#111" stroke-width="4"/></g></g>`;
+const spark=(x,y,s,d)=>`<g transform="translate(${x},${y}) scale(${s})"><g class="tw" style="animation-delay:${d}s"><path d="M0,-22 L6,-6 L22,0 L6,6 L0,22 L-6,6 L-22,0 L-6,-6Z" fill="#fff" stroke="#111" stroke-width="3"/></g></g>`;
+const streaks=(x,y)=>{let g='';for(let i=0;i<4;i++)g+=`<line class="streak" style="animation-delay:${i*.1}s" x1="${x+i*14}" y1="${y-36+i*24}" x2="${x+110+i*14}" y2="${y-36+i*24}" stroke="#7f8b98" stroke-width="7" stroke-linecap="round"/>`;return g;};
+function spider(x,y,s){let legs='';[[-1,1],[1,1]].forEach(([d])=>{for(let i=0;i<4;i++){const a=-30+i*20;legs+=`<path d="M0,0 Q${d*60},${a-30} ${d*95},${a+25}" fill="none" stroke="#111" stroke-width="6" stroke-linecap="round"/>`;}});
+  return `<g transform="translate(${x},${y}) scale(${s})"><g class="bounce">${legs}<circle cy="-38" r="40" fill="#3b3346" stroke="#111" stroke-width="5"/><circle cy="10" r="26" fill="#4a4157" stroke="#111" stroke-width="5"/><circle cx="-10" cy="10" r="7" fill="#fff"/><circle cx="10" cy="10" r="7" fill="#fff"/><circle cx="-9" cy="12" r="3" fill="#111"/><circle cx="11" cy="12" r="3" fill="#111"/></g></g>`;}
+function centipede(x,y,s){let g='';for(let i=8;i>=0;i--){const cx=i*46;g+=`<g class="legs" style="animation-delay:${i%2*.12}s"><path d="M${cx},10 L${cx-12},48 M${cx},10 L${cx+12},48" stroke="#111" stroke-width="5" stroke-linecap="round"/></g><circle cx="${cx}" cy="0" r="30" fill="#b5653a" stroke="#111" stroke-width="5"/>`;}
+  g+='<circle cx="-14" cy="-6" r="9" fill="#fff" stroke="#111" stroke-width="3"/><circle cx="-16" cy="-6" r="4" fill="#111"/><path d="M-22,-24 Q-60,-70 -110,-80 M-20,-20 Q-70,-40 -120,-30" fill="none" stroke="#111" stroke-width="5" stroke-linecap="round"/>';
+  return `<g transform="translate(${x},${y}) scale(${s})"><g class="enter">${g}</g></g>`;}
+function web(){let g='<g stroke="#9fb6c0" stroke-width="3" fill="none">';[0,20,40,60,80].forEach(a=>{const r=a*Math.PI/180;g+=`<line x1="0" y1="0" x2="${Math.cos(r)*420}" y2="${Math.sin(r)*420}"/>`;});[120,200,280,360].forEach(R=>{let p='';[0,20,40,60,80].forEach((a,i)=>{const r=a*Math.PI/180;p+=(i?'L':'M')+(Math.cos(r)*R).toFixed(0)+','+(Math.sin(r)*R).toFixed(0);});g+=`<path d="${p}"/>`;});return g+'</g>';}
+function dino(x,y,s){return `<g transform="translate(${x},${y}) scale(${-s},${s})"><g class="bob">
+<path d="M-140,0 Q-260,10 -330,-40" stroke="#111" stroke-width="62" stroke-linecap="round" fill="none"/><path d="M-140,0 Q-260,10 -330,-40" stroke="#8cc25b" stroke-width="50" stroke-linecap="round" fill="none"/>
+${[-100,-40,40,100].map(lx=>`<rect x="${lx-22}" y="30" width="44" height="110" rx="12" fill="#7bb04c" stroke="#111" stroke-width="6"/>`).join('')}
+<ellipse rx="160" ry="88" fill="#8cc25b" stroke="#111" stroke-width="6"/><circle cx="-40" cy="-30" r="14" fill="#7bb04c"/><circle cx="20" cy="-50" r="10" fill="#7bb04c"/><circle cx="60" cy="-10" r="12" fill="#7bb04c"/>
+<path d="M100,-40 Q170,-200 250,-230" stroke="#111" stroke-width="62" stroke-linecap="round" fill="none"/><path d="M100,-40 Q170,-200 250,-230" stroke="#8cc25b" stroke-width="50" stroke-linecap="round" fill="none"/>
+<ellipse cx="270" cy="-236" rx="52" ry="34" fill="#8cc25b" stroke="#111" stroke-width="6"/><circle cx="282" cy="-248" r="15" fill="#fff" stroke="#111" stroke-width="4"/><circle cx="286" cy="-248" r="5" fill="#111"/><ellipse cx="302" cy="-222" rx="6" ry="8" fill="#111"/>
+</g></g>`;}
+function lvlBadge(t,first){return `<g transform="translate(40,34)"><g class="${first?'pop':''}"><rect width="${t.length*17+40}" height="56" rx="28" fill="#ffd34d" stroke="#111" stroke-width="5"/><text x="${(t.length*17+40)/2}" y="38" text-anchor="middle" font-family="Baloo 2,Nunito,sans-serif" font-weight="700" font-size="30" fill="#111">${t}</text></g></g>`;}
+function mapBg(){return `<rect width="1280" height="720" fill="#bfe3f0"/><rect y="600" width="1280" height="120" fill="#a5c77a"/>
+<polygon points="300,250 640,70 980,250" fill="#d9674e" stroke="#111" stroke-width="6" stroke-linejoin="round"/>
+<rect x="330" y="250" width="620" height="420" fill="#f3e6cf" stroke="#111" stroke-width="6"/><rect x="330" y="560" width="620" height="110" fill="#8d7f72" stroke="#111" stroke-width="6"/>
+<line x1="640" y1="250" x2="640" y2="560" stroke="#111" stroke-width="6"/>
+${[['BANYO',485,300],['MUTFAK',795,300],['BODRUM',640,610]].map(([t,x,y])=>`<text x="${x}" y="${y}" text-anchor="middle" font-family="Baloo 2,Nunito,sans-serif" font-weight="700" font-size="38" fill="#111">${t}</text>`).join('')}
+<rect x="380" y="430" width="150" height="80" rx="30" fill="#fff" stroke="#111" stroke-width="5"/><rect x="740" y="420" width="140" height="140" fill="#c99a6b" stroke="#111" stroke-width="5"/><line x1="810" y1="420" x2="810" y2="560" stroke="#111" stroke-width="4"/>`;}
+function bookBg(){let lines='';for(let i=0;i<8;i++){lines+=`<line x1="270" y1="${230+i*42}" x2="590" y2="${230+i*42}" stroke="#c8ced3" stroke-width="7" stroke-linecap="round"/><line x1="690" y1="${230+i*42}" x2="1010" y2="${230+i*42}" stroke="#c8ced3" stroke-width="7" stroke-linecap="round"/>`;}
+return `<rect width="1280" height="720" fill="#c8955f"/><g stroke="#b5824e" stroke-width="5">${[120,300,480,660].map(y=>`<line x1="0" y1="${y}" x2="1280" y2="${y+20}"/>`).join('')}</g>
+<path d="M640,180 Q440,140 220,170 L220,600 Q440,570 640,610 Z" fill="#fbfaf5" stroke="#111" stroke-width="6" stroke-linejoin="round"/><path d="M640,180 Q840,140 1060,170 L1060,600 Q840,570 640,610 Z" fill="#fbfaf5" stroke="#111" stroke-width="6" stroke-linejoin="round"/>${lines}`;}
+const prehist=()=>`<rect width="1280" height="720" fill="#bfe3f0"/><circle cx="1130" cy="110" r="60" fill="#ffd34d" stroke="#111" stroke-width="5"/><path d="M0,560 Q320,500 640,560 T1280,540 L1280,720 L0,720Z" fill="#a5c77a" stroke="#111" stroke-width="6"/><path d="M80,560 l30,-90 l30,90 M1180,550 l26,-80 l26,80" fill="#5f8f3a" stroke="#111" stroke-width="5"/>`;
+function cake(x,y){let c='';for(let i=0;i<8;i++){const cx=-105+i*30;c+=`<rect x="${cx-6}" y="-120" width="12" height="54" rx="4" fill="${['#6fb3d2','#e04f5f','#8cc25b','#ffd34d'][i%4]}" stroke="#111" stroke-width="3"/><g transform="translate(${cx},-130)"><g class="pop" style="animation-delay:${.6+i*.3}s"><path d="M0,-22 C10,-8 10,4 0,8 C-10,4 -10,-8 0,-22Z" fill="#ffb020" stroke="#111" stroke-width="3"/></g></g>`;}
+return `<g transform="translate(${x},${y})">${c}<rect x="-135" y="-70" width="270" height="140" rx="14" fill="#f2a7b8" stroke="#111" stroke-width="6"/><path d="M-135,-40 Q-110,-10 -85,-40 Q-60,-10 -35,-40 Q-10,-10 15,-40 Q40,-10 65,-40 Q90,-10 115,-40 L135,-40 L135,-70 L-135,-70Z" fill="#fff" stroke="#111" stroke-width="5"/><ellipse cy="78" rx="170" ry="18" fill="#fffdf8" stroke="#111" stroke-width="5"/></g>`;}
+const overlay=()=>'<rect class="lighton" width="1280" height="720" fill="#0d1117"/>';
+
+// ---------- çocuk karikatürleri (isimsiz) ----------
+const SK='#f3cba8';
+const L2=(x1,y1,x2,y2,w,c,cls='')=>`<g class="${cls}"><line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${K}" stroke-width="${w+7}" stroke-linecap="round"/><line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${c}" stroke-width="${w}" stroke-linecap="round"/></g>`;
+function kface(cx,cy,r){const e=(ex)=>`<g class="eye"><circle cx="${ex}" cy="${cy+r*.12}" r="${r*.21}" fill="#fff" stroke="${K}" stroke-width="3"/><circle cx="${ex+r*.03}" cy="${cy+r*.14}" r="${r*.13}" fill="#2a1a12"/><circle cx="${ex+r*.07}" cy="${cy+r*.07}" r="${r*.045}" fill="#fff"/></g>`;
+ return e(cx-r*.36)+e(cx+r*.36)+`<ellipse cx="${cx-r*.6}" cy="${cy+r*.45}" rx="${r*.13}" ry="${r*.08}" fill="#f29a9a" opacity=".7"/><ellipse cx="${cx+r*.6}" cy="${cy+r*.45}" rx="${r*.13}" ry="${r*.08}" fill="#f29a9a" opacity=".7"/><path d="M${cx-r*.22},${cy+r*.47} Q${cx},${cy+r*.7} ${cx+r*.22},${cy+r*.47}" fill="none" stroke="${K}" stroke-width="3.5" stroke-linecap="round"/>`;}
+function khead(cx,cy,r,hair){let s=`<circle cx="${cx-r*.97}" cy="${cy+r*.12}" r="${r*.2}" fill="${SK}" stroke="${K}" stroke-width="4"/><circle cx="${cx+r*.97}" cy="${cy+r*.12}" r="${r*.2}" fill="${SK}" stroke="${K}" stroke-width="4"/>`;
+ if(hair==='pig')s+=[-1,1].map(d=>`<circle cx="${cx+d*r*1.12}" cy="${cy+r*.35}" r="${r*.3}" fill="#4a2f1f" stroke="${K}" stroke-width="4"/><circle cx="${cx+d*r*.95}" cy="${cy+r*.2}" r="${r*.09}" fill="#f2a1c0" stroke="${K}" stroke-width="2.5"/>`).join('');
+ s+=`<circle cx="${cx}" cy="${cy}" r="${r}" fill="${SK}" stroke="${K}" stroke-width="4.5"/>`;
+ const H={baris:['#5a3a24',`M${cx-r*1.04},${cy+r*.2} C${cx-r*1.2},${cy-r*1.25} ${cx+r*1.2},${cy-r*1.3} ${cx+r*1.04},${cy+r*.2} L${cx+r*.92},${cy-r*.12} Q${cx+r*.62},${cy-r*.02} ${cx+r*.45},${cy-r*.28} Q${cx+r*.2},${cy-r*.05} ${cx-r*.02},${cy-r*.26} Q${cx-r*.25},${cy-r*.04} ${cx-r*.48},${cy-r*.26} Q${cx-r*.68},${cy-r*.02} ${cx-r*.92},${cy-r*.12} Z`],
+  mert:['#9a7650',`M${cx-r*1.02},${cy-r*.05} C${cx-r*1.05},${cy-r*1.2} ${cx+r*1.05},${cy-r*1.25} ${cx+r*1.02},${cy-r*.05} Q${cx+r*.8},${cy-r*.5} ${cx+r*.3},${cy-r*.5} Q${cx-r*.1},${cy-r*.62} ${cx-r*.4},${cy-r*.48} Q${cx-r*.8},${cy-r*.45} ${cx-r*1.02},${cy-r*.05} Z`],
+  pig:['#4a2f1f',`M${cx-r*1.03},${cy+r*.3} C${cx-r*1.15},${cy-r*1.25} ${cx+r*1.15},${cy-r*1.25} ${cx+r*1.03},${cy+r*.3} Q${cx+r*.9},${cy-r*.35} ${cx+r*.05},${cy-r*.55} L${cx},${cy-r*.95} L${cx-r*.05},${cy-r*.55} Q${cx-r*.9},${cy-r*.35} ${cx-r*1.03},${cy+r*.3} Z`],
+  baby:['#8a6240',`M${cx-r*.9},${cy-r*.25} C${cx-r*.9},${cy-r*1.15} ${cx+r*.9},${cy-r*1.15} ${cx+r*.9},${cy-r*.25} Q${cx+r*.5},${cy-r*.6} ${cx+r*.15},${cy-r*.4} Q${cx-r*.1},${cy-r*.7} ${cx-r*.35},${cy-r*.42} Q${cx-r*.65},${cy-r*.6} ${cx-r*.9},${cy-r*.25} Z`]};
+ if(hair==='curly'){const c='#4b3020';for(let a=-170;a<=-10;a+=20){const t=a*Math.PI/180;s+=`<circle cx="${cx+Math.cos(t)*r*.92}" cy="${cy+Math.sin(t)*r*.88+r*.05}" r="${r*.28}" fill="${c}" stroke="${K}" stroke-width="3.5"/>`;}
+  s+=`<path d="M${cx-r*.85},${cy-r*.1} C${cx-r*.8},${cy-r*.95} ${cx+r*.8},${cy-r*.95} ${cx+r*.85},${cy-r*.1} Q${cx},${cy-r*.45} ${cx-r*.85},${cy-r*.1}Z" fill="${c}"/><circle cx="${cx+r*.1}" cy="${cy-r*1.12}" r="${r*.22}" fill="${c}" stroke="${K}" stroke-width="3.5"/><circle cx="${cx+r*.1}" cy="${cy-r*.92}" r="${r*.1}" fill="#f2a1c0" stroke="${K}" stroke-width="2.5"/>`;}
+ else{const [c,d]=H[hair];s+=`<path d="${d}" fill="${c}" stroke="${K}" stroke-width="4.5" stroke-linejoin="round"/>`;}
+ if(hair==='baby')s+=`<path d="M${cx},${cy-r*.98} q${r*.15},${-r*.3} ${r*.35},${-r*.2}" fill="none" stroke="#8a6240" stroke-width="5" stroke-linecap="round"/>`;
+ return s+kface(cx,cy,r);}
+function kid(o){const {x,g,h}=o,r=h*.19,cy=g-h+r,tT=cy+r*.92,tw=h*.34,th=h*.29,tB=tT+th,sl=o.sleeve||o.top;let s='';
+ s+=L2(x-h*.07,tB-h*.03,x-h*.075,g-h*.06,h*.12,o.pants)+L2(x+h*.07,tB-h*.03,x+h*.075,g-h*.06,h*.12,o.pants);
+ s+=`<ellipse cx="${x-h*.09}" cy="${g-h*.03}" rx="${h*.09}" ry="${h*.045}" fill="${o.shoes}" stroke="${K}" stroke-width="4"/><ellipse cx="${x+h*.09}" cy="${g-h*.03}" rx="${h*.09}" ry="${h*.045}" fill="${o.shoes}" stroke="${K}" stroke-width="4"/>`;
+ s+=L2(x-tw/2+h*.03,tT+h*.05,x-tw/2-h*.03,tT+th*.82,h*.085,sl)+`<circle cx="${x-tw/2-h*.03}" cy="${tT+th*.82+h*.03}" r="${h*.045}" fill="${SK}" stroke="${K}" stroke-width="3.5"/>`;
+ if(o.banana)s+=`<path d="M${x-tw/2-h*.08},${tT+th*.9} q${h*.02},${-h*.16} ${h*.1},${-h*.2} q${-h*.03},${h*.1} ${-h*.06},${h*.21}Z" fill="#ffd34d" stroke="${K}" stroke-width="3.5" stroke-linejoin="round"/>`;
+ s+=`<rect x="${x-tw/2}" y="${tT}" width="${tw}" height="${th}" rx="${h*.07}" fill="${o.top}" stroke="${K}" stroke-width="4.5"/>`;
+ if(o.scarf)s+=`<rect x="${x-r*.62}" y="${tT-h*.03}" width="${r*1.24}" height="${h*.08}" rx="${h*.035}" fill="${o.scarf}" stroke="${K}" stroke-width="4"/>`;
+ if(o.collar)s+=`<path d="M${x-r*.6},${tT+2} q${r*.15},${h*.06} ${r*.3},0 q${r*.15},${h*.06} ${r*.3},0 q${r*.15},${h*.06} ${r*.3},0 q${r*.15},${h*.06} ${r*.3},0" fill="#fff" stroke="${K}" stroke-width="3"/>`;
+ const sx=x+tw/2-h*.03,sy=tT+h*.05;
+ if(o.wave)s+=L2(sx,sy,sx+h*.13,sy-h*.17,h*.085,sl,'wv').replace(/<\/g>$/,`<circle cx="${sx+h*.13}" cy="${sy-h*.2}" r="${h*.05}" fill="${SK}" stroke="${K}" stroke-width="3.5"/></g>`);
+ else s+=L2(sx,sy,sx+h*.03,tT+th*.82,h*.085,sl)+`<circle cx="${sx+h*.03}" cy="${tT+th*.82+h*.03}" r="${h*.045}" fill="${SK}" stroke="${K}" stroke-width="3.5"/>`;
+ return s+khead(x,cy,r,o.hair);}
+function kbaby(x,g,h){const r=h*.3,cy=g-h+r,by=cy+r*1.55;
+ return `<ellipse cx="${x-h*.2}" cy="${g-h*.06}" rx="${h*.16}" ry="${h*.08}" fill="#2b3a63" stroke="${K}" stroke-width="4"/><ellipse cx="${x+h*.2}" cy="${g-h*.06}" rx="${h*.16}" ry="${h*.08}" fill="#2b3a63" stroke="${K}" stroke-width="4"/><ellipse cx="${x}" cy="${by}" rx="${h*.27}" ry="${h*.25}" fill="url(#stp)" stroke="${K}" stroke-width="4.5"/>`+L2(x-h*.24,by-h*.1,x-h*.32,by+h*.05,h*.09,'#f5c518')+L2(x+h*.24,by-h*.1,x+h*.32,by+h*.05,h*.09,'#f5c518')+`<circle cx="${x-h*.32}" cy="${by+h*.09}" r="${h*.06}" fill="${SK}" stroke="${K}" stroke-width="3.5"/><circle cx="${x+h*.32}" cy="${by+h*.09}" r="${h*.06}" fill="${SK}" stroke="${K}" stroke-width="3.5"/>`+khead(x,cy,r,'baby');}
+const STP='<defs><pattern id="stp" width="28" height="10" patternUnits="userSpaceOnUse"><rect width="14" height="10" fill="#1f2f5c"/><rect x="14" width="14" height="10" fill="#f5c518"/></pattern></defs>';
+function kids(sc=1,dx=0,dy=0){return `<g transform="translate(${dx},${dy}) scale(${sc})">${STP}`+
+ kid({x:300,g:650,h:370,hair:'mert',top:'#f4f4f2',pants:'#7a1f2b',shoes:'#8a8f96'})+
+ kid({x:500,g:655,h:310,hair:'baris',top:'#3e7d5a',sleeve:'#2b3a63',pants:'#2b3a63',shoes:'#222',scarf:'#8c8f94',wave:true})+
+ kbaby(650,690,150)+
+ kid({x:810,g:655,h:280,hair:'pig',top:'#f4f4f2',pants:'#4a2240',shoes:'#b88a5a',wave:true})+
+ kid({x:985,g:660,h:225,hair:'curly',top:'#9b8172',pants:'#8c7062',shoes:'#f4a6c0',collar:true,banana:true})+'</g>';}
+
+const S=[
+{l:'Giriş',t:'Sen bir gümüş böceği olarak doğdun! Ama dur... daha doğmadın bile. Şu an minicik bir yumurtanın içindesin.',
+ d:()=>dark()+egg(640,380,2.2,'shake')},
+{l:'Giriş',t:'Annen seni karanlık, sıcak ve nemli bir duvar çatlağına bıraktı. Çünkü gümüş böcekleri için en güvenli yer burası.',
+ d:()=>tiles()+crack()+egg(560,540,.5)+egg(645,530,.55,'shake')+egg(730,545,.5)+drop(640)},
+{l:'Seviye 1',t:'Birkaç hafta bekledin ve... çat! Yumurtadan çıktın! Ama bir dakika, sen hiç de gümüş değilsin. Bembeyaz, minicik bir bebeksin!',
+ d:()=>tiles()+crack()+`<g transform="translate(520,560) scale(.7)"><path d="M-52,0 L-35,-14 L-18,2 L0,-14 L18,2 L35,-14 L52,0 A52,60 0 0 1 -52,0Z" fill="#f7f7f3" stroke="#111" stroke-width="6"/><g class="crackopen"><path d="M-52,-6 L-35,-20 L-18,-4 L0,-20 L18,-4 L35,-20 L52,-6 A52,62 0 0 0 -52,-6Z" fill="#f7f7f3" stroke="#111" stroke-width="6"/></g></g>`+`<g class="pop" style="animation-delay:1.2s">${bug(720,520,.55,{white:true})}</g>`},
+{l:'Seviye 1',t:'Kelebekler gibi tırtıl olmadın, koza da örmeyeceksin. Sen doğduğun anda annenin minik bir kopyasısın. Altı bacağın, iki uzun antenin ve kuyruğunda üç ince telin var.',
+ d:()=>tiles()+bug(640,390,1.5,{white:true})+
+ `<g class="pop" style="animation-delay:1s"><line x1="590" y1="560" x2="630" y2="470" stroke="#e04f5f" stroke-width="6" stroke-linecap="round"/></g>`+card('6 BACAK',560,620,44,1)+
+ `<g class="pop" style="animation-delay:2.2s"><line x1="1010" y1="210" x2="945" y2="280" stroke="#e04f5f" stroke-width="6" stroke-linecap="round"/></g>`+card('2 ANTEN',1080,160,44,2.2)+
+ `<g class="pop" style="animation-delay:3.4s"><line x1="260" y1="230" x2="360" y2="370" stroke="#e04f5f" stroke-width="6" stroke-linecap="round"/></g>`+card('3 KUYRUK',230,170,44,3.4)},
+{l:'Seviye 1',t:'Peki annen nerede? İşte ilk zor haber: gümüş böcekleri yavrularına bakmaz. Doğduğun an tek başınasın. Haydi, hayatta kalmayı öğrenme vakti!',
+ d:()=>tiles()+crack()+`<g class="look">${bug(650,525,.6,{white:true})}</g>`},
+{l:'Seviye 2',t:'İlk kural: ışıktan kaç! Gümüş böcekleri karanlığı sever. Gündüz saklanır, gece dışarı çıkarsın.',
+ d:()=>tiles()+`<polygon points="40,720 90,600 70,560 130,480 160,520 190,720" fill="#262a31" stroke="#111" stroke-width="6" stroke-linejoin="round"/>`+`<g class="fadein" style="animation-delay:1.3s">${streaks(880,330)}</g>`+bug(760,360,.9,{flip:true,cls:'awayL'})+overlay()+card('KURAL 1',640,130,60,.2)},
+{l:'Seviye 2',t:'İkinci kural: nemli yerleri bul. Banyo, mutfak dolabının arkası, bodrum... Kuru yerlerde çok zorlanırsın. Su damlaları senin için hayat demek!',
+ d:()=>mapBg()+`<path class="march" d="M460,470 Q640,360 800,470 Q760,560 600,620" fill="none" stroke="#e04f5f" stroke-width="9" stroke-dasharray="20 12" stroke-linecap="round"/>`+bug(470,652,.3,{})+`<g transform="scale(.6) translate(380,0)">${drop(640)}</g>`+card('KURAL 2',1120,420,52,.2)},
+{l:'Seviye 2',t:'Vücudun yassı ve ince. Bu sayede kapı aralıklarına, fayans çatlaklarına, kitap sayfalarının arasına kolayca girebilirsin.',
+ d:()=>tiles()+`<rect x="160" y="40" width="520" height="560" rx="8" fill="#b98353" stroke="#111" stroke-width="6"/><rect x="210" y="90" width="420" height="200" rx="6" fill="none" stroke="#8f6239" stroke-width="5"/><rect x="210" y="330" width="420" height="220" rx="6" fill="none" stroke="#8f6239" stroke-width="5"/><circle cx="610" cy="330" r="16" fill="#ffd34d" stroke="#111" stroke-width="4"/><rect x="160" y="600" width="520" height="24" fill="#20242b"/><rect y="624" width="1280" height="96" fill="#cfd8dc" stroke="#111" stroke-width="6"/>`+bug(980,604,.28,{flip:true,cls:'intoGap'})},
+{l:'Seviye 2',t:'Bir sır daha: güvenli bir saklanma yeri bulunca arkanda özel bir koku bırakırsın. Bu koku diğer gümüş böceklerine \'burası güvenli\' der. Bu yüzden bir çatlakta çoğu zaman bir sürü gümüş böceği birlikte saklanır.',
+ d:()=>tiles()+crack()+[[470,560,.3,0],[540,520,.28,1],[610,575,.32,0],[690,515,.27,1],[760,565,.3,0],[830,520,.26,1]].map(([x,y,sc,f],k)=>bug(x,y,sc,{flip:!!f,cls:k%2?'bob':'look'})).join('')+[0,1,2].map(i=>`<path class="ringx" style="animation-delay:${i*.6}s" d="M640,470 m-40,0 a40,40 0 1,1 80,0" fill="none" stroke="#9fb6c0" stroke-width="6" stroke-dasharray="10 10"/>`).join('')+card('BURASI GÜVENLİ!',640,180,56,1.2)},
+{l:'Seviye 3',t:'Karnın acıktı! Peki gümüş böceği ne yer? Şekerli ve nişastalı şeyler! Un, ekmek kırıntısı, şeker taneleri...',
+ d:()=>tiles()+bug(330,430,.85,{})+card('UN',900,200,58,.4,'dropin')+card('EKMEK',900,370,58,1.2,'dropin')+card('ŞEKER',900,540,58,2,'dropin')},
+{l:'Seviye 3',t:'Ama en sevdiğin yemek çok şaşırtıcı: kağıt! Kitap sayfaları, duvar kağıdının arkasındaki tutkal... Sen bir kitabı gerçekten okuyabilirsin. Ama gözlerinle değil, ağzınla!',
+ d:()=>bookBg()+[300,345,390,435].map((y,i)=>`<g class="pop" style="animation-delay:${.8+i*.7}s"><circle cx="1062" cy="${y}" r="22" fill="#c8955f"/></g>`).join('')+bug(1150,380,.5,{flip:true})},
+{l:'Seviye 3',t:'Karnında kağıdı sindirebilen özel bir yardımcı var. Bu yüzden çoğu hayvanın yiyemediği kağıt, senin için nefis bir yemek!',
+ d:()=>tiles()+bug(560,430,1.15,{eye:'happy'})+heart(960,250,1.6)},
+{l:'Seviye 4',t:'Yedikçe büyüyorsun. Ama bir sorun var: kabuğun sana dar gelmeye başladı. Tıpkı küçülen bir tişört gibi!',
+ d:()=>tiles()+`<g class="squeeze">${bug(640,400,1.2,{eye:'scared'})}</g>`+`<g class="strain" stroke="#e04f5f" stroke-width="7" stroke-linecap="round"><path d="M560,320 l-10,-40 M640,310 l0,-44 M720,320 l10,-40 M560,480 l-10,40 M640,490 l0,44 M720,480 l10,40"/></g>`},
+{l:'Seviye 4',t:'Çözüm: kabuğunu çıkarmak! Sırtın çatlıyor ve sen eski kabuğundan yavaşça sıyrılıyorsun. Arkanda ince, şeffaf bir kabuk kalıyor.',
+ d:()=>tiles()+ghost(520,400,1.1)+bug(520,400,1.1,{white:true,cls:'slideR'})},
+{l:'Seviye 4',t:'Kabuk değiştirdikten hemen sonra yumuşak ve savunmasızsın. Yeni kabuğun sertleşene kadar saklanman lazım!',
+ d:()=>tiles()+`<polygon points="300,640 420,420 560,470 640,330 780,420 900,360 1000,640" fill="#262a31" stroke="#111" stroke-width="6" stroke-linejoin="round"/><g transform="translate(640,470)"><g class="ant" stroke="#111" stroke-width="7" stroke-linecap="round" fill="none"><path d="M0,0 Q20,-120 90,-180"/><path d="M14,4 Q70,-90 150,-110"/></g></g><g class="eye"><circle cx="630" cy="520" r="22" fill="#fff" stroke="#111" stroke-width="4"/><circle cx="636" cy="520" r="10" fill="#111"/></g>`},
+{l:'Seviye 4',t:'Ve birkaç kabuk değiştirdikten sonra... bak! Sırtında minicik pullar çıkıyor. Işıkta parıl parıl parlıyorlar. Artık sen gerçek bir gümüş böceğisin!',
+ d:()=>tiles()+bug(640,400,1.2,{white:true})+`<g class="fadein">${bug(640,400,1.2,{eye:'happy'})}</g>`+spark(560,330,1.2,1.4)+spark(720,320,1,1.9)+spark(470,420,.9,2.3)+spark(820,440,1.1,2.7)},
+{l:'Seviye 5',t:'Ama dikkat! Evde seni yemek isteyenler var. Köşede ağını kurmuş bir örümcek... ve çok bacaklı, çok hızlı bir kırkayak!',
+ d:()=>tiles()+web()+`<line x1="250" y1="0" x2="250" y2="200" stroke="#111" stroke-width="3"/>`+spider(250,250,.9)+bug(600,470,.85,{eye:'scared'})+centipede(890,560,.9)},
+{l:'Seviye 5',t:'Neyse ki senin süper bir kaçma hilen var: pulların! Bir örümcek seni yakalarsa pulların dökülür ve sen kaygan bir sabun gibi elinden kayıp kaçarsın!',
+ d:()=>tiles()+web()+`<line x1="430" y1="0" x2="430" y2="180" stroke="#111" stroke-width="3"/>`+spider(430,230,.9)+
+ [[-90,-70],[60,-110],[120,40],[-120,60],[-30,120],[90,110],[-150,-10],[150,-40]].map(([dx,dy],i)=>`<ellipse class="scat" style="--dx:${dx}px;--dy:${dy}px" cx="${560+(i%3)*18}" cy="${430+(i%2)*14}" rx="10" ry="6" fill="#dbe2e9" stroke="#111" stroke-width="2.5"/>`).join('')+
+ bug(560,440,.8,{eye:'scared',cls:'awayR'})},
+{l:'Seviye 5',t:'Bir de çok hızlısın! Balık gibi kıvrıla kıvrıla koşarsın. Bu yüzden sana "gümüş balık" da derler. Ama sen balık değilsin. Kanatların yok, uçamazsın, ama bacakların süper hızlı!',
+ d:()=>tiles()+card('GÜMÜŞ BALIK?',640,130,56,.3)+streaks(860,440)+`<g class="wave">${bug(600,440,1.05,{})}</g>`},
+{l:'Seviye 6',t:'Birkaç ay sonra artık yetişkinsin! Ama bir sırrın var: çoğu böcek büyüyünce kabuk değiştirmeyi bırakır. Sen ise ömrün boyunca değiştirirsin. Hem de 50 kereden fazla!',
+ d:()=>tiles()+Array.from({length:21},(_,i)=>`<g class="pop" style="animation-delay:${.2+i*.15}s">${ghost(170+(i%7)*156,170+Math.floor(i/7)*120,.36,1)}</g>`).join('')+card('50+',640,570,80,3.4)},
+{l:'Seviye 6',t:'Süper güç bir: yemek bulamazsan sorun değil. Hiçbir şey yemeden aylarca, hatta bir yıla kadar dayanabilirsin!',
+ d:()=>tiles()+`<ellipse cx="400" cy="540" rx="200" ry="56" fill="#fffdf8" stroke="#111" stroke-width="6"/><ellipse cx="400" cy="530" rx="130" ry="30" fill="none" stroke="#cfd8dc" stroke-width="5"/>`+
+ [0,1,2,3].map(i=>`<g class="flyp" style="animation-delay:${i*.55}s"><g transform="translate(${360+i*30},460)"><rect x="-40" y="-50" width="80" height="96" rx="6" fill="#fff" stroke="#111" stroke-width="4"/><rect x="-40" y="-50" width="80" height="24" rx="6" fill="#e04f5f" stroke="#111" stroke-width="4"/></g></g>`).join('')+
+ bug(870,520,.75,{eye:'happy',flip:true})+card('1 YIL',640,140,70,1)},
+{l:'Seviye 6',t:'Süper güç iki: uzun yaşamak. Pek çok böcek birkaç hafta yaşar ama sen 7-8 yıla kadar yaşayabilirsin!',
+ d:()=>tiles()+cake(470,500)+bug(940,540,.75,{eye:'happy',flip:true})+card('8 YIL',940,180,70,3.2)},
+{l:'Seviye 6',t:'Süper güç üç: senin ailen dünyanın en eski ailelerinden biri! Bilim insanlarına göre ataların yaklaşık 400 milyon yıl önce yaşıyordu. Dinozorlar ortaya çıktığında gümüş böcekleri zaten çoktan buradaydı!',
+ d:()=>prehist()+dino(900,420,.9)+bug(260,600,.55,{eye:'happy'})+card('400 MİLYON YIL',460,120,52,.4)},
+{l:'Seviye 6',t:'Artık sen de yumurtalarını güvenli bir çatlağa bırakabilirsin. Onlardan çıkacak minik beyaz bebekler de aynı yolculuğa başlayacak.',
+ d:()=>tiles()+crack()+egg(560,540,.5,'shake')+egg(645,530,.55)+egg(730,545,.5,'shake')+bug(960,330,.8,{eye:'happy',flip:true})+heart(830,190,.9)},
+{l:'Final',t:'Hadi toparlayalım! Bembeyaz doğdun, karanlıkta saklanmayı öğrendin, kağıt yedin, kabuk değiştirip gümüşe döndün, örümcekten kayıp kaçtın ve 400 milyon yıllık bir ailenin parçası oldun! Bir dahaki sefere banyoda parlak, minik bir şeyin kaçtığını görürsen, onun kim olduğunu biliyorsun... O sensin: gümüş böceği!',
+ d:()=>tiles()+bug(470,430,1.1,{eye:'wink'})+spark(320,300,1,1.5)+spark(620,280,1.2,2)+`<rect x="800" y="60" width="440" height="660" fill="#b98353" stroke="#111" stroke-width="6"/><rect x="830" y="90" width="380" height="630" fill="#f3e6cf" stroke="#111" stroke-width="5"/>`+kids(.5,712,368)+overlay()}
+];
+
+const $=id=>document.getElementById(id);
+let i=0,playing=false,timer=null,voiceOn=true,rate=1;
+try{const v=parseInt(localStorage.getItem('gb-scene'));if(v>=0&&v<S.length)i=v;}catch(e){}
+S.forEach((s,k)=>{const b=document.createElement('button');b.className='dot';b.textContent=k+1;b.setAttribute('aria-label',`Sahne ${k+1}`);b.onclick=()=>{go(k);};$('dots').appendChild(b);});
+function render(){
+  const s=S[i],first=i===0||S[i-1].l!==s.l;
+  $('stage').innerHTML=`<svg viewBox="0 0 1280 720" role="img" aria-label="Sahne ${i+1}">${s.d()}${lvlBadge(s.l.toLocaleUpperCase('tr-TR'),first)}</svg>`;
+  $('level').textContent=s.l;$('count').textContent=`${i+1} / ${S.length}`;$('text').textContent=s.t;
+  [...$('dots').children].forEach((b,k)=>b.classList.toggle('cur',k===i));if(typeof rate!=='undefined'&&rate!==1)document.getAnimations().forEach(a=>{try{a.playbackRate=rate}catch(e){}});
+  try{localStorage.setItem('gb-scene',i);}catch(e){}
+}
+const AUD=Object.fromEntries(["audio/sahne-01.mp3", "audio/sahne-02.mp3", "audio/sahne-03.mp3", "audio/sahne-04.mp3", "audio/sahne-05.mp3", "audio/sahne-06.mp3", "audio/sahne-07.mp3", "audio/sahne-08.mp3", "audio/sahne-08b.mp3", "audio/sahne-09.mp3", "audio/sahne-10.mp3", "audio/sahne-11.mp3", "audio/sahne-12.mp3", "audio/sahne-13.mp3", "audio/sahne-14.mp3", "audio/sahne-15.mp3", "audio/sahne-16.mp3", "audio/sahne-17.mp3", "audio/sahne-18.mp3", "audio/sahne-19.mp3", "audio/sahne-20.mp3", "audio/sahne-21.mp3", "audio/sahne-22.mp3", "audio/sahne-23.mp3", "audio/sahne-24.mp3"].map((f,k)=>[k,f]));
+let au=null;
+function hush(){try{speechSynthesis.cancel();}catch(e){}if(au){au.onended=null;au.pause();au=null;}}
+function speak(k,done){
+  hush();
+  if(AUD[k]){au=new Audio(AUD[k]);au.playbackRate=rate;au.onended=()=>done&&done();au.onerror=()=>tts(S[k].t,done);au.play().catch(()=>tts(S[k].t,done));return;}
+  tts(S[k].t,done);
+}
+function tts(t,done){
+  try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang='tr-TR';u.rate=Math.min(2,1.02*rate);u.pitch=1.15;
+    const tr=speechSynthesis.getVoices().find(v=>v.lang&&v.lang.toLowerCase().startsWith('tr'));if(tr)u.voice=tr;
+    u.onend=()=>done&&done();u.onerror=()=>done&&done();speechSynthesis.speak(u);}catch(e){done&&setTimeout(done,dur(t));}
+}
+const dur=t=>Math.max(5000,t.length/13*1000);
+function schedule(){
+  clearTimeout(timer);if(!playing)return;
+  const adv=()=>{if(!playing)return;if(i<S.length-1){i++;render();schedule();}else{stop();}};
+  if(voiceOn)speak(i,()=>{timer=setTimeout(adv,600/rate);});else timer=setTimeout(adv,dur(S[i].t)/rate);
+}
+function play(){playing=true;$('play').textContent='❚❚ Duraklat';if(i===S.length-1&&!timer){}schedule();}
+function stop(){playing=false;clearTimeout(timer);hush();$('play').textContent='▶ Oynat';}
+function go(k){i=Math.max(0,Math.min(S.length-1,k));render();if(playing)schedule();else hush();}
+$('play').onclick=()=>{if(playing)stop();else{if(i===S.length-1)i=0,render();play();}};
+$('prev').onclick=()=>go(i-1);$('next').onclick=()=>go(i+1);
+$('voice').onclick=()=>{voiceOn=!voiceOn;if(!voiceOn)hush();$('voice').textContent='Ses: '+(voiceOn?'açık':'kapalı');$('voice').classList.toggle('on',voiceOn);$('voice').setAttribute('aria-pressed',voiceOn);if(playing)schedule();};
+document.addEventListener('keydown',e=>{if(e.target.tagName==='BUTTON'&&e.key===' ')return;if(e.key===' '){e.preventDefault();$('play').click();}if(e.key==='ArrowRight')go(i+1);if(e.key==='ArrowLeft')go(i-1);});
+document.querySelectorAll('.spd button').forEach(b=>b.onclick=()=>{rate=+b.dataset.r;document.querySelectorAll('.spd button').forEach(x=>x.classList.toggle('on',x===b));if(au)au.playbackRate=rate;document.getAnimations().forEach(a=>{try{a.playbackRate=rate}catch(e){}});if(playing&&!au)schedule();});
+render();
+</script>
+
+</body></html>

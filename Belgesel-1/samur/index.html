@@ -1,0 +1,348 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body><a href="../" style="position:fixed;top:10px;left:10px;z-index:99;font:800 18px/1 'Baloo 2',system-ui,sans-serif;background:#ffd34d;color:#111;border:4px solid #111;border-radius:14px;padding:10px 14px;text-decoration:none;box-shadow:0 4px 0 #111">← Belgeseller</a><div style="height:58px"></div>
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Belgeseller"><meta name="theme-color" content="#ffe9a8"><link rel="apple-touch-icon" href="../icon-180.png"><title>Sen Bir Deniz Samuru</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700&family=Nunito:wght@400;600;700&display=swap">
+<style>
+/* Layout: tek sütun oynatıcı — 16:9 sahne, altında seviye çipi, anlatım metni ve büyük kontroller */
+:root{
+  --bg:#eaf2f5; --panel:#ffffff; --fg:#17232b; --muted:#5a6b76; --line:#cfdde3;
+  --accent:#2f6f8c; --accent-fg:#ffffff; --chip:#ffd34d; --chip-fg:#3b2a00;
+  --display:"Baloo 2","Nunito",system-ui,sans-serif; --body:"Nunito",system-ui,sans-serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#10181d; --panel:#18232a; --fg:#e6eef2; --muted:#9db0bb; --line:#2a3a44;
+  --accent:#6fb3d2; --accent-fg:#0c171d; --chip:#ffd34d; --chip-fg:#3b2a00; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#10181d; --panel:#18232a; --fg:#e6eef2; --muted:#9db0bb; --line:#2a3a44;
+  --accent:#6fb3d2; --accent-fg:#0c171d; --chip:#ffd34d; --chip-fg:#3b2a00; color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font-family:var(--body);font-size:16px;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:20px 32px}
+.wrap{max-width:980px;margin:0 auto;display:flex;flex-direction:column;gap:14px}
+.stage{width:100%;aspect-ratio:16/9;max-width:100%;border-radius:18px;overflow:hidden;border:3px solid #111;background:#20242b}
+.stage svg{display:block;width:100%;height:100%}
+.meta{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.chip{background:var(--chip);color:var(--chip-fg);font-family:var(--display);font-weight:700;font-size:18px;padding:4px 14px;border-radius:999px;border:2px solid #111;letter-spacing:.02em}
+.count{color:var(--muted);font-variant-numeric:tabular-nums;font-weight:600}
+.text{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px 20px;font-size:19px;line-height:1.6;min-height:5.5em;text-wrap:pretty}
+.controls{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+button{font-family:var(--display);font-weight:700;font-size:18px;border-radius:12px;border:2px solid var(--line);background:var(--panel);color:var(--fg);padding:10px 18px;cursor:pointer;min-height:48px}
+button:hover{border-color:var(--accent)}
+button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+button.main{background:var(--accent);color:var(--accent-fg);border-color:var(--accent);min-width:150px}
+button.on{border-color:var(--accent);color:var(--accent)}
+.spacer{flex:1}
+.dots{display:flex;flex-wrap:wrap;gap:6px}
+.dot{width:26px;height:26px;min-height:0;padding:0;border-radius:8px;font-size:12px;font-family:var(--body);font-weight:700;color:var(--muted)}
+.dot.cur{background:var(--chip);color:var(--chip-fg);border-color:#111}
+.note{color:var(--muted);font-size:14px;line-height:1.5}
+/* sahne animasyonları */
+.ant{transform-box:fill-box;transform-origin:0% 90%;animation:ant 1s ease-in-out infinite alternate}
+@keyframes ant{from{transform:rotate(-7deg)}to{transform:rotate(7deg)}}
+.tail{transform-box:fill-box;transform-origin:100% 50%;animation:tail .8s ease-in-out infinite alternate}
+@keyframes tail{from{transform:rotate(-5deg)}to{transform:rotate(5deg)}}
+.bob{animation:bob 2.4s ease-in-out infinite}@keyframes bob{50%{transform:translateX(-10px)}}
+.eye{transform-box:fill-box;transform-origin:center;animation:blink 4s infinite}
+@keyframes blink{0%,94%,100%{transform:scaleY(1)}97%{transform:scaleY(.1)}}
+.wink{transform-box:fill-box;transform-origin:center;animation:blink2 2.2s 1.5s infinite}
+@keyframes blink2{0%,70%,100%{transform:scaleY(1)}80%,88%{transform:scaleY(.08)}}
+.pop{transform-box:fill-box;transform-origin:center;animation:pop .55s cubic-bezier(.3,1.6,.5,1) both}
+@keyframes pop{from{transform:scale(0);opacity:0}to{transform:scale(1);opacity:1}}
+.dropin{animation:dropin .7s cubic-bezier(.3,1.4,.5,1) both}@keyframes dropin{from{transform:translateY(-700px)}to{transform:none}}
+.fall{animation:fall 2.4s ease-in infinite}
+@keyframes fall{0%{transform:translateY(0);opacity:0}10%{opacity:1}85%{opacity:1}100%{transform:translateY(480px);opacity:0}}
+.shake{transform-box:fill-box;transform-origin:50% 100%;animation:shake 1s ease-in-out infinite}
+@keyframes shake{0%,100%{transform:rotate(0)}25%{transform:rotate(-6deg)}75%{transform:rotate(6deg)}}
+.march{animation:march 1s linear infinite}@keyframes march{to{stroke-dashoffset:-64}}
+.awayL{animation:awayL 1.1s ease-in 1.3s both}@keyframes awayL{to{transform:translateX(1100px)}}
+.awayR{animation:awayR 1.1s ease-in 1s both}@keyframes awayR{to{transform:translateX(1400px)}}
+.intoGap{animation:intoGap 3.5s ease-in-out .6s both}
+@keyframes intoGap{0%{transform:none;opacity:1}75%{transform:translateX(900px);opacity:1}100%{transform:translateX(1300px);opacity:0}}
+.slideR{animation:slideR 3s ease-in-out .6s both}@keyframes slideR{from{transform:translateX(-200px)}to{transform:translateX(90px)}}
+.fadein{animation:fadein 2.5s ease 1.2s both}@keyframes fadein{from{opacity:0}to{opacity:1}}
+.lighton{animation:lighton .4s ease 1s both}@keyframes lighton{from{opacity:.85}to{opacity:0}}
+.squeeze{transform-box:fill-box;transform-origin:center;animation:sq 1s ease-in-out infinite}@keyframes sq{50%{transform:scale(1.07,.9)}}
+.look{transform-box:fill-box;transform-origin:center;animation:look 2.4s steps(1) infinite}@keyframes look{50%{transform:scaleX(-1)}}
+.bounce{transform-box:fill-box;transform-origin:50% 100%;animation:bounce .8s ease-in-out infinite alternate}@keyframes bounce{to{transform:translateY(-22px) scale(1.08)}}
+.tw{transform-box:fill-box;transform-origin:center;animation:tw 1.4s ease-in-out infinite}@keyframes tw{0%,100%{transform:scale(.2);opacity:0}50%{transform:scale(1);opacity:1}}
+.legs{transform-box:fill-box;transform-origin:50% 0%;animation:legs .25s ease-in-out infinite alternate}@keyframes legs{from{transform:rotate(-12deg)}to{transform:rotate(12deg)}}
+.wave{transform-box:fill-box;transform-origin:center;animation:wave .35s ease-in-out infinite alternate}@keyframes wave{from{transform:rotate(-5deg)}to{transform:rotate(5deg)}}
+.enter{animation:enter 2.6s ease-out .6s both}@keyframes enter{from{transform:translateX(700px)}to{transform:none}}
+.flyp{animation:flyp 2.2s ease-in infinite}@keyframes flyp{0%{transform:translate(0,0) rotate(0);opacity:0}15%{opacity:1}100%{transform:translate(260px,-420px) rotate(40deg);opacity:0}}
+.scat{animation:scat 1.1s ease-out .8s both}@keyframes scat{to{transform:translate(var(--dx),var(--dy));opacity:0}}
+.streak{animation:streak .5s ease-in-out infinite alternate}@keyframes streak{from{opacity:.3;transform:translateX(0)}to{opacity:1;transform:translateX(-18px)}}
+.strain{animation:strain .5s ease-in-out infinite alternate}@keyframes strain{from{opacity:.2}to{opacity:1}}
+.crackopen{transform-box:fill-box;transform-origin:50% 100%;animation:crk .6s ease-out .8s both}@keyframes crk{from{transform:translate(0,40px) rotate(0)}to{transform:translate(40px,-50px) rotate(35deg)}}
+@media (prefers-reduced-motion: reduce){.stage *{animation-duration:.01s!important;animation-iteration-count:1!important}}
+@media (max-width:560px){.text{font-size:17px}button{font-size:16px;padding:8px 12px}}
+.spd{display:inline-flex;gap:4px}.spd button{min-width:56px;padding:10px 10px}
+</style>
+
+<div class="wrap">
+  <div class="stage" id="stage" aria-live="polite"></div>
+  <div class="meta">
+    <span class="chip" id="level">Giriş</span>
+    <span class="count" id="count">1 / 37</span>
+  </div>
+  <div class="text" id="text"></div>
+  <div class="controls">
+    <button id="prev" aria-label="Önceki sahne">◀ Önceki</button>
+    <button id="play" class="main">▶ Oynat</button>
+    <button id="next" aria-label="Sonraki sahne">Sonraki ▶</button>
+    <span class="spacer"></span>
+    <span class="spd" role="group" aria-label="Oynatma hızı"><button data-r="1" class="on">1x</button><button data-r="1.5">1.5x</button><button data-r="2">2x</button></span>
+    <button id="voice" class="on" aria-pressed="true">Ses: açık</button>
+  </div>
+  <div class="dots" id="dots"></div>
+  <p class="note">Bütün sahneler Ryan’ın sesiyle, %10 hızlandırılmış olarak oynuyor. Denemeleri hızlı geçmek için 1.5x veya 2x düğmesini kullanabilirsiniz; bu düğmeler videoya yansımaz. Kaldığınız sahne hatırlanır.</p>
+</div>
+
+<style>
+.bob2{animation:bob 2.4s ease-in-out 1.2s infinite}
+.zoomout{transform-origin:640px 500px;animation:zo 3s ease-out both}@keyframes zo{from{transform:scale(1.7)}to{transform:none}}
+.hopdown{animation:hd 2s ease-in-out .8s both}@keyframes hd{0%{transform:none}40%{transform:translate(90px,-60px)}100%{transform:translate(200px,165px)}}
+.honk{transform-box:fill-box;transform-origin:30% 50%;animation:hk .4s ease-in-out infinite alternate}@keyframes hk{to{transform:rotate(-8deg)}}
+.ringx{transform-box:fill-box;transform-origin:center;animation:rg 1.5s ease-out infinite}@keyframes rg{from{transform:scale(.3);opacity:1}to{transform:scale(3);opacity:0}}
+.drip{animation:dp 2s ease-in infinite}@keyframes dp{0%{transform:translateY(0);opacity:0}15%{opacity:1}90%{opacity:1}100%{transform:translateY(70px);opacity:0}}
+.swim{animation:sw 3s ease-in-out infinite}@keyframes sw{50%{transform:translate(30px,-8px)}}
+.huddle{animation:hu 4s ease-in-out 1.5s both}@keyframes hu{to{transform:translateX(-260px)}}
+.gullin{animation:gi 4s ease-out both}@keyframes gi{from{transform:translateX(0)}to{transform:translateX(-430px)}}
+.walkin{animation:wi 3.5s ease-in-out 1.2s both}@keyframes wi{to{transform:translateX(420px)}}
+.slideL{animation:sl 2.5s ease-in-out infinite}@keyframes sl{from{transform:translateX(0)}to{transform:translateX(-280px)}}
+.stomp{animation:st .5s ease-in-out infinite alternate}@keyframes st{to{transform:translateY(-10px)}}
+.spin{transform-box:fill-box;transform-origin:center;animation:sp 2.2s linear infinite}@keyframes sp{to{transform:rotate(360deg)}}
+.takeoff{animation:to 4s ease-in 1s both}@keyframes to{0%{transform:none}60%{transform:translateX(260px)}100%{transform:translate(520px,-380px)}}
+.splash{animation:sh .7s ease-out infinite}@keyframes sh{from{opacity:1}to{opacity:0;transform:translateY(-10px)}}
+.crossR{animation:cr 6s linear both}@keyframes cr{from{transform:translateX(-900px)}to{transform:translateX(500px)}}
+.flag{transform-box:fill-box;transform-origin:20% 50%;animation:fg .6s ease-in-out infinite alternate}@keyframes fg{from{transform:rotate(-25deg)}to{transform:rotate(25deg)}}
+.march{animation:mr 1s ease-in-out infinite alternate}.march2{animation:mr 1s ease-in-out .5s infinite alternate}@keyframes mr{to{transform:translateX(26px)}}
+.flap{transform-box:fill-box;transform-origin:50% 100%;animation:fp .45s ease-in-out infinite alternate}@keyframes fp{to{transform:scaleY(-.55)}}
+.flap2{transform-box:fill-box;transform-origin:50% 100%;animation:fp2 .8s ease-in-out infinite alternate}@keyframes fp2{to{transform:scaleY(.8) rotate(-6deg)}}
+.lw{transform-box:fill-box;transform-origin:0% 0%;animation:lwv .5s ease-in-out infinite alternate}@keyframes lwv{from{transform:rotate(-10deg)}to{transform:rotate(25deg)}}
+.wv{transform-box:fill-box;transform-origin:0% 100%;animation:wvv .5s ease-in-out infinite alternate}@keyframes wvv{from{transform:rotate(-14deg)}to{transform:rotate(14deg)}}
+.wv2{transform-box:fill-box;transform-origin:0% 100%;animation:wvv .4s ease-in-out infinite alternate}
+.rip{animation:rp 2.4s ease-in-out infinite}@keyframes rp{50%{transform:translateX(18px)}}
+.rise{animation:ri 3s ease-in infinite}@keyframes ri{from{transform:translateY(0);opacity:1}to{transform:translateY(-320px);opacity:0}}
+.drawline{animation:dl 2s ease-out .4s both;clip-path:inset(100% 0 0 0)}@keyframes dl{to{clip-path:inset(0 0 0 0)}}
+</style>
+<style>
+.float{animation:fl 3s ease-in-out infinite}.float2{animation:fl 3s ease-in-out 1.5s infinite}@keyframes fl{50%{transform:translateY(-14px) rotate(-1.5deg)}}
+.wavebob{animation:wb 3s ease-in-out infinite}@keyframes wb{50%{transform:translateX(-80px)}}
+.cork{animation:ck 1s ease-in-out infinite}@keyframes ck{50%{transform:translateY(-30px)}}
+.comb{transform-box:fill-box;transform-origin:100% 50%;animation:cb .4s ease-in-out infinite alternate}@keyframes cb{to{transform:rotate(-14deg)}}
+.tap{animation:tp .3s ease-in infinite alternate}@keyframes tp{to{transform:translateY(40px)}}
+.kick{transform-box:fill-box;transform-origin:100% 0%;animation:kk .4s ease-in-out infinite alternate}@keyframes kk{to{transform:rotate(25deg)}}
+.swim2{animation:s2 2s ease-in-out infinite}@keyframes s2{50%{transform:translate(20px,-8px)}}
+.swimx{animation:sx 4s ease-in-out infinite alternate}@keyframes sx{to{transform:translateX(120px)}}
+.divein{animation:dv 3s ease-in 1s both}@keyframes dv{to{transform:translate(200px,260px)}}
+.divein2{animation:dv2 4s ease-out both}@keyframes dv2{from{transform:translate(-500px,-260px)}to{transform:none}}
+.swimaway{animation:sa 4s ease-in 1.6s both}@keyframes sa{to{transform:translateX(560px)}}
+.sway{animation:sw2 3s ease-in-out infinite alternate}@keyframes sw2{from{transform:rotate(-3deg)}to{transform:rotate(3deg)}}
+.tw2{animation:t2 2s ease-in-out infinite}@keyframes t2{50%{opacity:.2}}
+.flow{animation:fw 2.5s linear infinite}@keyframes fw{to{transform:translateX(160px);opacity:0}}
+.peek{animation:pk 3s ease-in-out infinite}@keyframes pk{0%,100%{transform:translateY(40px)}40%,70%{transform:translateY(0)}}
+</style>
+<script>
+const K='#111';
+function card(t,x,y,size=54,d=0,cls='pop'){const w=t.length*size*.6+56,h=size*1.7;return `<g transform="translate(${x},${y})"><g class="${cls}" style="animation-delay:${d}s"><rect x="${-w/2}" y="${-h/2}" width="${w}" height="${h}" rx="16" fill="#fffdf8" stroke="#111" stroke-width="6"/><text y="${size*.36}" text-anchor="middle" font-family="Baloo 2,Nunito,sans-serif" font-weight="700" font-size="${size}" fill="#111">${t}</text></g></g>`;}
+const heart=(x,y,s)=>`<g transform="translate(${x},${y}) scale(${s})"><g class="bounce"><path d="M0,30 C-60,-10 -40,-62 0,-30 C40,-62 60,-10 0,30Z" fill="#e04f5f" stroke="#111" stroke-width="4"/></g></g>`;
+const spark=(x,y,s,d)=>`<g transform="translate(${x},${y}) scale(${s})"><g class="tw" style="animation-delay:${d}s"><path d="M0,-22 L6,-6 L22,0 L6,6 L0,22 L-6,6 L-22,0 L-6,-6Z" fill="#fff" stroke="#111" stroke-width="3"/></g></g>`;
+function lvlBadge(t,first){return `<g transform="translate(40,34)"><g class="${first?'pop':''}"><rect width="${t.length*17+40}" height="56" rx="28" fill="#ffd34d" stroke="#111" stroke-width="5"/><text x="${(t.length*17+40)/2}" y="38" text-anchor="middle" font-family="Baloo 2,Nunito,sans-serif" font-weight="700" font-size="30" fill="#111">${t}</text></g></g>`;}
+const overlay=()=>'<rect class="lighton" width="1280" height="720" fill="#0d1117"/>';
+const ring=(x,y,d)=>`<circle class="ringx" style="animation-delay:${d}s" cx="${x}" cy="${y}" r="30" fill="none" stroke="#e04f5f" stroke-width="6"/>`;
+const qmark=(x,y,s)=>`<g transform="translate(${x},${y}) scale(${s})"><g class="bounce"><text text-anchor="middle" font-family="Baloo 2,Nunito,sans-serif" font-weight="700" font-size="120" fill="#e04f5f" stroke="#111" stroke-width="4">?</text></g></g>`;
+// ---------- çocuk karikatürleri (isimsiz) ----------
+const SK='#f3cba8';
+const L2=(x1,y1,x2,y2,w,c,cls='')=>`<g class="${cls}"><line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${K}" stroke-width="${w+7}" stroke-linecap="round"/><line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${c}" stroke-width="${w}" stroke-linecap="round"/></g>`;
+function kface(cx,cy,r){const e=(ex)=>`<g class="eye"><circle cx="${ex}" cy="${cy+r*.12}" r="${r*.21}" fill="#fff" stroke="${K}" stroke-width="3"/><circle cx="${ex+r*.03}" cy="${cy+r*.14}" r="${r*.13}" fill="#2a1a12"/><circle cx="${ex+r*.07}" cy="${cy+r*.07}" r="${r*.045}" fill="#fff"/></g>`;
+ return e(cx-r*.36)+e(cx+r*.36)+`<ellipse cx="${cx-r*.6}" cy="${cy+r*.45}" rx="${r*.13}" ry="${r*.08}" fill="#f29a9a" opacity=".7"/><ellipse cx="${cx+r*.6}" cy="${cy+r*.45}" rx="${r*.13}" ry="${r*.08}" fill="#f29a9a" opacity=".7"/><path d="M${cx-r*.22},${cy+r*.47} Q${cx},${cy+r*.7} ${cx+r*.22},${cy+r*.47}" fill="none" stroke="${K}" stroke-width="3.5" stroke-linecap="round"/>`;}
+function khead(cx,cy,r,hair){let s=`<circle cx="${cx-r*.97}" cy="${cy+r*.12}" r="${r*.2}" fill="${SK}" stroke="${K}" stroke-width="4"/><circle cx="${cx+r*.97}" cy="${cy+r*.12}" r="${r*.2}" fill="${SK}" stroke="${K}" stroke-width="4"/>`;
+ if(hair==='pig')s+=[-1,1].map(d=>`<circle cx="${cx+d*r*1.12}" cy="${cy+r*.35}" r="${r*.3}" fill="#4a2f1f" stroke="${K}" stroke-width="4"/><circle cx="${cx+d*r*.95}" cy="${cy+r*.2}" r="${r*.09}" fill="#f2a1c0" stroke="${K}" stroke-width="2.5"/>`).join('');
+ s+=`<circle cx="${cx}" cy="${cy}" r="${r}" fill="${SK}" stroke="${K}" stroke-width="4.5"/>`;
+ const H={baris:['#5a3a24',`M${cx-r*1.04},${cy+r*.2} C${cx-r*1.2},${cy-r*1.25} ${cx+r*1.2},${cy-r*1.3} ${cx+r*1.04},${cy+r*.2} L${cx+r*.92},${cy-r*.12} Q${cx+r*.62},${cy-r*.02} ${cx+r*.45},${cy-r*.28} Q${cx+r*.2},${cy-r*.05} ${cx-r*.02},${cy-r*.26} Q${cx-r*.25},${cy-r*.04} ${cx-r*.48},${cy-r*.26} Q${cx-r*.68},${cy-r*.02} ${cx-r*.92},${cy-r*.12} Z`],
+  mert:['#9a7650',`M${cx-r*1.02},${cy-r*.05} C${cx-r*1.05},${cy-r*1.2} ${cx+r*1.05},${cy-r*1.25} ${cx+r*1.02},${cy-r*.05} Q${cx+r*.8},${cy-r*.5} ${cx+r*.3},${cy-r*.5} Q${cx-r*.1},${cy-r*.62} ${cx-r*.4},${cy-r*.48} Q${cx-r*.8},${cy-r*.45} ${cx-r*1.02},${cy-r*.05} Z`],
+  pig:['#4a2f1f',`M${cx-r*1.03},${cy+r*.3} C${cx-r*1.15},${cy-r*1.25} ${cx+r*1.15},${cy-r*1.25} ${cx+r*1.03},${cy+r*.3} Q${cx+r*.9},${cy-r*.35} ${cx+r*.05},${cy-r*.55} L${cx},${cy-r*.95} L${cx-r*.05},${cy-r*.55} Q${cx-r*.9},${cy-r*.35} ${cx-r*1.03},${cy+r*.3} Z`],
+  baby:['#8a6240',`M${cx-r*.9},${cy-r*.25} C${cx-r*.9},${cy-r*1.15} ${cx+r*.9},${cy-r*1.15} ${cx+r*.9},${cy-r*.25} Q${cx+r*.5},${cy-r*.6} ${cx+r*.15},${cy-r*.4} Q${cx-r*.1},${cy-r*.7} ${cx-r*.35},${cy-r*.42} Q${cx-r*.65},${cy-r*.6} ${cx-r*.9},${cy-r*.25} Z`]};
+ if(hair==='curly'){const c='#4b3020';for(let a=-170;a<=-10;a+=20){const t=a*Math.PI/180;s+=`<circle cx="${cx+Math.cos(t)*r*.92}" cy="${cy+Math.sin(t)*r*.88+r*.05}" r="${r*.28}" fill="${c}" stroke="${K}" stroke-width="3.5"/>`;}
+  s+=`<path d="M${cx-r*.85},${cy-r*.1} C${cx-r*.8},${cy-r*.95} ${cx+r*.8},${cy-r*.95} ${cx+r*.85},${cy-r*.1} Q${cx},${cy-r*.45} ${cx-r*.85},${cy-r*.1}Z" fill="${c}"/><circle cx="${cx+r*.1}" cy="${cy-r*1.12}" r="${r*.22}" fill="${c}" stroke="${K}" stroke-width="3.5"/><circle cx="${cx+r*.1}" cy="${cy-r*.92}" r="${r*.1}" fill="#f2a1c0" stroke="${K}" stroke-width="2.5"/>`;}
+ else{const [c,d]=H[hair];s+=`<path d="${d}" fill="${c}" stroke="${K}" stroke-width="4.5" stroke-linejoin="round"/>`;}
+ if(hair==='baby')s+=`<path d="M${cx},${cy-r*.98} q${r*.15},${-r*.3} ${r*.35},${-r*.2}" fill="none" stroke="#8a6240" stroke-width="5" stroke-linecap="round"/>`;
+ return s+kface(cx,cy,r);}
+function kid(o){const {x,g,h}=o,r=h*.19,cy=g-h+r,tT=cy+r*.92,tw=h*.34,th=h*.29,tB=tT+th,sl=o.sleeve||o.top;let s='';
+ s+=L2(x-h*.07,tB-h*.03,x-h*.075,g-h*.06,h*.12,o.pants)+L2(x+h*.07,tB-h*.03,x+h*.075,g-h*.06,h*.12,o.pants);
+ s+=`<ellipse cx="${x-h*.09}" cy="${g-h*.03}" rx="${h*.09}" ry="${h*.045}" fill="${o.shoes}" stroke="${K}" stroke-width="4"/><ellipse cx="${x+h*.09}" cy="${g-h*.03}" rx="${h*.09}" ry="${h*.045}" fill="${o.shoes}" stroke="${K}" stroke-width="4"/>`;
+ s+=L2(x-tw/2+h*.03,tT+h*.05,x-tw/2-h*.03,tT+th*.82,h*.085,sl)+`<circle cx="${x-tw/2-h*.03}" cy="${tT+th*.82+h*.03}" r="${h*.045}" fill="${SK}" stroke="${K}" stroke-width="3.5"/>`;
+ if(o.banana)s+=`<path d="M${x-tw/2-h*.08},${tT+th*.9} q${h*.02},${-h*.16} ${h*.1},${-h*.2} q${-h*.03},${h*.1} ${-h*.06},${h*.21}Z" fill="#ffd34d" stroke="${K}" stroke-width="3.5" stroke-linejoin="round"/>`;
+ s+=`<rect x="${x-tw/2}" y="${tT}" width="${tw}" height="${th}" rx="${h*.07}" fill="${o.top}" stroke="${K}" stroke-width="4.5"/>`;
+ if(o.scarf)s+=`<rect x="${x-r*.62}" y="${tT-h*.03}" width="${r*1.24}" height="${h*.08}" rx="${h*.035}" fill="${o.scarf}" stroke="${K}" stroke-width="4"/>`;
+ if(o.collar)s+=`<path d="M${x-r*.6},${tT+2} q${r*.15},${h*.06} ${r*.3},0 q${r*.15},${h*.06} ${r*.3},0 q${r*.15},${h*.06} ${r*.3},0 q${r*.15},${h*.06} ${r*.3},0" fill="#fff" stroke="${K}" stroke-width="3"/>`;
+ const sx=x+tw/2-h*.03,sy=tT+h*.05;
+ if(o.wave)s+=L2(sx,sy,sx+h*.13,sy-h*.17,h*.085,sl,'wv').replace(/<\/g>$/,`<circle cx="${sx+h*.13}" cy="${sy-h*.2}" r="${h*.05}" fill="${SK}" stroke="${K}" stroke-width="3.5"/></g>`);
+ else s+=L2(sx,sy,sx+h*.03,tT+th*.82,h*.085,sl)+`<circle cx="${sx+h*.03}" cy="${tT+th*.82+h*.03}" r="${h*.045}" fill="${SK}" stroke="${K}" stroke-width="3.5"/>`;
+ return s+khead(x,cy,r,o.hair);}
+function kbaby(x,g,h){const r=h*.3,cy=g-h+r,by=cy+r*1.55;
+ return `<ellipse cx="${x-h*.2}" cy="${g-h*.06}" rx="${h*.16}" ry="${h*.08}" fill="#2b3a63" stroke="${K}" stroke-width="4"/><ellipse cx="${x+h*.2}" cy="${g-h*.06}" rx="${h*.16}" ry="${h*.08}" fill="#2b3a63" stroke="${K}" stroke-width="4"/><ellipse cx="${x}" cy="${by}" rx="${h*.27}" ry="${h*.25}" fill="url(#stp)" stroke="${K}" stroke-width="4.5"/>`+L2(x-h*.24,by-h*.1,x-h*.32,by+h*.05,h*.09,'#f5c518')+L2(x+h*.24,by-h*.1,x+h*.32,by+h*.05,h*.09,'#f5c518')+`<circle cx="${x-h*.32}" cy="${by+h*.09}" r="${h*.06}" fill="${SK}" stroke="${K}" stroke-width="3.5"/><circle cx="${x+h*.32}" cy="${by+h*.09}" r="${h*.06}" fill="${SK}" stroke="${K}" stroke-width="3.5"/>`+khead(x,cy,r,'baby');}
+const STP='<defs><pattern id="stp" width="28" height="10" patternUnits="userSpaceOnUse"><rect width="14" height="10" fill="#1f2f5c"/><rect x="14" width="14" height="10" fill="#f5c518"/></pattern></defs>';
+function kids(sc=1,dx=0,dy=0){return `<g transform="translate(${dx},${dy}) scale(${sc})">${STP}`+
+ kid({x:300,g:650,h:370,hair:'mert',top:'#f4f4f2',pants:'#7a1f2b',shoes:'#8a8f96'})+
+ kid({x:500,g:655,h:310,hair:'baris',top:'#3e7d5a',sleeve:'#2b3a63',pants:'#2b3a63',shoes:'#222',scarf:'#8c8f94',wave:true})+
+ kbaby(650,690,150)+
+ kid({x:810,g:655,h:280,hair:'pig',top:'#f4f4f2',pants:'#4a2240',shoes:'#b88a5a',wave:true})+
+ kid({x:985,g:660,h:225,hair:'curly',top:'#9b8172',pants:'#8c7062',shoes:'#f4a6c0',collar:true,banana:true})+'</g>';}
+// ---------- deniz samuru çizim yardımcıları ----------
+const OB='#8a5a3c',OD='#6e452c',OF='#ead8c2',PUP='#c9a27a';
+const ol=(d,w,c)=>`<path d="${d}" fill="none" stroke="#111" stroke-width="${w+7}" stroke-linecap="round" stroke-linejoin="round"/><path d="${d}" fill="none" stroke="${c}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round"/>`;
+function ohead(cx,cy,r,o={}){
+  const eyes=o.sleep||o.cover?`<path d="M${cx-r*.42},${cy-r*.05} q${r*.14},${r*.12} ${r*.28},0 M${cx+r*.14},${cy-r*.05} q${r*.14},${r*.12} ${r*.28},0" fill="none" stroke="#111" stroke-width="4" stroke-linecap="round"/>`
+   :`<g class="eye"><circle cx="${cx-r*.3}" cy="${cy-r*.1}" r="${r*.14}" fill="#111"/><circle cx="${cx+r*.3}" cy="${cy-r*.1}" r="${r*.14}" fill="#111"/><circle cx="${cx-r*.26}" cy="${cy-r*.15}" r="${r*.05}" fill="#fff"/><circle cx="${cx+r*.34}" cy="${cy-r*.15}" r="${r*.05}" fill="#fff"/></g>`;
+  let s=`<circle cx="${cx-r*.78}" cy="${cy-r*.62}" r="${r*.2}" fill="${o.c||OB}" stroke="#111" stroke-width="4"/><circle cx="${cx+r*.78}" cy="${cy-r*.62}" r="${r*.2}" fill="${o.c||OB}" stroke="#111" stroke-width="4"/>`;
+  s+=`<circle cx="${cx}" cy="${cy}" r="${r}" fill="${o.face||OF}" stroke="#111" stroke-width="4.5"/>`+eyes;
+  s+=`<ellipse cx="${cx}" cy="${cy+r*.32}" rx="${r*.36}" ry="${r*.26}" fill="#fff" stroke="#111" stroke-width="3"/><ellipse cx="${cx}" cy="${cy+r*.18}" rx="${r*.14}" ry="${r*.1}" fill="#2a1a12"/>`;
+  s+=`<path d="M${cx},${cy+r*.28} q-${r*.1},${r*.14} -${r*.2},${r*.06} M${cx},${cy+r*.28} q${r*.1},${r*.14} ${r*.2},${r*.06}" fill="none" stroke="#111" stroke-width="3" stroke-linecap="round"/>`;
+  s+=`<g stroke="#111" stroke-width="2" stroke-linecap="round"><line x1="${cx-r*.35}" y1="${cy+r*.3}" x2="${cx-r*.95}" y2="${cy+r*.2}"/><line x1="${cx-r*.35}" y1="${cy+r*.38}" x2="${cx-r*.95}" y2="${cy+r*.45}"/><line x1="${cx+r*.35}" y1="${cy+r*.3}" x2="${cx+r*.95}" y2="${cy+r*.2}"/><line x1="${cx+r*.35}" y1="${cy+r*.38}" x2="${cx+r*.95}" y2="${cy+r*.45}"/></g>`;
+  if(o.cover)s+=`<ellipse cx="${cx-r*.32}" cy="${cy-r*.08}" rx="${r*.3}" ry="${r*.22}" fill="${OD}" stroke="#111" stroke-width="3.5"/><ellipse cx="${cx+r*.32}" cy="${cy-r*.08}" rx="${r*.3}" ry="${r*.22}" fill="${OD}" stroke="#111" stroke-width="3.5"/>`;
+  if(o.cry)s+=`<path d="M${cx-r*.2},${cy+r*.42} q${r*.2},${r*.28} ${r*.4},0 Z" fill="#c94a5a" stroke="#111" stroke-width="3"/>`;
+  return s;
+}
+// sırtüstü yüzen samur (sağa bakan). o: pup, rock, clam, kelp, sleep, cover, hold('L'|'R'), comb, c
+function sotter(x,y,s,o={}){
+  const c=o.c||OB;let g='';
+  g+=`<path d="M-150,-10 Q-205,-30 -215,-62 Q-185,-48 -150,-38 Z" fill="${OD}" stroke="#111" stroke-width="4" stroke-linejoin="round"/>`;
+  g+=`<path d="M-120,-30 q-30,-55 -10,-80 q20,15 30,70 Z" fill="${OD}" stroke="#111" stroke-width="4" stroke-linejoin="round"/>`;
+  g+=`<ellipse cx="0" cy="-10" rx="150" ry="48" fill="${c}" stroke="#111" stroke-width="5"/>`;
+  g+=`<ellipse cx="10" cy="-30" rx="105" ry="20" fill="${o.face?o.face:'#a87452'}" opacity=".55"/>`;
+  if(o.kelp)g+=`<g stroke="#3f8a3a" stroke-width="16" stroke-linecap="round" fill="none"><path d="M-80,-60 q10,60 -10,90"/><path d="M40,-62 q-15,60 10,92"/></g><g stroke="#111" stroke-width="2" fill="none"><path d="M-88,-60 q10,60 -10,90"/></g>`;
+  if(o.pup)g+=`<g transform="translate(-40,-80)">${pup(0,0,.75,{inner:1,sleep:o.pupSleep,cls:'bob2'})}</g>`;
+  if(o.rock)g+=`<ellipse cx="-10" cy="-62" rx="44" ry="22" fill="#9aa1a8" stroke="#111" stroke-width="4"/>`;
+  if(o.clam)g+=`<g class="${o.tap?'tap':''}"><path d="M40,-110 q30,-30 60,0 q-30,18 -60,0 Z" fill="#2f3f6e" stroke="#111" stroke-width="4"/></g>`;
+  // ön patiler
+  if(o.cover);else if(o.pup)g+=ol('M75,-40 Q50,-50 25,-46',22,OD);else if(o.hold==='R')g+=ol('M40,0 Q170,40 290,30',22,OD);
+  else if(o.comb)g+=`<g class="comb">${ol('M60,-40 Q20,-75 -30,-52',22,OD)}</g>`+ol('M85,-40 Q60,-85 30,-70',22,OD);
+  else g+=ol('M60,-40 Q40,-75 20,-70',22,OD)+ol('M85,-40 Q70,-85 50,-82',22,OD);
+  g+=ohead(185,-30,52,{sleep:o.sleep,cover:o.cover,cry:o.cry});
+  return `<g transform="translate(${x},${y}) scale(${o.flip?-s:s},${s})"><g class="${o.cls||'float'}">${g}</g></g>`;
+}
+// yüzüstü yüzen / dalan samur (sağa bakan)
+function dotter(x,y,s,o={}){
+  const c=o.c||OB;let g='';
+  g+=`<path d="M-150,0 Q-215,10 -235,-10 Q-205,-28 -150,-22 Z" fill="${OD}" stroke="#111" stroke-width="4"/>`;
+  g+=`<g class="kick"><path d="M-130,10 q-40,30 -80,25 q20,-25 60,-40 Z" fill="${OD}" stroke="#111" stroke-width="4"/></g>`;
+  g+=`<ellipse cx="0" cy="0" rx="150" ry="44" fill="${c}" stroke="#111" stroke-width="5"/>`;
+  g+=ol('M70,25 Q95,60 120,55',20,OD)+ol('M20,28 Q30,62 55,62',20,OD);
+  if(o.rock)g+=`<ellipse cx="80" cy="45" rx="24" ry="14" fill="#9aa1a8" stroke="#111" stroke-width="3.5"/>`;
+  g+=ohead(175,-20,48,{});
+  return `<g transform="translate(${x},${y}) rotate(${o.rot||0}) scale(${o.flip?-s:s},${s})"><g class="${o.cls||'swim2'}">${g}</g></g>`;
+}
+function pup(x,y,s,o={}){
+  let g='';for(let a=0;a<360;a+=30){const t=a*Math.PI/180;g+=`<circle cx="${(Math.cos(t)*62).toFixed(0)}" cy="${(Math.sin(t)*36).toFixed(0)}" r="16" fill="${PUP}" stroke="#111" stroke-width="3.5"/>`;}
+  g+=`<ellipse cx="0" cy="0" rx="62" ry="36" fill="${PUP}"/>`;
+  if(o.kelp)g+=`<g stroke="#3f8a3a" stroke-width="13" stroke-linecap="round" fill="none"><path d="M-30,-40 q10,45 -6,80"/><path d="M28,-40 q-12,45 6,80"/></g>`;
+  g+=ohead(70,-12,34,{face:'#f1e4d3',c:PUP,sleep:o.sleep,cry:o.cry});
+  return `<g transform="translate(${x},${y}) scale(${o.flip?-s:s},${s})"><g class="${o.cls||(o.inner?'':'float')}">${g}</g></g>`;
+}
+const sky=(night)=>night?`<rect width="1280" height="720" fill="#1d2b4f"/>${[...Array(26)].map((_,i)=>`<circle class="tw2" style="animation-delay:${(i%7)*.3}s" cx="${(i*197)%1280}" cy="${20+(i*83)%280}" r="${2+i%3}" fill="#fff6c8"/>`).join('')}<circle cx="1120" cy="100" r="48" fill="#fff6c8" stroke="#111" stroke-width="4"/>`:`<rect width="1280" height="720" fill="#cfe9f2"/><circle cx="1150" cy="90" r="52" fill="#ffd34d" stroke="#111" stroke-width="5"/>`;
+function sea(o={}){let w='';for(let i=0;i<8;i++)w+=`<path class="rip" style="animation-delay:${i*.3}s" d="M${60+i*160},${380+(i%3)*80} q30,-10 60,0" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".7"/>`;
+  return sky(o.night)+`<g class="wavebob"><path d="M0,330 Q80,312 160,330 T320,330 T480,330 T640,330 T800,330 T960,330 T1120,330 T1280,330 T1440,330 L1440,720 L0,720 Z" fill="${o.night?'#24476e':'#4f9cc4'}" stroke="#111" stroke-width="5"/></g>${w}`;}
+function kelpStalk(x,h,d=0){return `<g class="sway" style="animation-delay:${d}s;transform-origin:${x}px 720px"><path d="M${x},720 C${x-30},${720-h*.3} ${x+30},${720-h*.6} ${x},${720-h}" fill="none" stroke="#111" stroke-width="16" stroke-linecap="round"/><path d="M${x},720 C${x-30},${720-h*.3} ${x+30},${720-h*.6} ${x},${720-h}" fill="none" stroke="#3f8a3a" stroke-width="10" stroke-linecap="round"/>${[.25,.45,.65,.85].map((f,i)=>`<ellipse cx="${x+(i%2?28:-28)}" cy="${720-h*f}" rx="28" ry="10" transform="rotate(${i%2?-25:25} ${x+(i%2?28:-28)} ${720-h*f})" fill="#5aa64a" stroke="#111" stroke-width="3"/>`).join('')}<circle cx="${x}" cy="${720-h}" r="10" fill="#c9b24a" stroke="#111" stroke-width="3"/></g>`;}
+function underK(o={}){let b='';for(let i=0;i<8;i++)b+=`<circle class="rise" style="animation-delay:${i*.45}s" cx="${100+i*150}" cy="${600-(i%3)*40}" r="${6+i%3*3}" fill="none" stroke="#fff" stroke-width="3"/>`;
+  let k='';if(!o.bare)[60,190,330,980,1110,1230].forEach((x,i)=>k+=kelpStalk(x,480+(i%3)*90,i*.4));
+  return `<rect width="1280" height="720" fill="#3f86ad"/><rect width="1280" height="70" fill="#7fc0dd"/><path d="M0,70 Q160,56 320,70 T640,70 T960,70 T1280,70" fill="none" stroke="#111" stroke-width="5"/><path d="M0,640 Q320,620 640,640 T1280,634 L1280,720 L0,720Z" fill="#c9b07e" stroke="#111" stroke-width="5"/>${k}${b}`;}
+const urchin=(x,y,s,cls='')=>`<g transform="translate(${x},${y}) scale(${s})"><g class="${cls}">${[...Array(16)].map((_,i)=>{const t=i*Math.PI/8;return `<line x1="0" y1="0" x2="${(Math.cos(t)*46).toFixed(0)}" y2="${(Math.sin(t)*46).toFixed(0)}" stroke="#4a2a5e" stroke-width="5" stroke-linecap="round"/>`}).join('')}<circle r="26" fill="#7a3f9a" stroke="#111" stroke-width="4"/></g></g>`;
+const clam=(x,y,s,cls='')=>`<g transform="translate(${x},${y}) scale(${s})"><g class="${cls}"><path d="M-40,0 q40,-46 80,0 q-40,26 -80,0 Z" fill="#2f3f6e" stroke="#111" stroke-width="4"/><path d="M-26,-8 q26,-24 52,0" fill="none" stroke="#5a6b9e" stroke-width="3"/></g></g>`;
+const rock=(x,y,s)=>`<g transform="translate(${x},${y}) scale(${s})"><ellipse rx="44" ry="24" fill="#9aa1a8" stroke="#111" stroke-width="4"/><ellipse cx="-12" cy="-8" rx="12" ry="5" fill="#c3c8cd"/></g>`;
+const fish=(x,y,s,c,cls='')=>`<g transform="translate(${x},${y}) scale(${s})"><g class="${cls}"><path d="M-40,0 L-70,-22 L-70,22 Z" fill="${c}" stroke="#111" stroke-width="4" stroke-linejoin="round"/><ellipse rx="45" ry="26" fill="${c}" stroke="#111" stroke-width="4"/><circle cx="22" cy="-6" r="6" fill="#111"/></g></g>`;
+const crab=(x,y,s)=>`<g transform="translate(${x},${y}) scale(${s})"><g class="bob">${[-1,1].map(d=>`<path d="M${d*30},0 l${d*30},18 M${d*30},8 l${d*26},26 M${d*26},-6 q${d*30},-30 ${d*44},-24" fill="none" stroke="#111" stroke-width="5" stroke-linecap="round"/><circle cx="${d*72}" cy="-30" r="14" fill="#e0603f" stroke="#111" stroke-width="4"/>`).join('')}<ellipse rx="40" ry="24" fill="#e0603f" stroke="#111" stroke-width="4"/><circle cx="-10" cy="-24" r="6" fill="#111"/><circle cx="10" cy="-24" r="6" fill="#111"/></g></g>`;
+const sugar=(x,y,s)=>`<g transform="translate(${x},${y}) scale(${s})"><rect x="-55" y="-75" width="110" height="150" rx="8" fill="#fff" stroke="#111" stroke-width="5"/><rect x="-55" y="-30" width="110" height="50" fill="#e04f5f" stroke="#111" stroke-width="4"/><text y="4" text-anchor="middle" font-family="Baloo 2,Nunito,sans-serif" font-weight="700" font-size="30" fill="#fff">ŞEKER</text></g>`;
+const stamp=(x,y,s)=>`<g transform="translate(${x},${y}) scale(${s})"><rect x="-70" y="-85" width="140" height="170" fill="#fff" stroke="#111" stroke-width="5" stroke-dasharray="10 6"/><rect x="-52" y="-66" width="104" height="132" fill="${OB}"/>${[...Array(60)].map((_,i)=>`<line x1="${-48+(i%12)*8.5}" y1="${-62+Math.floor(i/12)*26}" x2="${-46+(i%12)*8.5}" y2="${-44+Math.floor(i/12)*26}" stroke="#5a3a24" stroke-width="2.5"/>`).join('')}</g>`;
+function whale(x,y,s){return `<g transform="translate(${x},${y}) scale(${s})"><path d="M-200,0 C-200,-80 120,-90 180,-20 L240,-60 L230,20 L180,10 C120,70 -200,80 -200,0Z" fill="#4b5d7a" stroke="#111" stroke-width="6"/><path d="M-170,0 C-170,-58 110,-66 160,-14 C110,48 -170,58 -170,0Z" fill="#f2d27a" stroke="#111" stroke-width="3"/><path d="M-140,0 C-140,-40 90,-46 130,-10 C90,30 -140,40 -140,0Z" fill="#c25b5b"/></g>`;}
+function pacific(){const lab=(t,x,y)=>`<text x="${x}" y="${y}" text-anchor="middle" font-family="Baloo 2,Nunito,sans-serif" font-weight="700" font-size="34" fill="#111">${t}</text>`;
+ return `<rect width="1280" height="720" fill="#bfe3f0"/><path d="M0,0 L520,0 L470,90 L380,190 L330,300 L250,380 L200,470 L120,520 L0,540 Z" fill="#a5c77a" stroke="#111" stroke-width="6" stroke-linejoin="round"/><path d="M230,470 l40,-30 l35,25 l-20,60 l-40,10 Z" fill="#a5c77a" stroke="#111" stroke-width="5"/><path d="M760,0 L1280,0 L1280,720 L1150,720 L1120,560 L1060,430 L980,330 L900,250 L880,160 L800,110 Z" fill="#a5c77a" stroke="#111" stroke-width="6" stroke-linejoin="round"/>`+lab('RUSYA',210,170)+lab('JAPONYA',230,620)+lab('ALASKA',1000,110)+lab('KALİFORNİYA',1150,640)+[[450,140],[600,95],[900,330],[1050,520],[330,420]].map(([a,b],i)=>`<g class="pop" style="animation-delay:${.6+i*.5}s">${sotter(a,b,.3,{})}</g>`).join('');}
+const omini=(k,x,y,w,d)=>`<g class="pop" style="animation-delay:${d}s"><rect x="${x-6}" y="${y-6}" width="${w+12}" height="${w*9/16+12}" rx="14" fill="#fffdf8" stroke="#111" stroke-width="5"/><svg x="${x}" y="${y}" width="${w}" height="${w*9/16}" viewBox="0 0 1280 720">${S[k].d()}</svg></g>`;
+function river(){return `<rect width="1280" height="720" fill="#cfe9f2"/><circle cx="1150" cy="90" r="52" fill="#ffd34d" stroke="#111" stroke-width="5"/><path d="M0,250 Q200,215 420,245 T860,240 T1280,235 L1280,330 L0,330Z" fill="#7fb06a" stroke="#111" stroke-width="4"/>${[100,260,880,1060].map(x=>`<g><rect x="${x-8}" y="190" width="16" height="70" fill="#7a5638" stroke="#111" stroke-width="3"/><circle cx="${x}" cy="180" r="40" fill="#5f9e3a" stroke="#111" stroke-width="4"/></g>`).join('')}<path d="M0,330 L1280,330 L1280,500 L0,500 Z" fill="#6fb7d6"/><line x1="0" y1="330" x2="1280" y2="330" stroke="#111" stroke-width="4"/>${[0,1,2,3,4].map(i=>`<path class="flow" style="animation-delay:${i*.4}s" d="M${100+i*240},${370+(i%2)*60} q30,-10 60,0" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"/>`).join('')}<path d="M0,500 Q320,480 640,498 T1280,492 L1280,720 L0,720Z" fill="#a5c77a" stroke="#111" stroke-width="5"/>`;}
+function riverOtterHead(x,y,s){return `<g transform="translate(${x},${y}) scale(${s})"><g class="peek"><path d="M-70,10 Q-70,-80 0,-80 Q70,-80 70,10 Z" fill="#6e452c" stroke="#111" stroke-width="5"/>${ohead(0,-50,46,{face:'#9a6a46',c:'#6e452c'})}</g><ellipse cx="0" cy="10" rx="90" ry="12" fill="#6fb7d6"/><path d="M-90,10 q20,-12 40,0 q20,12 40,0 q20,-12 40,0 q20,12 40,0" fill="none" stroke="#fff" stroke-width="4"/></g>`;}
+
+// ---------- sahneler ----------
+const LG='Giriş',L1='Seviye 1',L2l='Seviye 2',L3='Seviye 3',L4='Seviye 4',L5='Seviye 5',L6='Seviye 6',L7='Seviye 7',LF='Final';
+const SC=[
+{l:LG,d:()=>sea()+`<g class="zoomout">${sotter(640,420,1.3,{pup:1})}</g>`},
+{l:LG,d:()=>sea()+sotter(520,440,1.25,{pup:1})+sugar(1050,250,.9)+card('1,5–2 KİLO',1050,120,46,1)+card('YENİ DOĞAN',300,140,46,.4)},
+{l:LG,d:()=>sea()+sotter(640,450,1.5,{pup:1})+heart(640,150,1.2)},
+{l:L1,d:()=>sea()+sotter(620,450,1.5,{pup:1,comb:1})+[0,1,2].map(i=>`<circle class="rise" style="animation-delay:${i*.5}s" cx="${600+i*24}" cy="300" r="8" fill="#fff" stroke="#111" stroke-width="2"/>`).join('')+qmark(1050,250,1)},
+{l:L1,d:()=>sea()+stamp(380,470,1.6)+card('≈ 1.000.000 TÜY',880,300,52,1)+card('BİR PUL KADAR YERDE',880,470,40,1.8)},
+{l:L1,d:()=>sea()+pup(640,360,1.6,{cls:'cork'})+card('BATAMAZSIN!',640,130,60,1.2)},
+{l:L1,d:()=>underK({bare:1})+whale(400,300,1.1)+card('YAĞ',400,470,44,.6)+dotter(950,350,1.2,{})+card('KÜRK',950,470,44,1.2)},
+{l:L2l,d:()=>sea()+sotter(520,440,1.2,{pup:1})+`<g class="fadein" style="animation-delay:1.5s">${qmark(900,240,1.1)}</g>`},
+{l:L2l,d:()=>sea()+kelpStalk(260,420,0)+kelpStalk(1040,420,.4)+pup(640,380,1.5,{kelp:1})},
+{l:L2l,d:()=>sea()+pup(380,360,1.1,{kelp:1,cry:1})+[0,1,2].map(i=>ring(470,320,i*.5)).join('')+`<g class="divein">${dotter(900,600,.8,{rot:-30})}</g>`},
+{l:L3,d:()=>sea()+pup(560,360,1.3,{cls:'cork'})+card('4 HAFTALIK',640,130,54,.6)},
+{l:L3,d:()=>underK()+`<g class="divein2">${dotter(640,280,1,{rot:30})}</g>`+card('YETİŞKİN TÜYLER',640,640,44,1.2)},
+{l:L3,d:()=>underK()+fish(640,300,.9,'#f2a33a','swimx')+fish(820,420,.7,'#6fb3d2','swimx')+card('YOSUN ORMANI',640,120,56,.8)},
+{l:L3,d:()=>underK()+fish(500,260,.8,'#f2a33a','swimx')+crab(700,600,.9)+urchin(900,600,1)+urchin(450,610,.8)+dotter(620,380,.9,{})},
+{l:L4,d:()=>underK()+dotter(560,420,1,{rot:20})+clam(820,600,1.1)+`<g class="fadein" style="animation-delay:2s">${card('SERT KABUK!',880,200,48,0)}</g>`},
+{l:L4,d:()=>sea()+rock(1000,600,1.2)+sotter(560,460,1.4,{rock:1})},
+{l:L4,d:()=>sea()+sotter(620,470,1.6,{rock:1,clam:1,tap:1})+[0,1,2].map(i=>`<g class="pop" style="animation-delay:${.4+i*.6}s"><text x="${760+i*170}" y="${250-i*45}" font-family="Baloo 2,Nunito,sans-serif" font-weight="700" font-size="64" fill="#e04f5f" stroke="#111" stroke-width="3">TAK!</text></g>`).join('')},
+{l:L4,d:()=>sea()+sotter(560,470,1.5,{rock:1,clam:1})+card('MASA',300,200,48,.6)+card('ÇEKİÇ',820,200,48,1.2)+spark(1050,350,1,2)},
+{l:L4,d:()=>underK()+dotter(640,380,1.5,{rock:1})+`<g class="pop" style="animation-delay:1s"><circle cx="760" cy="450" r="70" fill="none" stroke="#e04f5f" stroke-width="7"/></g>`+card('CEP!',940,560,60,1.4)},
+{l:L4,d:()=>sea()+sotter(640,460,1.4,{})+rock(870,350,.9)+heart(870,250,.8)},
+{l:L5,d:()=>sea()+sotter(420,450,1.1,{})+dotter(940,470,.9,{cls:'swimaway'})+card('6 AYLIK',640,130,56,.6)},
+{l:L5,d:()=>sea()+sotter(470,470,1.3,{clam:1})+[0,1,2,3].map(i=>`<g class="dropin" style="animation-delay:${.4+i*.5}s">${i%2?clam(860+i*70,300+(i%2)*80,.8):urchin(860+i*70,300,.6)}</g>`).join('')+card('GÜNDE ¼ KİLON',900,130,46,2.6)},
+{l:L5,d:()=>sea()+sotter(640,460,1.5,{comb:1})+spark(500,330,1,1)+spark(800,300,1.2,1.6)},
+{l:L6,d:()=>sea({night:1})+sotter(380,440,.8,{})+sotter(850,470,.8,{flip:true,cls:'float2'})+sotter(620,560,.8,{cls:'float2'})},
+{l:L6,d:()=>sea({night:1})+[...Array(9)].map((_,i)=>sotter(170+(i%5)*240+(Math.floor(i/5)*120),420+Math.floor(i/5)*140,.45,{sleep:1,cls:i%2?'float':'float2',flip:i%3===0})).join('')+card('SAL',640,140,64,1)},
+{l:L6,d:()=>sea({night:1})+kelpStalk(640,420,0)+sotter(350,470,1,{sleep:1,hold:'R'})+sotter(930,470,1,{sleep:1,hold:'R',flip:true,cls:'float'})+heart(640,300,.9)},
+{l:L6,d:()=>sea({night:1})+sotter(640,480,1.6,{cover:1})},
+{l:L7,d:()=>underK()+[...Array(7)].map((_,i)=>urchin(150+i*170,610-(i%2)*30,.9,'bob')).join('')+card('ORMAN TEHLİKEDE!',640,130,48,1)},
+{l:L7,d:()=>underK()+dotter(560,330,1.1,{})+urchin(820,600,.9)+fish(300,250,.8,'#f2a33a','swimx')+card('ORMAN BEKÇİSİ',640,640,48,1.2)},
+{l:L7,d:()=>sea()+sotter(640,470,1.1,{cry:1})+card('2.000',640,150,80,1)},
+{l:L7,d:()=>pacific()},
+{l:LF,d:()=>sea()+sotter(640,470,1.5,{pup:1,comb:1})},
+{l:LF,d:()=>sea()+sotter(520,470,1.3,{})+`<g transform="translate(1000,560)">${[...Array(20)].map((_,i)=>`<g class="pop" style="animation-delay:${.6+i*.12}s"><circle cx="${-90+(i%5)*45}" cy="${-160+Math.floor(i/5)*45}" r="16" fill="#ffd34d" stroke="#111" stroke-width="3"/></g>`).join('')}</g>`+card('20 YIL',1000,160,60,3.2)},
+{l:LF,d:()=>`<rect width="1280" height="720" fill="#cfe9f2"/>`+[[0],[5],[8],[12]].map(([a],i)=>omini(a,80+(i%2)*580,60+Math.floor(i/2)*330,540,i*.6)).join('')},
+{l:LF,d:()=>`<rect width="1280" height="720" fill="#cfe9f2"/>`+[[16],[18],[25],[28]].map(([a],i)=>omini(a,80+(i%2)*580,60+Math.floor(i/2)*330,540,i*.6)).join('')},
+{l:LF,d:()=>river()+riverOtterHead(640,420,1.3)+card('SU SAMURU',640,140,56,1)},
+{l:LF,d:()=>river()+riverOtterHead(820,420,.9)+kids(.78,140,170)}
+];
+
+const TX=["Sen bir deniz samuru olarak doğdun! Hem de çok tuhaf bir yerde: yumuşacık bir yatakta değil, bir yuvada değil... kocaman okyanusun tam ortasında, dalgaların üstünde.","Annen sırtüstü suyun üstünde yüzüyor ve sen onun karnının üstünde yatıyorsun. Minicik bir bebeksin; ağırlığın bir buçuk iki kilo kadar, yani bir paket şeker kadar.","Gözlerin açık, tüylerin kabarık kabarık. Annenin karnı senin hem yatağın, hem salıncağın, hem de sofran. Dalgalar seni yavaş yavaş sallıyor, annen de seni sıcacık tutuyor.","Annen durmadan seni tarıyor. Patileriyle tüylerini kabartıyor, ağzıyla tüylerinin arasına hava üflüyor. Neden mi?","Çünkü senin tüylerin dünyadaki en sık tüyler! Bir posta pulu büyüklüğündeki yerde neredeyse bir milyon tel var.","Annen tüylerinin arasına hava doldurunca sen bir mantar tıpa gibi suyun üstünde hoplayıp duruyorsun. İstesen de batamazsın!","Bu havalı tüyler seni soğuk okyanus suyunda da sıcak tutuyor. Çünkü balinalar gibi kalın bir yağ tabakan yok; seni ısıtan tek şey bu kabarık kürk.","Bir gün annen acıkıyor ve dibe dalıp yemek araması gerekiyor. Ama seni nereye bırakacak? Dalgalar seni alıp götürebilir!","Annen çok akıllı bir şey yapıyor: denizin içinde uzayan dev yosunları sana sarıyor. Yosunlar seni bir battaniye gibi sarıyor ve sen olduğun yerde sallanıyorsun.","Annen aşağıda yemek ararken sen yukarıda küçük bir tekne gibi onu bekliyorsun. Bazen öyle yüksek sesle ağlıyorsun ki annen sesini duyar duymaz hemen yanına geliyor.","Dört haftalık olduğunda yüzmeyi öğrenmeye başlıyorsun. Önce beceremiyorsun; kabarık tüylerin yüzünden suyun altına inemiyor, mantar gibi geri fırlıyorsun!","Ama birkaç ay geçince bebek tüylerin dökülüyor, yerine yetişkin tüylerin çıkıyor. İşte o zaman ilk kez suyun altına dalıyorsun.","Suyun altı bambaşka bir dünya. Dev yosunlar ağaç gibi yukarı doğru uzanıyor; burası bir yosun ormanı!","Aralarında renkli balıklar, yengeçler, deniz kestaneleri var. Annen sana neyin yenir olduğunu tek tek gösteriyor.","Ve şimdi en eğlenceli kısım: yemek zamanı! Dibe dalıyorsun, bir midye ya da istiridye buluyorsun. Ama bir sorun var: kabuğu çok sert, açılmıyor.","Annen sana bir sır öğretiyor. Dipten düz bir taş da alıyorsun. Sonra yüzeye çıkıyorsun, sırtüstü yatıyorsun ve taşı karnının üstüne koyuyorsun.","Midyeyi tutup taşa vuruyorsun: tak, tak, tak! Ve kabuk çatlıyor!","Karnın senin masan oluyor, taş da senin çekicin. Alet kullanabilen çok az hayvan var ve sen onlardan birisin!","Bir sırrın daha var: koltuk altında bir cep! Kolunun altındaki deride gevşek bir kısım var; dibe dalınca bulduğun yemekleri ve en sevdiğin taşı oraya koyuyorsun.","Taşını kaybetmemek için onu hep yanında taşıyorsun.","Altı aylık olduğunda artık kocaman bir samursun. Annenden ayrılıp kendi başına yaşama zamanı geldi. Biraz hüzünlü ama artık her şeyi biliyorsun: yüzmeyi, dalmayı, taşla kabuk kırmayı.","Ve çok yiyorsun, hem de çok! Bir deniz samuru her gün kendi ağırlığının dörtte biri kadar yemek yer. Düşün: sen yirmi kilo olsan her gün beş kilo yemek yemen gerekirdi!","Neden bu kadar acıkıyorsun? Çünkü soğuk suda sıcak kalmak çok enerji istiyor. Yemekten sonra da hemen tüylerini temizliyorsun. Kürkün temiz ve kabarık olmazsa üşürsün.","Akşam oluyor, uyku vakti geldi. Ama okyanusta yatak yok! Sen ve arkadaşların sırtüstü yatıp kocaman bir grup oluşturuyorsunuz.","Bu gruba sal denir, çünkü suyun üstünde bir sal gibi birlikte süzülürsünüz. Bazen bir salda yüzlerce, hatta binden fazla samur bir arada olur.","Uyurken sürüklenmemek için yosunlara sarılırsınız, bazen de birbirinizin patisini tutarsınız. El ele uyuyan samurlar... Çok tatlı, değil mi?","Hava soğuksa minik patilerini gözlerinin üstüne kapatırsın.","Ama sen sadece sevimli değilsin, okyanusun bekçisisin de! Deniz kestaneleri yosun ormanını yemeyi çok sever. Hiç durmazlarsa bütün ormanı yiyip bitirebilirler.","Ama sen de deniz kestanelerini yemeyi seviyorsun! Sen onları yedikçe yosun ormanı büyüyor, balıklar ve yengeçler orada güvenle yaşıyor. Yani sen karnını doyururken bütün bir ormanı korumuş oluyorsun.","Bir zamanlar senin ailen çok büyük bir tehlike yaşadı. İnsanlar o güzel, sıcacık kürkler için deniz samurlarını avladılar. Bütün dünyada sadece iki bin kadar samur kaldı.","Ama sonra insanlar hatalarını anladı ve samurları korumaya başladı. Yavaş yavaş samurlar yeniden çoğaldı. Bugün Alaska'da, Kaliforniya'da, Rusya'da ve Japonya'nın kıyılarında yine binlerce samur sal kurup dalgaların üstünde uyuyor.","Şimdi büyüdün. Belki bir gün sen de karnında minik bir yavru taşıyacaksın. Onu tarayacak, tüylerine hava üfleyecek, yosunlara saracaksın. Ve o da bir gün taşla kabuk kırmayı öğrenecek.","Deniz samurları yirmi yıla kadar yaşayabilir; yani önünde daha çok macera var!","Hadi toparlayalım. Okyanusun ortasında, annenin karnında doğdun. Kabarık tüylerinle mantar gibi yüzdün. Yosunlara sarılıp anneni bekledin.","Suyun altındaki ormanı keşfettin, karnını masa yapıp taşla kabuk kırdın, koltuk altındaki cebine en sevdiğin taşı sakladın. Arkadaşlarınla el ele uyudun ve yosun ormanını korudun.","Bir de küçük bir sır: Türkiye'de senin bir akraban yaşıyor. Adı su samuru. O okyanusta değil, derelerde ve göllerde yaşıyor.","Belki bir gün bir dere kenarında, suya dalıp çıkan kahverengi, parlak bir kafa görürsün... O senin akraban! Ama sen, okyanusun sırtüstü uyuyan, taşla yemek yiyen, el ele tutuşan yaramazısın. Sen bir deniz samurusun!"];
+const S=SC.map((s,k)=>({l:s.l,t:TX[k],d:s.d}));
+const $=id=>document.getElementById(id);
+let i=0,playing=false,timer=null,voiceOn=true,rate=1;
+try{const v=parseInt(localStorage.getItem('ds-scene'));if(v>=0&&v<S.length)i=v;}catch(e){}
+S.forEach((s,k)=>{const b=document.createElement('button');b.className='dot';b.textContent=k+1;b.setAttribute('aria-label',`Sahne ${k+1}`);b.onclick=()=>{go(k);};$('dots').appendChild(b);});
+function render(){
+  const s=S[i],first=i===0||S[i-1].l!==s.l;
+  $('stage').innerHTML=`<svg viewBox="0 0 1280 720" role="img" aria-label="Sahne ${i+1}">${s.d()}${lvlBadge(s.l.toLocaleUpperCase('tr-TR'),first)}</svg>`;
+  $('level').textContent=s.l;$('count').textContent=`${i+1} / ${S.length}`;$('text').textContent=s.t;
+  [...$('dots').children].forEach((b,k)=>b.classList.toggle('cur',k===i));if(typeof rate!=='undefined'&&rate!==1)document.getAnimations().forEach(a=>{try{a.playbackRate=rate}catch(e){}});
+  try{localStorage.setItem('ds-scene',i);}catch(e){}
+}
+const AUD=Object.fromEntries(Array.from({length:S.length},(_,k)=>[k,'audio/d-'+String(k+1).padStart(2,'0')+'.mp3']));
+let au=null;
+function hush(){try{speechSynthesis.cancel();}catch(e){}if(au){au.onended=null;au.pause();au=null;}}
+function speak(k,done){
+  hush();
+  if(AUD[k]){au=new Audio(AUD[k]);au.playbackRate=rate;au.onended=()=>done&&done();au.onerror=()=>tts(S[k].t,done);au.play().catch(()=>tts(S[k].t,done));return;}
+  tts(S[k].t,done);
+}
+function tts(t,done){
+  try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang='tr-TR';u.rate=Math.min(2,1.02*rate);u.pitch=1.15;
+    const tr=speechSynthesis.getVoices().find(v=>v.lang&&v.lang.toLowerCase().startsWith('tr'));if(tr)u.voice=tr;
+    u.onend=()=>done&&done();u.onerror=()=>done&&done();speechSynthesis.speak(u);}catch(e){done&&setTimeout(done,dur(t));}
+}
+const dur=t=>Math.max(5000,t.length/13*1000);
+function schedule(){
+  clearTimeout(timer);if(!playing)return;
+  const adv=()=>{if(!playing)return;if(i<S.length-1){i++;render();schedule();}else{stop();}};
+  if(voiceOn)speak(i,()=>{timer=setTimeout(adv,600/rate);});else timer=setTimeout(adv,dur(S[i].t)/rate);
+}
+function play(){playing=true;$('play').textContent='❚❚ Duraklat';if(i===S.length-1&&!timer){}schedule();}
+function stop(){playing=false;clearTimeout(timer);hush();$('play').textContent='▶ Oynat';}
+function go(k){i=Math.max(0,Math.min(S.length-1,k));render();if(playing)schedule();else hush();}
+$('play').onclick=()=>{if(playing)stop();else{if(i===S.length-1)i=0,render();play();}};
+$('prev').onclick=()=>go(i-1);$('next').onclick=()=>go(i+1);
+$('voice').onclick=()=>{voiceOn=!voiceOn;if(!voiceOn)hush();$('voice').textContent='Ses: '+(voiceOn?'açık':'kapalı');$('voice').classList.toggle('on',voiceOn);$('voice').setAttribute('aria-pressed',voiceOn);if(playing)schedule();};
+document.addEventListener('keydown',e=>{if(e.target.tagName==='BUTTON'&&e.key===' ')return;if(e.key===' '){e.preventDefault();$('play').click();}if(e.key==='ArrowRight')go(i+1);if(e.key==='ArrowLeft')go(i-1);});
+document.querySelectorAll('.spd button').forEach(b=>b.onclick=()=>{rate=+b.dataset.r;document.querySelectorAll('.spd button').forEach(x=>x.classList.toggle('on',x===b));if(au)au.playbackRate=rate;document.getAnimations().forEach(a=>{try{a.playbackRate=rate}catch(e){}});if(playing&&!au)schedule();});
+render();
+</script>
+
+</body></html>

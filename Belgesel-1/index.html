@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Belgeseller"><meta name="theme-color" content="#ffe9a8"><link rel="apple-touch-icon" href="icon-180.png"><link rel="manifest" href="manifest.json"><title>Barış'ın Belgeselleri</title>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: neşeli, çocuk kitabı
+   IDEA: renkli çıkartma kartları
+   PICTURE: her kartta büyük hayvan çizimi
+   COLOUR and TYPE: güneş sarısı zemin, her hayvana kendi rengi; Baloo 2
+   LAYOUT: başlık, sonra büyük kart ızgarası */
+:root{color-scheme:light dark;--bg:light-dark(#ffe9a8,#2a2140);--ink:#1d1a16;--t:light-dark(#1d1a16,#fff4d6)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--t);font:17px/1.4 'Baloo 2',system-ui,sans-serif;overflow-x:clip;
+ background-image:radial-gradient(circle at 10% 20%,#ffffff55 0 40px,transparent 41px),radial-gradient(circle at 85% 10%,#ffffff44 0 60px,transparent 61px),radial-gradient(circle at 70% 90%,#ffffff33 0 80px,transparent 81px)}
+main{max-width:1180px;margin:0 auto;padding:clamp(20px,4vw,48px) max(4vw,16px)}
+h1{font-size:clamp(34px,6vw,58px);line-height:1.05;margin:0 0 6px;font-weight:800;text-wrap:balance}
+h1 span{display:inline-block;animation:w 2.4s ease-in-out infinite}
+p.s{margin:0 0 28px;font-size:19px;opacity:.85}
+.g{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:22px}
+a.c{display:flex;flex-direction:column;text-decoration:none;color:var(--ink);background:var(--c);border:5px solid #111;border-radius:26px;overflow:hidden;box-shadow:0 8px 0 #111;transition:transform .15s,box-shadow .15s;min-height:300px}
+a.c:hover,a.c:focus-visible{transform:translateY(-6px) rotate(-1deg);box-shadow:0 14px 0 #111;outline:none}
+a.c:active{transform:translateY(4px);box-shadow:0 3px 0 #111}
+a.c svg{width:100%;height:190px;display:block;background:var(--b)}
+.n{padding:12px 18px 16px;display:flex;align-items:center;justify-content:space-between;gap:10px;border-top:5px solid #111}
+.n b{font-size:24px;line-height:1.1;font-weight:800}
+.p{flex:none;width:52px;height:52px;border-radius:50%;background:#fff;border:4px solid #111;display:grid;place-items:center}
+.new{position:absolute;top:12px;right:12px;background:#e04f5f;color:#fff;border:3px solid #111;border-radius:12px;padding:0 10px;font-weight:800;font-size:15px}
+.w{position:relative}
+@keyframes w{50%{transform:rotate(-8deg) scale(1.1)}}
+@media(prefers-reduced-motion:reduce){h1 span{animation:none}a.c{transition:none}}
+</style></head><body><main>
+<h1>Barış'ın Belgeselleri <span>🎬</span></h1>
+<p class="s">Bir hayvana dokun, belgeseli açılsın!</p>
+<div class="g" id="g"></div>
+</main>
+<script>
+{
+const K='#111';
+const A={
+kap:`<rect y="120" width="320" height="70" fill="#f0d79a"/><circle cx="260" cy="40" r="22" fill="#fff6c8" stroke="${K}" stroke-width="4"/><g transform="translate(150,105)"><path d="M-70,10 C-66,-40 -20,-58 14,-56 C50,-52 74,-26 70,10Z" fill="#a8692f" stroke="${K}" stroke-width="5"/><path d="M-40,-20 l10,-14 h20 l10,14 l-10,14 h-20Z M10,-26 l10,-14 h20 l10,14 l-10,14 h-20Z" fill="#8a5424" stroke="${K}" stroke-width="3"/><ellipse cx="92" cy="-6" rx="26" ry="21" fill="#c98d5a" stroke="${K}" stroke-width="5"/><circle cx="100" cy="-12" r="6" fill="${K}"/><path d="M30,8 C20,40 -6,58 -30,62 C-20,40 4,22 14,6Z" fill="#c98d5a" stroke="${K}" stroke-width="5"/></g>`,
+orni:`<path d="M0,130 Q160,110 320,130 V190 H0Z" fill="#5aa5c9"/><g transform="translate(150,110)"><ellipse rx="80" ry="38" fill="#8a5a3a" stroke="${K}" stroke-width="5"/><path d="M-78,0 L-130,-14 L-130,22 Z" fill="#6f4529" stroke="${K}" stroke-width="5"/><path d="M70,-14 Q120,-26 140,-8 Q128,14 74,12Z" fill="#3d3f45" stroke="${K}" stroke-width="5"/><circle cx="50" cy="-14" r="6" fill="${K}"/><path d="M-30,30 l-10,16 M30,30 l10,16" stroke="${K}" stroke-width="10" stroke-linecap="round"/></g>`,
+samur:`<path d="M0,110 Q160,96 320,110 V190 H0Z" fill="#3f86ad"/><g transform="translate(160,100) rotate(-8)"><ellipse rx="88" ry="30" fill="#7a5235" stroke="${K}" stroke-width="5"/><circle cx="-92" cy="-8" r="30" fill="#c9a27a" stroke="${K}" stroke-width="5"/><circle cx="-100" cy="-14" r="5" fill="${K}"/><circle cx="-80" cy="-14" r="5" fill="${K}"/><ellipse cx="-90" cy="0" rx="7" ry="5" fill="${K}"/><ellipse cx="-30" cy="-30" rx="22" ry="16" fill="#d0a77a" stroke="${K}" stroke-width="4"/><path d="M84,0 q30,-4 46,-18" stroke="${K}" stroke-width="16" stroke-linecap="round" fill="none"/></g>`,
+flam:`<path d="M0,150 Q160,140 320,150 V190 H0Z" fill="#7fc3e3"/><g transform="translate(160,0)"><path d="M0,150 L0,110 M0,110 L22,124" stroke="${K}" stroke-width="7" stroke-linecap="round"/><path d="M0,150 L0,110" stroke="#f07fa0" stroke-width="3"/><ellipse cx="0" cy="96" rx="44" ry="26" fill="#f48fb1" stroke="${K}" stroke-width="5"/><path d="M28,84 C60,60 30,30 40,20" fill="none" stroke="${K}" stroke-width="16" stroke-linecap="round"/><path d="M28,84 C60,60 30,30 40,20" fill="none" stroke="#f48fb1" stroke-width="8" stroke-linecap="round"/><circle cx="44" cy="20" r="14" fill="#f48fb1" stroke="${K}" stroke-width="5"/><path d="M54,16 l18,8 l-8,10Z" fill="#333" stroke="${K}" stroke-width="3"/><circle cx="44" cy="16" r="3.5" fill="${K}"/></g>`,
+bocek:`<rect y="130" width="320" height="60" fill="#c9a27a"/><g transform="translate(160,110)"><path d="M-80,0 C-80,-30 70,-34 90,0 C70,26 -80,30 -80,0Z" fill="#b8c2cc" stroke="${K}" stroke-width="5"/>${[-50,-20,10,40].map(x=>`<path d="M${x},-24 Q${x+6},0 ${x},24" fill="none" stroke="#8a96a3" stroke-width="4"/>`).join('')}<path d="M88,-4 Q120,-30 140,-24 M88,4 Q120,30 140,24" fill="none" stroke="${K}" stroke-width="4" stroke-linecap="round"/><path d="M-80,-4 L-130,-20 M-80,0 L-134,0 M-80,4 L-130,20" stroke="${K}" stroke-width="4" stroke-linecap="round"/><circle cx="74" cy="-8" r="4" fill="${K}"/></g>`
+};
+const L=[
+{t:'Deniz Kaplumbağası',u:'kaplumbaga/',c:'#9be08a',b:'#24476e',a:'kap',new:1},
+{t:'Ornitorenk',u:'ornitorenk/',c:'#ffb36b',b:'#cfe9f2',a:'orni'},
+{t:'Deniz Samuru',u:'samur/',c:'#8fd3ff',b:'#bfe6f5',a:'samur'},
+{t:'Flamingo',u:'flamingo/',c:'#ff9ec4',b:'#fff3d6',a:'flam'},
+{t:'Gümüş Böceği',u:'bocek/',c:'#c9b8ff',b:'#f4e6cf',a:'bocek'}];
+document.getElementById('g').innerHTML=L.map(x=>`<a class="c w" href="${x.u}" style="--c:${x.c};--b:${x.b}">${x.new?'<span class="new">YENİ</span>':''}<svg viewBox="0 0 320 190" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${A[x.a]}</svg><div class="n"><b>Sen Bir ${x.t}</b><span class="p"><svg viewBox="0 0 24 24" width="24" height="24" style="height:24px;background:none"><path d="M8 5 L19 12 L8 19Z" fill="#111"/></svg></span></div></a>`).join('');
+}
+</script></body></html>
