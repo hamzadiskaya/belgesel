@@ -1,7 +1,6 @@
 # Belgesel sırası
 En üstteki boş kutu sıradaki belgeseldir. Kullanıcı istediği zaman ekleyebilir.
 
-- [ ] Kedi (ev kedisi; insan karakter olabilir)
 - [ ] Sifonafor (Hamza istedi; koloni hayvanı, örn. Portekiz savaş gemisi / dev sifonafor)
 - [ ] Sincap (Hamza istedi)
 - [ ] Bal porsuğu (Hamza istedi)
@@ -17,3 +16,4 @@ En üstteki boş kutu sıradaki belgeseldir. Kullanıcı istediği zaman ekleyeb
 
 ## Yapılanlar
 - [x] Gümüş böceği, Flamingo, Deniz samuru, Ornitorenk, Deniz kaplumbağası, İmparator penguen, Dev panda (2026-11-29)
+- [x] Kedi (2026-11-28)
