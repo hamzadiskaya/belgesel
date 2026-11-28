@@ -49,7 +49,7 @@ const L=[
 {t:'Ornitorenk',u:'ornitorenk/',c:'#ffb36b',b:'#cfe9f2',a:'orni'},
 {t:'Deniz Samuru',u:'samur/',c:'#8fd3ff',b:'#bfe6f5',a:'samur'},
 {t:'Flamingo',u:'flamingo/',c:'#ff9ec4',b:'#fff3d6',a:'flam'},
-{t:'Gümüş Böceği',u:'../Belgesel-2/bocek/',c:'#c9b8ff',b:'#f4e6cf',a:'bocek'}];
+{t:'Gümüş Böceği',u:'bocek/',c:'#c9b8ff',b:'#f4e6cf',a:'bocek'}];
 document.getElementById('g').innerHTML=L.map(x=>`<a class="c w" href="${x.u}" style="--c:${x.c};--b:${x.b}">${x.new?'<span class="new">YENİ</span>':''}<svg viewBox="0 0 320 190" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${A[x.a]}</svg><div class="n"><b>Sen Bir ${x.t}</b><span class="p"><svg viewBox="0 0 24 24" width="24" height="24" style="height:24px;background:none"><path d="M8 5 L19 12 L8 19Z" fill="#111"/></svg></span></div></a>`).join('');
 }
 </script></body></html>
