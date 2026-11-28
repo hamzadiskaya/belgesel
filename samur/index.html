@@ -1,4 +1,4 @@
-<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body><a href="../" style="position:fixed;top:10px;left:10px;z-index:99;font:800 18px/1 'Baloo 2',system-ui,sans-serif;background:#ffd34d;color:#111;border:4px solid #111;border-radius:14px;padding:10px 14px;text-decoration:none;box-shadow:0 4px 0 #111">← Belgeseller</a><div style="height:58px"></div>
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
 <meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Belgeseller"><meta name="theme-color" content="#ffe9a8"><link rel="apple-touch-icon" href="../icon-180.png"><title>Sen Bir Deniz Samuru</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700&family=Nunito:wght@400;600;700&display=swap">
@@ -345,4 +345,20 @@ document.querySelectorAll('.spd button').forEach(b=>b.onclick=()=>{rate=+b.datas
 render();
 </script>
 
-</body></html>
+<style>.wrap>*:not(#stage){display:none!important}.wrap{display:block!important}body>*:not(.wrap):not(#pc):not(script):not(style){display:none!important}</style>
+<script id="plold">
+(function(){const D=[9.953, 9.482, 11.572, 7.288, 6.687, 6.844, 8.673, 6.844, 9.247, 9.169, 8.594, 7.497, 6.557, 6.818, 8.934, 8.882, 4.31, 10.789, 9.378, 3.004, 11.938, 10.188, 9.691, 7.784, 8.882, 8.516, 3.553, 9.456, 11.624, 10.789, 14.472, 11.05, 4.885, 9.247, 11.05, 7.784, 14.028],G=0.6,T0=[];let s=0;for(const d of D){T0.push(s);s+=d+G}
+try{stop()}catch(e){}
+let k=0,off=0,a=null,gapT=null,gapS=0,run=false;
+const show=n=>{i=n;render()};
+function kill(){clearTimeout(gapT);gapT=null;if(a){a.onended=null;a.pause();a=null}}
+function start(){kill();a=new Audio(AUD[k]+(off>0.05?'#t='+off.toFixed(2):''));a.onended=()=>{a=null;off=D[k];gapS=performance.now();gapT=setTimeout(next,G*1000)};a.play().catch(()=>{})}
+function next(){gapT=null;if(k<D.length-1){k++;off=0;show(k);if(run)start()}else{run=false;off=D[k]}}
+window.PL={dur:s,key:'samur',
+ t(){if(a&&!a.paused)return T0[k]+Math.max(off,a.currentTime);if(gapT)return T0[k]+D[k]+(performance.now()-gapS)/1000;return T0[k]+off},
+ seek(t){t=Math.max(0,Math.min(s-0.01,t));let n=0;for(let j=0;j<D.length;j++)if(t>=T0[j])n=j;off=Math.min(t-T0[n],D[n]);if(n!==k){k=n;show(k)}if(run)start();else kill()},
+ play(){run=true;if(off>=D[k]-0.05)next();else start()},
+ pause(){if(a)off=Math.max(off,a.currentTime);else if(gapT)off=D[k];kill();run=false},
+ paused(){return !run}};
+})();
+</script><script src="../player.js"></script></body></html>
