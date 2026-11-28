@@ -1,7 +1,7 @@
 # Belgesel sırası
 En üstteki boş kutu sıradaki belgeseldir. Kullanıcı istediği zaman ekleyebilir.
 
-- [~] (başladı: 01:48) Sifonafor (Hamza istedi; koloni hayvanı, örn. Portekiz savaş gemisi / dev sifonafor)
+- [x] Sifonafor (2026-11-29)
 - [ ] Sincap (Hamza istedi)
 - [ ] Bal porsuğu (Hamza istedi)
 - [ ] Ahtapot (Hamza istedi)
