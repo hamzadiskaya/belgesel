@@ -413,4 +413,4 @@ function kids(sc=1,dx=0,dy=0){return `<g transform="translate(${dx},${dy}) scale
 {const au=new Audio('narration.mp3');au.preload='auto';
 window.PL={dur:TOT,t:()=>Math.min(au.currentTime||0,TOT-0.01),seek:t=>{au.currentTime=t;frame(t)},play:()=>au.play().catch(()=>{}),pause:()=>au.pause(),paused:()=>au.paused};
 let last=-1;(function draw(){const t=PL.t();if(Math.abs(t-last)>1e-3){frame(t);last=t}requestAnimationFrame(draw)})();frame(2.5);}
-</script><script src="../player.js"></script></body></html>
+</script><script src="../player.js?v=3"></script></body></html>
