@@ -7,7 +7,7 @@ En üstteki boş kutu sıradaki belgeseldir. Kullanıcı istediği zaman ekleyeb
 - [x] Ahtapot (2026-11-29)
 - [x] Zebra (2026-11-29)
 - [x] Zürafa (2026-11-29)
-- [~] (başladı: 14:14) Sokak köpeği (Hamza istedi; insan karakter olabilir)
+- [x] Sokak köpeği (2026-11-29)
 - [ ] Bal arısı (Hamza istedi)
 - [ ] Fil
 - [ ] Çita
