@@ -12,7 +12,7 @@ En üstteki boş kutu sıradaki belgeseldir. Kullanıcı istediği zaman ekleyeb
 - [x] Mavi balina (2026-11-30)
 - [x] Köpekbalığı (2026-11-30)
 - [x] Denizatı (yavruları baba doğurur) (2026-11-30)
-- [ ] Fener balığı (Hamza seçti)
+- [~] Fener balığı (başladı: 22:15 UTC)
 - [ ] Aslan (Hamza seçti)
 - [ ] Goril (Hamza seçti)
 - [ ] Kanguru (Hamza seçti)
