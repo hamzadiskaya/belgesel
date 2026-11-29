@@ -1,4 +1,5 @@
-# Barış'ın Belgeselleri — üretim kılavuzu
+# Basitçe Hayvanlar — üretim kılavuzu
+Marka adı: **Basitçe Hayvanlar** (eski adı "Barış'ın Belgeselleri" artık kullanılmaz). Logo: index.html başındaki SVG.
 
 Bu depo hem siteyi (GitHub Pages: https://hamzadiskaya.github.io/belgesel/) hem de belgesel üretim hattını tutar.
 Kullanıcı: Hamza (Türkçe konuş). Oğlu Barış hayvanları ve bilimi seviyor. Belgeseller "Balina olarak doğdun" kanalı tarzında.

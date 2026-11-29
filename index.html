@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Belgeseller"><meta name="theme-color" content="#ffe9a8">
-<link rel="apple-touch-icon" href="icon-180.png"><link rel="manifest" href="manifest.json"><title>Barış'ın Belgeselleri</title>
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Basitçe Hayvanlar"><meta name="theme-color" content="#ffe9a8">
+<link rel="apple-touch-icon" href="icon-180.png"><link rel="manifest" href="manifest.json"><title>Basitçe Hayvanlar</title><meta name="description" content="Çocuklar için anlatımlı, animasyonlu hayvan belgeselleri.">
 <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&display=swap" rel="stylesheet">
 <style>
 /* VOICE: neşeli çocuk kitabı
@@ -15,7 +15,7 @@ body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.4 'Baloo 2',syst
  background-image:radial-gradient(circle at 8% 18%,#ffffff66 0 50px,transparent 51px),radial-gradient(circle at 88% 8%,#ffffff55 0 70px,transparent 71px),radial-gradient(circle at 70% 92%,#ffffff44 0 90px,transparent 91px);
  padding-top:env(safe-area-inset-top)}
 main{max-width:1240px;margin:0 auto;padding:clamp(16px,3vw,40px) max(3vw,14px) 40px}
-h1{font-size:clamp(30px,5.5vw,52px);line-height:1.05;margin:0 0 4px;font-weight:800}
+h1.lg{margin:0 0 6px;line-height:0}.logo{width:min(560px,100%);height:auto;display:block;filter:drop-shadow(0 5px 0 rgba(0,0,0,.12))}.logo .w text{font-family:'Baloo 2',system-ui,sans-serif}
 .hint{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:0 0 20px;font-size:17px;font-weight:600}
 .hint i{font-style:normal;background:#fff;border:3px solid #111;border-radius:12px;padding:0 10px}
 .g{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(46%,230px),1fr));gap:clamp(12px,2vw,22px)}
@@ -36,7 +36,36 @@ details summary{cursor:pointer;font-weight:700}
 @keyframes b{50%{transform:scale(1.12)}}
 @media(prefers-reduced-motion:reduce){.in{transition:none}.pl{animation:none}}
 </style></head><body><main>
-<h1>Barış'ın Belgeselleri</h1>
+<h1 class="lg"><svg class="logo" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 200" role="img" aria-label="Basitçe Hayvanlar">
+ <defs><style>.w{font-family:'Baloo 2',system-ui,sans-serif;font-weight:800}</style></defs>
+ <!-- amblem: kulaklı, gülen hayvan yüzü -->
+ <g transform="translate(100,104)">
+  <circle cx="-56" cy="-60" r="28" fill="#1d1a16"/><circle cx="56" cy="-60" r="28" fill="#1d1a16"/>
+  <circle cx="-56" cy="-60" r="12" fill="#ff8fab"/><circle cx="56" cy="-60" r="12" fill="#ff8fab"/>
+  <circle r="80" fill="#ffd34d" stroke="#1d1a16" stroke-width="9"/>
+  <ellipse cx="0" cy="22" rx="46" ry="34" fill="#fff6d6"/>
+  <ellipse cx="-28" cy="-14" rx="11" ry="14" fill="#1d1a16"/><ellipse cx="28" cy="-14" rx="11" ry="14" fill="#1d1a16"/>
+  <circle cx="-24" cy="-19" r="4.5" fill="#fff"/><circle cx="32" cy="-19" r="4.5" fill="#fff"/>
+  <path d="M-12,8 Q0,18 12,8 Q0,2 -12,8Z" fill="#1d1a16"/>
+  <path d="M0,16 L0,26 M-20,28 Q-10,40 0,28 Q10,40 20,28" fill="none" stroke="#1d1a16" stroke-width="6" stroke-linecap="round"/>
+  <ellipse cx="-52" cy="14" rx="11" ry="7" fill="#ff8fab" opacity=".8"/><ellipse cx="52" cy="14" rx="11" ry="7" fill="#ff8fab" opacity=".8"/>
+  <path d="M60,-48 q22,-34 44,-28 q-6,24 -40,36Z" fill="#7cc35a" stroke="#1d1a16" stroke-width="6" stroke-linejoin="round"/>
+ </g>
+ <!-- yazı -->
+ <g class="w">
+  <text x="208" y="74" font-size="50" fill="#1d1a16" letter-spacing="1">Basitçe</text>
+  <path d="M208,88 Q330,100 452,84" fill="none" stroke="#ff8fab" stroke-width="9" stroke-linecap="round"/>
+  <g font-size="92" stroke="#1d1a16" stroke-width="10" paint-order="stroke" stroke-linejoin="round">
+   <text x="204" y="172"><tspan fill="#ff7a59">H</tspan><tspan fill="#ffd34d">a</tspan><tspan fill="#5cc8ff">y</tspan><tspan fill="#7cc35a">v</tspan><tspan fill="#c39bff">a</tspan><tspan fill="#ff8fab">n</tspan><tspan fill="#ffd34d">l</tspan><tspan fill="#5cc8ff">a</tspan><tspan fill="#ff7a59">r</tspan></text>
+  </g>
+ </g>
+ <!-- pati izleri -->
+ <g fill="#1d1a16" opacity=".85">
+  <g transform="translate(712,52) rotate(20) scale(.9)"><ellipse cx="0" cy="8" rx="11" ry="9"/><circle cx="-11" cy="-6" r="4.5"/><circle cx="-3" cy="-11" r="4.5"/><circle cx="6" cy="-10" r="4.5"/><circle cx="13" cy="-3" r="4.5"/></g>
+  <g transform="translate(736,92) rotate(35) scale(.7)"><ellipse cx="0" cy="8" rx="11" ry="9"/><circle cx="-11" cy="-6" r="4.5"/><circle cx="-3" cy="-11" r="4.5"/><circle cx="6" cy="-10" r="4.5"/><circle cx="13" cy="-3" r="4.5"/></g>
+ </g>
+</svg>
+</h1>
 <p class="hint"><i>1. dokun</i> gerçeğini gör <i>2. dokun</i> izle</p>
 <div class="g" id="g"></div>
 <footer><details><summary>Fotoğraf kaynakları</summary><ul id="cr"></ul></details></footer>

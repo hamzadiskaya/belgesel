@@ -26,7 +26,7 @@ const I={play:'<svg viewBox="0 0 24 24"><path d="M7 4l14 8-14 8z" fill="#fff"/><
  fs:'<svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg>',
  ex:'<svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round"><path d="M9 4v5H4M15 4v5h5M9 20v-5H4M15 20v-5h5"/></svg>'};
 const pc=document.createElement('div');pc.id='pc';pc.className='show';
-pc.innerHTML=`<div class="sh"></div><a class="back c" href="${PL.home||'../'}">← Belgeseller</a><button class="big c" aria-label="Oynat">${I.play}</button>
+pc.innerHTML=`<div class="sh"></div><a class="back c" href="${PL.home||'../'}">← Hayvanlar</a><button class="big c" aria-label="Oynat">${I.play}</button>
 <div class="bar c"><button class="pp" aria-label="Oynat">${I.play}</button><input type="range" min="0" max="1000" value="0" aria-label="Zaman"><span class="tm">0:00 / 0:00</span><button class="fs" aria-label="Tam ekran">${I.fs}</button></div><div class="toast"></div>`;
 document.body.appendChild(pc);
 const big=pc.querySelector('.big'),pp=pc.querySelector('.pp'),sk=pc.querySelector('input'),tm=pc.querySelector('.tm'),fs=pc.querySelector('.fs'),toast=pc.querySelector('.toast'),stage=document.getElementById('stage');

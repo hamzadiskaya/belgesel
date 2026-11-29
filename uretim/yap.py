@@ -46,7 +46,7 @@ elif cmd=='yayinla':
     tx,du=data();slug=info['slug'];os.makedirs(f'{R}/{slug}',exist_ok=True)
     html=f'''<!DOCTYPE html><html lang="tr"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Belgeseller"><meta name="apple-mobile-web-app-status-bar-style" content="black">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Basitçe Hayvanlar"><meta name="apple-mobile-web-app-status-bar-style" content="black">
 <link rel="apple-touch-icon" href="../icon-180.png"><title>Sen Bir {info['ad']}</title>
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@700&family=Baloo+2:wght@800&display=swap" rel="stylesheet">
 <style>svg text{{font-family:Poppins,sans-serif;font-weight:700}}</style></head><body>
@@ -57,7 +57,7 @@ const TX={json.dumps(tx,ensure_ascii=False)};const DUR={json.dumps(du)};
 {{const au=new Audio('narration.mp3');au.preload='auto';
 window.PL={{dur:TOT,t:()=>Math.min(au.currentTime||0,TOT-0.01),seek:t=>{{au.currentTime=t;frame(t)}},play:()=>au.play().catch(()=>{{}}),pause:()=>au.pause(),paused:()=>au.paused}};
 let last=-1;(function draw(){{const t=PL.t();if(Math.abs(t-last)>1e-3){{frame(t);last=t}}requestAnimationFrame(draw)}})();frame(2.5);}}
-</script><script src="../player.js?v=3"></script></body></html>'''
+</script><script src="../player.js?v=4"></script></body></html>'''
     open(f'{R}/{slug}/index.html','w').write(html);shutil.copy(f'{d}/narration.mp3',f'{R}/{slug}/narration.mp3')
     # kart resmi: sahneler.js içindeki kartResmi(t) varsa onu, yoksa kapak zamanını çiz
     js="""const {chromium}=require('playwright');(async()=>{const b=await chromium.launch();const p=await b.newPage({viewport:{width:640,height:380}});await p.goto('file://'+process.argv[1]);
