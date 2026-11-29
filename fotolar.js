@@ -93,5 +93,10 @@ window.FOTO={
 "a": "Mare Per Sempre",
 "l": "CC BY-SA 4.0",
 "p": "https://commons.wikimedia.org/wiki/File:Hippocampus_guttulatus_2.jpg"
+},
+"fener": {
+"a": "G. H. Ford (çizim)",
+"l": "Public domain",
+"p": "https://commons.wikimedia.org/wiki/File:MelanocetusJohnsoniiFord.jpg"
 }
 };
