@@ -83,5 +83,10 @@ window.FOTO={
 "a": "AWeith",
 "l": "CC BY-SA 4.0",
 "p": "https://commons.wikimedia.org/wiki/File:Blow_of_a_blue_whale_in_the_Arctic_sea.jpg"
+},
+"kopekbaligi": {
+"a": "Elias Levy",
+"l": "CC BY 2.0",
+"p": "https://commons.wikimedia.org/wiki/File:Great_White_Shark_(14730796397).jpg"
 }
 };
