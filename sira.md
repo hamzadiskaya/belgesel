@@ -10,7 +10,7 @@ En üstteki boş kutu sıradaki belgeseldir. Kullanıcı istediği zaman ekleyeb
 - [x] Sokak köpeği (2026-11-29)
 - [x] Bal arısı (2026-11-29)
 - [x] Mavi balina (2026-11-30)
-- [ ] Köpekbalığı (Hamza seçti)
+- [~] Köpekbalığı (başladı: 21:34 UTC)
 - [ ] Denizatı (yavruları baba doğurur) (Hamza seçti)
 - [ ] Fener balığı (Hamza seçti)
 - [ ] Aslan (Hamza seçti)
