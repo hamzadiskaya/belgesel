@@ -1,0 +1,82 @@
+window.FOTO={
+"ari": {
+"a": "Sputniktilt",
+"l": "CC BY-SA 3.0",
+"p": "https://commons.wikimedia.org/wiki/File:Apis_mellifera_2013_Zurich_2.jpg"
+},
+"kopek": {
+"a": "Schuppi",
+"l": "CC BY-SA 4.0",
+"p": "https://commons.wikimedia.org/wiki/File:Dogs_and_men_Istanbul.JPG"
+},
+"zurafa": {
+"a": "Charles J. Sharp",
+"l": "CC BY-SA 4.0",
+"p": "https://commons.wikimedia.org/wiki/File:Angolan_giraffe_(Giraffa_camelopardalis_angolensis)_female_with_young_2_months.jpg"
+},
+"zebra": {
+"a": "Charles J. Sharp",
+"l": "CC BY-SA 4.0",
+"p": "https://commons.wikimedia.org/wiki/File:Burchell%27s_zebra_(Equus_quagga)_male_1d_old.jpg"
+},
+"ahtapot": {
+"a": "H. Zell",
+"l": "CC BY-SA 3.0",
+"p": "https://commons.wikimedia.org/wiki/File:Octopus_vulgaris_03.jpg"
+},
+"balporsugu": {
+"a": "Derek Keats from Johannesburg, South Africa",
+"l": "CC BY 2.0",
+"p": "https://commons.wikimedia.org/wiki/File:Honey_badger,_Mellivora_capensis,_carrying_young_pup_in_her_mouth_at_Kgalagadi_Transfrontier_Park,_Northern_Cape,_South_Africa_(34739010541).jpg"
+},
+"sincap": {
+"a": "Manfred Werner (Tsui)",
+"l": "CC BY-SA 4.0",
+"p": "https://commons.wikimedia.org/wiki/File:Eichh%C3%B6rnchen_(Sciurus_vulgaris)_Konstantinh%C3%BCgel_Wiener_Prater_2020-07-12_h.jpg"
+},
+"sifonafor": {
+"a": "Fernando Losada Rodríguez",
+"l": "CC BY-SA 4.0",
+"p": "https://commons.wikimedia.org/wiki/File:Physalia_physalis.009_-_Praia_do_Ril_(Burela).jpg"
+},
+"kedi": {
+"a": "Anil Öztas",
+"l": "CC BY-SA 4.0",
+"p": "https://commons.wikimedia.org/wiki/File:Felis_catus,_Gra%C4%8Dac_(HR)_--_2022_--_0025.jpg"
+},
+"panda": {
+"a": "Asio otus",
+"l": "CC BY-SA 3.0",
+"p": "https://commons.wikimedia.org/wiki/File:Berlin-BaoBao1-Asio.jpg"
+},
+"penguen": {
+"a": "Christopher Michel",
+"l": "CC BY 2.0",
+"p": "https://commons.wikimedia.org/wiki/File:Penguin_in_Antarctica_jumping_out_of_the_water.jpg"
+},
+"kaplumbaga": {
+"a": "Strobilomyces",
+"l": "CC BY-SA 3.0",
+"p": "https://commons.wikimedia.org/wiki/File:Caretta_caretta_060417w2.jpg"
+},
+"ornitorenk": {
+"a": "Charles J. Sharp",
+"l": "CC BY-SA 4.0",
+"p": "https://commons.wikimedia.org/wiki/File:Duck-billed_platypus_(Ornithorhynchus_anatinus)_Scottsdale_3.jpg"
+},
+"samur": {
+"a": "Charles J. Sharp",
+"l": "CC BY-SA 4.0",
+"p": "https://commons.wikimedia.org/wiki/File:Northern_sea_otter_(Enhydra_lutris_kenyoni)_female_with_pup_Quatsino.jpg"
+},
+"flamingo": {
+"a": "Giles Laurent",
+"l": "CC BY-SA 4.0",
+"p": "https://commons.wikimedia.org/wiki/File:004_Greater_flamingos_walking_in_the_Camargue_during_mating_season_Photo_by_Giles_Laurent.jpg"
+},
+"bocek": {
+"a": "Alvesgaspar",
+"l": "CC BY-SA 3.0",
+"p": "https://commons.wikimedia.org/wiki/File:Silverfish_2007-2.jpg"
+}
+};

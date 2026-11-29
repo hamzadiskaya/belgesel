@@ -48,6 +48,14 @@ python3 uretim/yap.py render $is    # ~8 dk; arka planda çalıştır, bitişi b
 python3 uretim/yap.py yayinla $is   # site sayfası + kart
 git add -A && git commit -m "Yeni belgesel: Sen Bir …" && git -c push.negotiate=true push origin main
 ```
+## Ana sayfa kartı ve gerçek fotoğraf
+Ana sayfadaki kartlar döner: ön yüz karikatür (`<slug>/kart.jpg`, yayinla üretir), arka yüz gerçek fotoğraf (`<slug>/gercek.jpg`), ikinci dokunuş videoyu açar.
+Gerçek fotoğraf adımı (yayinla'dan sonra, push'tan önce):
+1. `uretim/foto_mac.py`'yi Mac'e kopyala (device_bash heredoc) ve orada çalıştır: `python3 foto_mac.py <slug> "<bilimsel ad>"`
+2. `/Users/gizembozkurt/Downloads/.pg/foto/<slug>-sheet.jpg` ve `<slug>-meta.json`'ı stage et, sheet'e BAK. Hayvan net, tek tür, ölü/doğal olmayan değil, siyasi/insan kalabalığı yok olanı seç.
+3. Seçilen `<slug>-N.jpg`'yi stage et → `<slug>/gercek.jpg`. `fotolar.js`'deki window.FOTO'ya `"<slug>":{"a":artist,"l":lisans,"p":sayfa}` ekle.
+Kart resmi bozuk/boş çıkarsa: `<slug>/index.html`'i aç, `frame(t)` ile güzel bir anı 640×360 ekran görüntüsü al.
+
 mp4'ü kullanıcının Mac'ine yaz: SendUserFile → file_uuid → device_commit_files ~/Downloads/<Dosya>-Belgesel.mp4.
 mp4'ler depoya GİRMEZ (site 1 GB sınırı). Sitede sadece oynatıcı + narration.mp3.
 
