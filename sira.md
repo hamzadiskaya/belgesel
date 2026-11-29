@@ -3,7 +3,7 @@ En üstteki boş kutu sıradaki belgeseldir. Kullanıcı istediği zaman ekleyeb
 
 - [x] Sifonafor (2026-11-29)
 - [x] Sincap (2026-11-29)
-- [~] Bal porsuğu (Hamza istedi) (başladı: 05:44)
+- [x] Bal porsuğu (2026-11-29)
 - [ ] Ahtapot (Hamza istedi)
 - [ ] Köpek (insan karakter olabilir)
 - [ ] Fil
