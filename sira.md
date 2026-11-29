@@ -9,7 +9,7 @@ En üstteki boş kutu sıradaki belgeseldir. Kullanıcı istediği zaman ekleyeb
 - [x] Zürafa (2026-11-29)
 - [x] Sokak köpeği (2026-11-29)
 - [x] Bal arısı (2026-11-29)
-- [~] Mavi balina (başladı: 21:08 UTC)
+- [x] Mavi balina (2026-11-30)
 - [ ] Köpekbalığı (Hamza seçti)
 - [ ] Denizatı (yavruları baba doğurur) (Hamza seçti)
 - [ ] Fener balığı (Hamza seçti)

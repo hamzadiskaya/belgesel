@@ -78,5 +78,10 @@ window.FOTO={
 "a": "Alvesgaspar",
 "l": "CC BY-SA 3.0",
 "p": "https://commons.wikimedia.org/wiki/File:Silverfish_2007-2.jpg"
+},
+"balina": {
+"a": "AWeith",
+"l": "CC BY-SA 4.0",
+"p": "https://commons.wikimedia.org/wiki/File:Blow_of_a_blue_whale_in_the_Arctic_sea.jpg"
 }
 };
