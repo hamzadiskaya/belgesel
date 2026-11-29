@@ -13,7 +13,7 @@ En üstteki boş kutu sıradaki belgeseldir. Kullanıcı istediği zaman ekleyeb
 - [x] Köpekbalığı (2026-11-30)
 - [x] Denizatı (yavruları baba doğurur) (2026-11-30)
 - [x] Fener balığı (2026-11-30)
-- [~] Aslan (başladı: 22:29 UTC)
+- [x] Aslan (2026-11-30)
 - [ ] Goril (Hamza seçti)
 - [ ] Kanguru (Hamza seçti)
 - [ ] Kirpi (Hamza seçti)
