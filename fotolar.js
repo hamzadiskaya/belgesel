@@ -88,5 +88,10 @@ window.FOTO={
 "a": "Elias Levy",
 "l": "CC BY 2.0",
 "p": "https://commons.wikimedia.org/wiki/File:Great_White_Shark_(14730796397).jpg"
+},
+"denizati": {
+"a": "Mare Per Sempre",
+"l": "CC BY-SA 4.0",
+"p": "https://commons.wikimedia.org/wiki/File:Hippocampus_guttulatus_2.jpg"
 }
 };
