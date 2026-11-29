@@ -5,7 +5,7 @@ En üstteki boş kutu sıradaki belgeseldir. Kullanıcı istediği zaman ekleyeb
 - [x] Sincap (2026-11-29)
 - [x] Bal porsuğu (2026-11-29)
 - [x] Ahtapot (2026-11-29)
-- [ ] Zebra (Hamza istedi)
+- [~] Zebra (Hamza istedi) (başladı: 10:14)
 - [ ] Zürafa (Hamza istedi)
 - [ ] Sokak köpeği (Hamza istedi; insan karakter olabilir)
 - [ ] Bal arısı (Hamza istedi)
