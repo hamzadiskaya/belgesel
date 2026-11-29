@@ -8,7 +8,7 @@ En üstteki boş kutu sıradaki belgeseldir. Kullanıcı istediği zaman ekleyeb
 - [x] Zebra (2026-11-29)
 - [x] Zürafa (2026-11-29)
 - [x] Sokak köpeği (2026-11-29)
-- [~] Bal arısı (Hamza istedi) (başladı: 2026-11-29 13:14 UTC)
+- [x] Bal arısı (2026-11-29)
 - [ ] Fil
 - [ ] Çita
 - [ ] Kutup ayısı
