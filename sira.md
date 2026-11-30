@@ -27,7 +27,7 @@ En üstteki boş kutu sıradaki belgeseldir. Kullanıcı istediği zaman ekleyeb
 - [x] Timsah (Hamza seçti) (2026-11-30)
 - [x] Deve (Hamza seçti) (2026-11-30)
 - [x] Tardigrad (su ayısı) (Hamza seçti) (2026-11-30)
-- [~] Fil (başladı: 18:16 UTC)
+- [x] Fil (2026-11-30)
 - [~] Çita (başladı: 18:27 UTC)
 - [ ] Kutup ayısı
 - [ ] Yunus
