@@ -65,6 +65,7 @@ Her yeni belgesel için, yayinla + foto adımından sonra:
 1. `python3 uretim/youtube.py <slug>` → /home/claude/is/youtube/<slug>-giris.mp4 (6 sn logo girişi, solda gerçek foto, sağda karikatür, Ömür sesli) <slug>-aciklama.txt ve <slug>-kapak.jpg (YouTube kapak fotoğrafı, 1280×720) (açıklamanın 1. satırı başlık: "Sen Bir … Olarak Doğdun! <emoji> | Çocuklar İçin Belgesel | Basitçe Hayvanlar").
 2. Üçünü device_commit_files (stagedPath /mnt/user-data/outputs altına kopyalayıp) ile /Users/gizembozkurt/Downloads/.pg/yt/ içine yaz.
 3. `uretim/youtube_mac.sh`'ı Mac'e kopyala ve `bash youtube_mac.sh <slug>:<Dosya>` çalıştır → ~/Downloads/YouTube/<Dosya>-YouTube.mp4 + <Dosya>-Aciklama.txt + <Dosya>-Kapak.jpg.
+4. Shorts/Reels (dikey, 2 adet): `python3 uretim/shorts/hazirla.py <slug>:<Dosya>` → /home/claude/short/out/ klasörünü tar'la (<25 MB), /Users/gizembozkurt/Downloads/.pg/sh/ içine yaz, Mac'te `out/` altına aç; `uretim/shorts/short_mac.py`'yi `.pg/sh/out/short_mac.py` olarak koy ve `cd ~/mnt/Downloads && python3 .pg/sh/out/short_mac.py` çalıştır → ~/Downloads/Shorts/<Dosya>-Short-1/2.mp4 (her biri ~10 sn sürer; arka planda çalıştırma, ön planda bitir).
 Açıklamadaki fotoğraf kaynak satırı ZORUNLU (CC lisansı). Videolar YouTube'da "çocuklara yönelik" işaretlenir (kullanıcı yükler).
 
 ## Sıra
