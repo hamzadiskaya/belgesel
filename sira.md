@@ -18,7 +18,7 @@ En üstteki boş kutu sıradaki belgeseldir. Kullanıcı istediği zaman ekleyeb
 - [x] Kanguru (Hamza seçti) (2026-11-30)
 - [x] Kirpi (Hamza seçti) (2026-11-30)
 - [~] Tembel hayvan (Hamza seçti) (başladı: 09:09 UTC)
-- [ ] Bukalemun (Hamza seçti)
+- [~] Bukalemun (Hamza seçti) (başladı: 09:14 UTC)
 - [ ] Baykuş (Hamza seçti)
 - [ ] Yarasa (Hamza seçti)
 - [ ] Uğur böceği (Hamza seçti)
