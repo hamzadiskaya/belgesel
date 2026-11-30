@@ -14,7 +14,7 @@ En üstteki boş kutu sıradaki belgeseldir. Kullanıcı istediği zaman ekleyeb
 - [x] Denizatı (yavruları baba doğurur) (2026-11-30)
 - [x] Fener balığı (2026-11-30)
 - [x] Aslan (2026-11-30)
-- [ ] Goril (Hamza seçti)
+- [~] Goril (Hamza seçti) (başladı: 2026-11-30 00:08 UTC)
 - [ ] Kanguru (Hamza seçti)
 - [ ] Kirpi (Hamza seçti)
 - [ ] Tembel hayvan (Hamza seçti)
