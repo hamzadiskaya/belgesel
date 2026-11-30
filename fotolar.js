@@ -114,5 +114,6 @@ window.FOTO={
 "yarasa":{"a":"Gilles San Martin","l":"CC BY-SA 2.0","p":"https://commons.wikimedia.org/wiki/File:Pipistrellus_pipistrellus_(5933130195).jpg"},
 "ugur":{"a":"Alvesgaspar","l":"CC BY-SA 3.0","p":"https://commons.wikimedia.org/wiki/File:Ladybird_April_2008-1.jpg"},
 "kurbaga":{"a":"Richard Bartz","l":"CC BY-SA 2.5","p":"https://commons.wikimedia.org/wiki/File:European_Common_Frog_Rana_temporaria.jpg"},
-"deve":{"a":"Manojkiri photography","l":"CC BY-SA 4.0","p":"https://commons.wikimedia.org/wiki/File:Arabian_Camel_in_Kuwait.jpg"}
+"deve":{"a":"Manojkiri photography","l":"CC BY-SA 4.0","p":"https://commons.wikimedia.org/wiki/File:Arabian_Camel_in_Kuwait.jpg"},
+"tardigrad":{"a":"Schokraie E, Warnken U, Hotz-Wagenblatt A, Grohme MA, Hengherr S ve ark.","l":"CC BY 2.5","p":"https://commons.wikimedia.org/wiki/File:SEM_image_of_Milnesium_tardigradum_in_active_state_-_journal.pone.0045682.g001-2.png"}
 };
