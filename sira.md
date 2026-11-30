@@ -15,7 +15,7 @@ En üstteki boş kutu sıradaki belgeseldir. Kullanıcı istediği zaman ekleyeb
 - [x] Fener balığı (2026-11-30)
 - [x] Aslan (2026-11-30)
 - [x] Goril (Hamza seçti) (2026-11-30)
-- [~] Kanguru (Hamza seçti) (başladı: 2026-11-30 04:39)
+- [ ] Kanguru (Hamza seçti)
 - [ ] Kirpi (Hamza seçti)
 - [ ] Tembel hayvan (Hamza seçti)
 - [ ] Bukalemun (Hamza seçti)
