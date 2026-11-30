@@ -9,5 +9,5 @@ for p in "$@"; do s=${p%%:*}; d=${p##*:}
   ffmpeg -y -loglevel error -i ".pg/yt/$s-giris.mp4" -c:v libx264 -preset veryfast -crf 18 -pix_fmt yuv420p -r 30 -c:a aac -b:a 160k -ac "$ch" -ar "$sr" -video_track_timescale 15360 ".pg/yt/tmp/$s-i.mp4"
   ffmpeg -y -loglevel error -i "$d-Belgesel.mp4" -c copy -video_track_timescale 15360 ".pg/yt/tmp/$s-b.mp4"
   printf "file '%s'\nfile '%s'\n" "$PWD/.pg/yt/tmp/$s-i.mp4" "$PWD/.pg/yt/tmp/$s-b.mp4" > ".pg/yt/tmp/$s.txt"
-  ffmpeg -y -loglevel error -f concat -safe 0 -i ".pg/yt/tmp/$s.txt" -c copy -movflags +faststart "YouTube/$d-YouTube.mp4" && cp ".pg/yt/$s-aciklama.txt" "YouTube/$d-Aciklama.txt" && echo "$d tamam"
+  ffmpeg -y -loglevel error -f concat -safe 0 -i ".pg/yt/tmp/$s.txt" -c copy -movflags +faststart "YouTube/$d-YouTube.mp4" && cp ".pg/yt/$s-aciklama.txt" "YouTube/$d-Aciklama.txt" && { [ -f ".pg/yt/$s-kapak.jpg" ] && cp ".pg/yt/$s-kapak.jpg" "YouTube/$d-Kapak.jpg"; true; } && echo "$d tamam"
 done

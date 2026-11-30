@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """YouTube paketi: giriş videosu + başlık/açıklama. Kullanım: youtube.py <slug> [<slug> ...]
-Çıktı: /home/claude/is/youtube/<slug>-giris.mp4 ve <slug>-aciklama.txt (1. satır başlık).
+Çıktı: /home/claude/is/youtube/<slug>-giris.mp4, <slug>-aciklama.txt ve <slug>-kapak.jpg (1. satır başlık).
 Birleştirme Mac'te yapılır (Mac'te ffmpeg var):  youtube_mac.sh  → ~/Downloads/YouTube/<Dosya>-YouTube.mp4"""
 import json,os,re,subprocess,sys
 U=os.path.dirname(os.path.abspath(__file__));R=os.path.dirname(U);O='/home/claude/is/youtube';os.makedirs(O,exist_ok=True)
@@ -36,3 +36,4 @@ Basitçe Hayvanlar: çocuklar için anlatımlı, animasyonlu hayvan belgeselleri
     if f:desc+=f"\n📷 Gerçek fotoğraf: {f['a']}, {f['l']}, Wikimedia Commons ({f['p']})\n"
     desc+=f"\n{tag(ad)} #hayvanlar #çocuklariçin #belgesel #hayvanbelgeseli #basitçehayvanlar\n"
     open(f'{O}/{slug}-aciklama.txt','w',encoding='utf-8').write(desc);print(slug,'tamam')
+subprocess.run(['python3',f'{U}/kapak.py',*sys.argv[1:]],check=True)

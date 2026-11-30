@@ -62,9 +62,9 @@ mp4'ler depoya GİRMEZ (site 1 GB sınırı). Sitede sadece oynatıcı + narrati
 
 ## YouTube (kanal: @basitcehayvanlar)
 Her yeni belgesel için, yayinla + foto adımından sonra:
-1. `python3 uretim/youtube.py <slug>` → /home/claude/is/youtube/<slug>-giris.mp4 (6 sn logo girişi, solda gerçek foto, sağda karikatür, Ömür sesli) ve <slug>-aciklama.txt (1. satır başlık: "Sen Bir … Olarak Doğdun! <emoji> | Çocuklar İçin Belgesel | Basitçe Hayvanlar").
-2. İkisini device_commit_files (stagedPath /mnt/user-data/outputs altına kopyalayıp) ile /Users/gizembozkurt/Downloads/.pg/yt/ içine yaz.
-3. `uretim/youtube_mac.sh`'ı Mac'e kopyala ve `bash youtube_mac.sh <slug>:<Dosya>` çalıştır → ~/Downloads/YouTube/<Dosya>-YouTube.mp4 + <Dosya>-Aciklama.txt.
+1. `python3 uretim/youtube.py <slug>` → /home/claude/is/youtube/<slug>-giris.mp4 (6 sn logo girişi, solda gerçek foto, sağda karikatür, Ömür sesli) <slug>-aciklama.txt ve <slug>-kapak.jpg (YouTube kapak fotoğrafı, 1280×720) (açıklamanın 1. satırı başlık: "Sen Bir … Olarak Doğdun! <emoji> | Çocuklar İçin Belgesel | Basitçe Hayvanlar").
+2. Üçünü device_commit_files (stagedPath /mnt/user-data/outputs altına kopyalayıp) ile /Users/gizembozkurt/Downloads/.pg/yt/ içine yaz.
+3. `uretim/youtube_mac.sh`'ı Mac'e kopyala ve `bash youtube_mac.sh <slug>:<Dosya>` çalıştır → ~/Downloads/YouTube/<Dosya>-YouTube.mp4 + <Dosya>-Aciklama.txt + <Dosya>-Kapak.jpg.
 Açıklamadaki fotoğraf kaynak satırı ZORUNLU (CC lisansı). Videolar YouTube'da "çocuklara yönelik" işaretlenir (kullanıcı yükler).
 
 ## Sıra
