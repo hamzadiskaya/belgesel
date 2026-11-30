@@ -22,7 +22,7 @@ En üstteki boş kutu sıradaki belgeseldir. Kullanıcı istediği zaman ekleyeb
 - [x] Baykuş (Hamza seçti) (2026-11-30)
 - [ ] Yarasa (Hamza seçti)
 - [ ] Uğur böceği (Hamza seçti)
-- [ ] Karınca (Hamza seçti)
+- [~] Karınca (Hamza seçti) (başladı: 14:06 UTC)
 - [ ] Kurbağa (iribaştan kurbağaya) (Hamza seçti)
 - [ ] Timsah (Hamza seçti)
 - [ ] Deve (Hamza seçti)
