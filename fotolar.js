@@ -119,5 +119,6 @@ window.FOTO={"yunus":{"a":"Giles Laurent","l":"CC BY-SA 4.0","p":"https://common
 "fil":{"a":"Giles Laurent","l":"CC BY-SA 4.0","p":"https://commons.wikimedia.org/wiki/File:178_Male_African_bush_elephant_in_Etosha_National_Park_Photo_by_Giles_Laurent.jpg"},
 "cita":{"a":"Charles J. Sharp","l":"CC BY-SA 4.0","p":"https://commons.wikimedia.org/wiki/File:Cheetah_(Acinonyx_jubatus)_female_2.jpg"},
 "kutupayisi":{"a":"Godot13","l":"CC BY-SA 4.0","p":"https://commons.wikimedia.org/wiki/File:NOR-2016-Svalbard-Sju%C3%B8yane-Phipps%C3%B8ya-Polar_bear_(Ursus_maritimus)_20.jpg"},
-"kelebek":{"a":"Rhododendrites","l":"CC BY-SA 4.0","p":"https://commons.wikimedia.org/wiki/File:Monarch_butterfly_in_BBG_(84685).jpg"}
+"kelebek":{"a":"Rhododendrites","l":"CC BY-SA 4.0","p":"https://commons.wikimedia.org/wiki/File:Monarch_butterfly_in_BBG_(84685).jpg"},
+"kartal":{"a":"Giles Laurent","l":"CC BY-SA 4.0","p":"https://commons.wikimedia.org/wiki/File:001_Wild_Golden_Eagle_and_Majinghorn_Pfyn-Finges_Photo_by_Giles_Laurent.jpg"}
 };
