@@ -103,5 +103,6 @@ window.FOTO={
 "a": "Giles Laurent",
 "l": "CC BY-SA 4.0",
 "p": "https://commons.wikimedia.org/wiki/File:002_The_lion_king_Snyggve_in_the_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg"
-}
+},
+"goril":{"a":"Charles J. Sharp","l":"CC BY-SA 4.0","p":"https://commons.wikimedia.org/wiki/File:Mountain_gorilla_(Gorilla_beringei_beringei)_eating.jpg"}
 };
