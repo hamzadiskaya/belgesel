@@ -21,7 +21,7 @@ En üstteki boş kutu sıradaki belgeseldir. Kullanıcı istediği zaman ekleyeb
 - [x] Bukalemun (Hamza seçti) (2026-11-30)
 - [x] Baykuş (Hamza seçti) (2026-11-30)
 - [~] Yarasa (Hamza seçti) (başladı: 13:14 UTC)
-- [ ] Uğur böceği (Hamza seçti)
+- [~] Uğur böceği (Hamza seçti) (başladı: 13:19 UTC)
 - [ ] Karınca (Hamza seçti)
 - [ ] Kurbağa (iribaştan kurbağaya) (Hamza seçti)
 - [ ] Timsah (Hamza seçti)
