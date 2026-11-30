@@ -38,7 +38,7 @@ En üstteki boş kutu sıradaki belgeseldir. Kullanıcı istediği zaman ekleyeb
 - [x] Kızıl tilki (Hamza istedi 40) (2026-12-01)
 - [x] Boz ayı (Hamza istedi 40) (2026-12-01)
 - [~] Piton yılanı (Hamza öne aldı) (başladı: 21:29 UTC)
-- [ ] Karga (zeki kuş) (Hamza öne aldı)
+- [~] Karga (zeki kuş) (Hamza öne aldı) (başladı: 21:49 UTC)
 - [ ] Su aygırı (Hamza istedi 40)
 - [ ] Gergedan (Hamza istedi 40)
 - [ ] Orangutan (Hamza istedi 40)
