@@ -15,12 +15,15 @@ foto,kart=b64(f'{R}/{slug}/gercek.jpg'),b64(f'{R}/{slug}/kart.jpg')
 def tts(text,path):
     if os.path.exists(path):return
     K=open(os.path.expanduser('~/.el/key')).read().strip()
-    body=json.dumps({"text":text,"model_id":"eleven_v4","voice_settings":{"stability":0.5,"similarity_boost":0.75}}).encode()
-    r=urllib.request.Request("https://api.elevenlabs.io/v1/text-to-speech/X6EHbOBe9sjpG7kyfrOA?output_format=mp3_44100_128",data=body,headers={"xi-api-key":K,"Content-Type":"application/json"})
-    open(path,'wb').write(urllib.request.urlopen(r,timeout=120).read())
+    for lang in ({"language_code":"tr"},{}):
+        body=json.dumps({"text":text,"model_id":"eleven_v4","voice_settings":{"stability":0.5,"similarity_boost":0.75},**lang}).encode()
+        r=urllib.request.Request("https://api.elevenlabs.io/v1/text-to-speech/X6EHbOBe9sjpG7kyfrOA?output_format=mp3_44100_128",data=body,headers={"xi-api-key":K,"Content-Type":"application/json"})
+        try:open(path,'wb').write(urllib.request.urlopen(r,timeout=120).read());print('tts',lang or 'dil kodsuz');return
+        except urllib.error.HTTPError as e:
+            if not lang:raise
 os.makedirs(f'{U}/ses',exist_ok=True)
 tts('Basitçe Hayvanlar!',f'{U}/ses/marka.mp3')
-tts(f'Bugün: {ad}!',f'{W}/{slug}-ad.mp3')
+tts(f'Bugünkü hayvanımız: {ad}!',f'{W}/{slug}-ad.mp3')
 html='''<!doctype html><html><head><meta charset="utf-8"><style>@font-face{font-family:'Baloo 2';src:url(data:font/ttf;base64,__F__)}
 html,body{margin:0;background:#000;overflow:hidden}svg{display:block;width:100vw;height:100vh}text{font-family:'Baloo 2',sans-serif;font-weight:800}</style></head><body>
 <svg id="v" viewBox="0 0 1280 720"></svg><script>
