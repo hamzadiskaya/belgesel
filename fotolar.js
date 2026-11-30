@@ -106,5 +106,6 @@ window.FOTO={
 },
 "goril":{"a":"Charles J. Sharp","l":"CC BY-SA 4.0","p":"https://commons.wikimedia.org/wiki/File:Mountain_gorilla_(Gorilla_beringei_beringei)_eating.jpg"},
 "kanguru":{"a":"Diego Delso","l":"CC BY 3.0","p":"https://commons.wikimedia.org/wiki/File:Fauna_de_Australia30.JPG"},
-"kirpi":{"a": "Jörg Hempel", "l": "CC BY-SA 2.0 de", "p": "https://commons.wikimedia.org/wiki/File:Erinaceus_europaeus_LC0119.jpg"}
+"kirpi":{"a": "Jörg Hempel", "l": "CC BY-SA 2.0 de", "p": "https://commons.wikimedia.org/wiki/File:Erinaceus_europaeus_LC0119.jpg"},
+"tembel":{"a":"Charles J. Sharp","l":"CC BY-SA 4.0","p":"https://commons.wikimedia.org/wiki/File:Brown-throated_sloth_(Bradypus_variegatus)_female_2.jpg"}
 };
