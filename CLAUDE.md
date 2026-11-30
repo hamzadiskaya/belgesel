@@ -60,6 +60,13 @@ Kart resmi bozuk/boş çıkarsa: `<slug>/index.html`'i aç, `frame(t)` ile güze
 mp4'ü kullanıcının Mac'ine yaz: SendUserFile → file_uuid → device_commit_files ~/Downloads/<Dosya>-Belgesel.mp4.
 mp4'ler depoya GİRMEZ (site 1 GB sınırı). Sitede sadece oynatıcı + narration.mp3.
 
+## YouTube (kanal: @basitcehayvanlar)
+Her yeni belgesel için, yayinla + foto adımından sonra:
+1. `python3 uretim/youtube.py <slug>` → /home/claude/is/youtube/<slug>-giris.mp4 (6 sn logo girişi, solda gerçek foto, sağda karikatür, Ömür sesli) ve <slug>-aciklama.txt (1. satır başlık: "Sen Bir … Olarak Doğdun! <emoji> | Çocuklar İçin Belgesel | Basitçe Hayvanlar").
+2. İkisini device_commit_files (stagedPath /mnt/user-data/outputs altına kopyalayıp) ile /Users/gizembozkurt/Downloads/.pg/yt/ içine yaz.
+3. `uretim/youtube_mac.sh`'ı Mac'e kopyala ve `bash youtube_mac.sh <slug>:<Dosya>` çalıştır → ~/Downloads/YouTube/<Dosya>-YouTube.mp4 + <Dosya>-Aciklama.txt.
+Açıklamadaki fotoğraf kaynak satırı ZORUNLU (CC lisansı). Videolar YouTube'da "çocuklara yönelik" işaretlenir (kullanıcı yükler).
+
 ## Sıra
 `sira.md`: yapılacak hayvanlar. En üstteki "[ ]" alınır, bitince "[x]" + tarih yazılır.
 
