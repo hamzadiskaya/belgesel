@@ -105,5 +105,6 @@ window.FOTO={
 "p": "https://commons.wikimedia.org/wiki/File:002_The_lion_king_Snyggve_in_the_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg"
 },
 "goril":{"a":"Charles J. Sharp","l":"CC BY-SA 4.0","p":"https://commons.wikimedia.org/wiki/File:Mountain_gorilla_(Gorilla_beringei_beringei)_eating.jpg"},
-"kanguru":{"a":"Diego Delso","l":"CC BY 3.0","p":"https://commons.wikimedia.org/wiki/File:Fauna_de_Australia30.JPG"}
+"kanguru":{"a":"Diego Delso","l":"CC BY 3.0","p":"https://commons.wikimedia.org/wiki/File:Fauna_de_Australia30.JPG"},
+"kirpi":{"a": "Jörg Hempel", "l": "CC BY-SA 2.0 de", "p": "https://commons.wikimedia.org/wiki/File:Erinaceus_europaeus_LC0119.jpg"}
 };
