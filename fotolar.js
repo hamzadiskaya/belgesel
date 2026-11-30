@@ -1,4 +1,4 @@
-window.FOTO={"yunus":{"a":"Giles Laurent","l":"CC BY-SA 4.0","p":"https://commons.wikimedia.org/wiki/File:010_Atlantic_bottlenose_dolphin_jumping_at_Pelican_point_Photo_by_Giles_Laurent.jpg"},
+window.FOTO={"timsah":{"a":"Diego Delso","l":"CC BY-SA 4.0","p":"https://commons.wikimedia.org/wiki/File:Cocodrilo_del_Nilo_(Crocodylus_niloticus),_reserva_natural_Mas%C3%A1i_Mara,_Kenia,_2024-05-20,_DD_70.jpg"},"yunus":{"a":"Giles Laurent","l":"CC BY-SA 4.0","p":"https://commons.wikimedia.org/wiki/File:010_Atlantic_bottlenose_dolphin_jumping_at_Pelican_point_Photo_by_Giles_Laurent.jpg"},
 "ari": {
 "a": "Sputniktilt",
 "l": "CC BY-SA 3.0",
