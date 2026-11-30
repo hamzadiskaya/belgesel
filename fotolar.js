@@ -121,5 +121,6 @@ window.FOTO={"yunus":{"a":"Giles Laurent","l":"CC BY-SA 4.0","p":"https://common
 "kutupayisi":{"a":"Godot13","l":"CC BY-SA 4.0","p":"https://commons.wikimedia.org/wiki/File:NOR-2016-Svalbard-Sju%C3%B8yane-Phipps%C3%B8ya-Polar_bear_(Ursus_maritimus)_20.jpg"},
 "kelebek":{"a":"Rhododendrites","l":"CC BY-SA 4.0","p":"https://commons.wikimedia.org/wiki/File:Monarch_butterfly_in_BBG_(84685).jpg"},
 "kartal":{"a":"Giles Laurent","l":"CC BY-SA 4.0","p":"https://commons.wikimedia.org/wiki/File:001_Wild_Golden_Eagle_and_Majinghorn_Pfyn-Finges_Photo_by_Giles_Laurent.jpg"},
-"kaplan":{"a":"Charles J. Sharp","l":"CC BY-SA 4.0","p":"https://commons.wikimedia.org/wiki/File:Bengal_tiger_(Panthera_tigris_tigris)_female.jpg"}
+"kaplan":{"a":"Charles J. Sharp","l":"CC BY-SA 4.0","p":"https://commons.wikimedia.org/wiki/File:Bengal_tiger_(Panthera_tigris_tigris)_female.jpg"},
+"kurt":{"a":"Mariofan13","l":"CC BY-SA 3.0","p":"https://commons.wikimedia.org/wiki/File:Canis_lupus_Ernstbrunn.jpg"}
 };
