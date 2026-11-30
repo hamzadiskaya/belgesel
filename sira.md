@@ -35,7 +35,7 @@ En üstteki boş kutu sıradaki belgeseldir. Kullanıcı istediği zaman ekleyeb
 - [x] Kartal (2026-11-30)
 - [x] Kaplan (Hamza istedi 40) (2026-11-30)
 - [x] Kurt (Hamza istedi 40) (2026-11-30)
-- [~] Kızıl tilki (Hamza istedi 40) (başladı: 23:50)
+- [x] Kızıl tilki (Hamza istedi 40) (2026-12-01)
 - [~] Boz ayı (Hamza istedi 40) (başladı: 00:09)
 - [ ] Su aygırı (Hamza istedi 40)
 - [ ] Gergedan (Hamza istedi 40)
