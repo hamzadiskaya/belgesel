@@ -110,5 +110,6 @@ window.FOTO={
 "tembel":{"a":"Charles J. Sharp","l":"CC BY-SA 4.0","p":"https://commons.wikimedia.org/wiki/File:Brown-throated_sloth_(Bradypus_variegatus)_female_2.jpg"},
 "bukalemun":{"a":"Charles J. Sharp","l":"CC BY-SA 4.0","p":"https://commons.wikimedia.org/wiki/File:Panther_chameleon_(Furcifer_pardalis)_male_Nosy_Be.jpg"},
 "baykus":{"a":"Tisha Mukherjee","l":"CC BY-SA 4.0","p":"https://commons.wikimedia.org/wiki/File:Asian_Barn_Owl_in_Joka_June_2024_by_Tisha_Mukherjee_01.jpg"},
-"karinca":{"a":"Carlos Delgado","l":"CC BY-SA 3.0","p":"https://commons.wikimedia.org/wiki/File:Lasius_niger_y_Cinara_tujafilina_en_Thuja_orientalis.jpg"}
+"karinca":{"a":"Carlos Delgado","l":"CC BY-SA 3.0","p":"https://commons.wikimedia.org/wiki/File:Lasius_niger_y_Cinara_tujafilina_en_Thuja_orientalis.jpg"},
+"yarasa":{"a":"Gilles San Martin","l":"CC BY-SA 2.0","p":"https://commons.wikimedia.org/wiki/File:Pipistrellus_pipistrellus_(5933130195).jpg"}
 };
