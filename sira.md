@@ -32,7 +32,7 @@ En üstteki boş kutu sıradaki belgeseldir. Kullanıcı istediği zaman ekleyeb
 - [x] Kutup ayısı (2026-11-30)
 - [x] Yunus (2026-11-30)
 - [x] Kelebek (tırtıldan kelebeğe) (2026-11-30)
-- [ ] Kartal
+- [~] Kartal (başladı: 2026-11-30 22:49)
 - [ ] Kaplan (Hamza istedi 40)
 - [ ] Kurt (Hamza istedi 40)
 - [ ] Kızıl tilki (Hamza istedi 40)
