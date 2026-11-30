@@ -117,5 +117,6 @@ window.FOTO={
 "deve":{"a":"Manojkiri photography","l":"CC BY-SA 4.0","p":"https://commons.wikimedia.org/wiki/File:Arabian_Camel_in_Kuwait.jpg"},
 "tardigrad":{"a":"Schokraie E, Warnken U, Hotz-Wagenblatt A, Grohme MA, Hengherr S ve ark.","l":"CC BY 2.5","p":"https://commons.wikimedia.org/wiki/File:SEM_image_of_Milnesium_tardigradum_in_active_state_-_journal.pone.0045682.g001-2.png"},
 "fil":{"a":"Giles Laurent","l":"CC BY-SA 4.0","p":"https://commons.wikimedia.org/wiki/File:178_Male_African_bush_elephant_in_Etosha_National_Park_Photo_by_Giles_Laurent.jpg"},
-"cita":{"a":"Charles J. Sharp","l":"CC BY-SA 4.0","p":"https://commons.wikimedia.org/wiki/File:Cheetah_(Acinonyx_jubatus)_female_2.jpg"}
+"cita":{"a":"Charles J. Sharp","l":"CC BY-SA 4.0","p":"https://commons.wikimedia.org/wiki/File:Cheetah_(Acinonyx_jubatus)_female_2.jpg"},
+"kutupayisi":{"a":"Godot13","l":"CC BY-SA 4.0","p":"https://commons.wikimedia.org/wiki/File:NOR-2016-Svalbard-Sju%C3%B8yane-Phipps%C3%B8ya-Polar_bear_(Ursus_maritimus)_20.jpg"}
 };

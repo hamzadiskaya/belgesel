@@ -29,7 +29,7 @@ En üstteki boş kutu sıradaki belgeseldir. Kullanıcı istediği zaman ekleyeb
 - [x] Tardigrad (su ayısı) (Hamza seçti) (2026-11-30)
 - [x] Fil (2026-11-30)
 - [x] Çita (2026-11-30)
-- [~] Kutup ayısı (başladı: 2026-11-30 21:49)
+- [x] Kutup ayısı (2026-11-30)
 - [~] Yunus (başladı: 2026-11-30 22:09)
 - [ ] Kelebek (tırtıldan kelebeğe)
 - [ ] Kartal
