@@ -20,7 +20,7 @@ En üstteki boş kutu sıradaki belgeseldir. Kullanıcı istediği zaman ekleyeb
 - [x] Tembel hayvan (Hamza seçti) (2026-11-30)
 - [x] Bukalemun (Hamza seçti) (2026-11-30)
 - [x] Baykuş (Hamza seçti) (2026-11-30)
-- [ ] Yarasa (Hamza seçti)
+- [~] Yarasa (Hamza seçti) (başladı: 13:14 UTC)
 - [ ] Uğur böceği (Hamza seçti)
 - [ ] Karınca (Hamza seçti)
 - [ ] Kurbağa (iribaştan kurbağaya) (Hamza seçti)
