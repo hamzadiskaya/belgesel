@@ -23,7 +23,7 @@ En üstteki boş kutu sıradaki belgeseldir. Kullanıcı istediği zaman ekleyeb
 - [x] Yarasa (Hamza seçti) (2026-11-30)
 - [x] Uğur böceği (Hamza seçti) (2026-11-30)
 - [x] Karınca (Hamza seçti) (2026-11-30)
-- [~] Kurbağa (iribaştan kurbağaya) (Hamza seçti) (başladı: 18:10)
+- [x] Kurbağa (iribaştan kurbağaya) (Hamza seçti) (2026-11-30)
 - [ ] Timsah (Hamza seçti)
 - [ ] Deve (Hamza seçti)
 - [ ] Tardigrad (su ayısı) (Hamza seçti)
