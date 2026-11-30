@@ -28,7 +28,7 @@ En üstteki boş kutu sıradaki belgeseldir. Kullanıcı istediği zaman ekleyeb
 - [x] Deve (Hamza seçti) (2026-11-30)
 - [x] Tardigrad (su ayısı) (Hamza seçti) (2026-11-30)
 - [x] Fil (2026-11-30)
-- [~] Çita (başladı: 18:27 UTC)
+- [x] Çita (2026-11-30)
 - [ ] Kutup ayısı
 - [ ] Yunus
 - [ ] Kelebek (tırtıldan kelebeğe)
