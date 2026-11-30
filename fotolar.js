@@ -1,4 +1,4 @@
-window.FOTO={
+window.FOTO={"yunus":{"a":"Giles Laurent","l":"CC BY-SA 4.0","p":"https://commons.wikimedia.org/wiki/File:010_Atlantic_bottlenose_dolphin_jumping_at_Pelican_point_Photo_by_Giles_Laurent.jpg"},
 "ari": {
 "a": "Sputniktilt",
 "l": "CC BY-SA 3.0",
