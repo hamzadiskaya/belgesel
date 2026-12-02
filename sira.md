@@ -40,7 +40,7 @@ En üstteki boş kutu sıradaki belgeseldir. Kullanıcı istediği zaman ekleyeb
 - [x] Piton yılanı (Hamza öne aldı) (2026-12-01)
 - [x] Karga (zeki kuş) (Hamza öne aldı) (2026-12-01)
 - [~] Su aygırı (Hamza istedi 40) (başladı: 2026-12-02 11:59 TSİ)
-- [ ] Gergedan (Hamza istedi 40)
+- [~] Gergedan (Hamza istedi 40) (başladı: 2026-12-02 12:15 TSİ)
 - [ ] Orangutan (Hamza istedi 40)
 - [ ] Koala (Hamza istedi 40)
 - [ ] Tavşan (Hamza istedi 40)
