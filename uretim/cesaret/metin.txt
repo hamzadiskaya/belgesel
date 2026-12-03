@@ -1,0 +1,27 @@
+N|Sen bir bal porsuğusun! Ve bugün, hayatının en cesur günlerinden biri olabilir.
+N|Bir yaşındasın. Annenle birlikte geçirdiğin son aylar bunlar.
+N|Sen küçücükken annen seni ağzında taşır, birkaç günde bir yeni bir yuvaya götürürdü.
+N|Ama artık kendi başının çaresine bakmayı öğrenme zamanı.
+N|Senin gizli bir zırhın var: derin. Çok kalın ve çok bol. Tıpkı sana büyük gelen bir kazak gibi.
+N|Burnuna tatlı bir koku geliyor. Bir arı kovanı!
+N|Bal da yersin ama asıl sevdiğin, peteklerin içindeki arı larvaları.
+N|Kovanı güçlü pençelerinle açıyorsun. Vızzz! Yüzlerce arı üstüne üşüşüyor.
+N|Ama kalın derin, iğnelerin çoğunu durduruyor. Sen de sabırla yemeğini bitiriyorsun.
+N|Biraz ileride çalılar hışırdıyor. Bu, kocaman bir engerek yılanı.
+Y|Tısss... Küçük porsuk, yoluma çıkma! Benim zehrim çok güçlüdür!
+N|Ama sen geri adım atmıyorsun. Yılanlar, senin en sevdiğin yemeklerden biri.
+N|Hızlı bir hamle yapıyorsun. Ama yılan da seni yanağından ısırıyor.
+N|Başın dönüyor ve olduğun yerde uyuyakalıyorsun. Zzz...
+N|Birkaç saat sonra gözlerini açıyorsun. Vücudun yılan zehrine biraz dayanıklı, ama tamamen değil. Bu sefer şanslıydın.
+N|Gece yaklaşırken yerde bir yemek buluyorsun. Ama başka biri de onu istiyor.
+A|Hey ufaklık! Ben aslanım, savananın kralı! O yemek benim!
+N|Genç aslan senden kat kat ağır. Ama sen tüylerini kabartıyor, dimdik duruyor ve hırlıyorsun.
+A|Bu ufaklık neden kaçmıyor? Hem de çok kötü kokuyor!
+N|Kuyruğunun altından kötü bir koku saldın. Mesaj çok açık: Beni rahat bırak!
+N|Aslan seni yakalasa bile, bol derinin içinde dönüp karşılık verebilirsin.
+A|Tamam, tamam! Bu yemek için bu kadar uğraşa değmez. Hoşça kal ufaklık.
+N|Ve aslan homurdanarak uzaklaşıyor.
+N|Ama bil bakalım ne? Bal porsukları her kavgaya girmez. Tehlike çok büyükse hemen bir yuvaya koşarlar.
+N|Gerçek cesaret, hiç korkmamak değil. Ne zaman duracağını, ne zaman kaçacağını bilmektir.
+N|Guinness Rekorlar Kitabı seni, dünyanın en korkusuz hayvanı seçti.
+N|Çünkü sen bir bal porsuğusun!

@@ -1,0 +1,302 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: N,Baloo 2,78,&H00FFFFFF,&H00FFFFFF,&H00161A1D,&H96000000,1,0,0,0,100,100,0,0,1,8,3,2,70,70,330,1
+Style: A,Baloo 2,82,&H0070B0FF,&H0070B0FF,&H00161A1D,&H96000000,1,0,0,0,100,100,0,0,1,8,3,2,70,70,330,1
+Style: Y,Baloo 2,82,&H008AF0B8,&H008AF0B8,&H00161A1D,&H96000000,1,0,0,0,100,100,0,0,1,8,3,2,70,70,330,1
+Style: L,Baloo 2,52,&H00FFFFFF,&H00FFFFFF,&H00161A1D,&H96000000,1,0,0,0,100,100,0,0,1,6,2,2,70,70,520,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.40,0:00:00.65,N,,0,0,0,,{\c&H2BE6FF&\fscx114\fscy114}Sen{\r} bir bal porsuğusun! Ve bugün, hayatının en cesur günlerinden biri olabilir.
+Dialogue: 0,0:00:00.65,0:00:00.90,N,,0,0,0,,Sen {\c&H2BE6FF&\fscx114\fscy114}bir{\r} bal porsuğusun! Ve bugün, hayatının en cesur günlerinden biri olabilir.
+Dialogue: 0,0:00:00.90,0:00:01.14,N,,0,0,0,,Sen bir {\c&H2BE6FF&\fscx114\fscy114}bal{\r} porsuğusun! Ve bugün, hayatının en cesur günlerinden biri olabilir.
+Dialogue: 0,0:00:01.14,0:00:01.89,N,,0,0,0,,Sen bir bal {\c&H2BE6FF&\fscx114\fscy114}porsuğusun!{\r} Ve bugün, hayatının en cesur günlerinden biri olabilir.
+Dialogue: 0,0:00:01.89,0:00:02.07,N,,0,0,0,,Sen bir bal porsuğusun! {\c&H2BE6FF&\fscx114\fscy114}Ve{\r} bugün, hayatının en cesur günlerinden biri olabilir.
+Dialogue: 0,0:00:02.07,0:00:02.51,N,,0,0,0,,Sen bir bal porsuğusun! Ve {\c&H2BE6FF&\fscx114\fscy114}bugün,{\r} hayatının en cesur günlerinden biri olabilir.
+Dialogue: 0,0:00:02.51,0:00:03.13,N,,0,0,0,,Sen bir bal porsuğusun! Ve bugün, {\c&H2BE6FF&\fscx114\fscy114}hayatının{\r} en cesur günlerinden biri olabilir.
+Dialogue: 0,0:00:03.13,0:00:03.31,N,,0,0,0,,Sen bir bal porsuğusun! Ve bugün, hayatının {\c&H2BE6FF&\fscx114\fscy114}en{\r} cesur günlerinden biri olabilir.
+Dialogue: 0,0:00:03.31,0:00:03.68,N,,0,0,0,,Sen bir bal porsuğusun! Ve bugün, hayatının en {\c&H2BE6FF&\fscx114\fscy114}cesur{\r} günlerinden biri olabilir.
+Dialogue: 0,0:00:03.68,0:00:04.43,N,,0,0,0,,Sen bir bal porsuğusun! Ve bugün, hayatının en cesur {\c&H2BE6FF&\fscx114\fscy114}günlerinden{\r} biri olabilir.
+Dialogue: 0,0:00:04.43,0:00:04.74,N,,0,0,0,,Sen bir bal porsuğusun! Ve bugün, hayatının en cesur günlerinden {\c&H2BE6FF&\fscx114\fscy114}biri{\r} olabilir.
+Dialogue: 0,0:00:04.74,0:00:05.75,N,,0,0,0,,Sen bir bal porsuğusun! Ve bugün, hayatının en cesur günlerinden biri {\c&H2BE6FF&\fscx114\fscy114}olabilir.{\r}
+Dialogue: 0,0:00:05.84,0:00:06.05,N,,0,0,0,,{\c&H2BE6FF&\fscx114\fscy114}Bir{\r} yaşındasın. Annenle birlikte geçirdiğin son aylar bunlar.
+Dialogue: 0,0:00:06.05,0:00:06.68,N,,0,0,0,,Bir {\c&H2BE6FF&\fscx114\fscy114}yaşındasın.{\r} Annenle birlikte geçirdiğin son aylar bunlar.
+Dialogue: 0,0:00:06.68,0:00:07.10,N,,0,0,0,,Bir yaşındasın. {\c&H2BE6FF&\fscx114\fscy114}Annenle{\r} birlikte geçirdiğin son aylar bunlar.
+Dialogue: 0,0:00:07.10,0:00:07.57,N,,0,0,0,,Bir yaşındasın. Annenle {\c&H2BE6FF&\fscx114\fscy114}birlikte{\r} geçirdiğin son aylar bunlar.
+Dialogue: 0,0:00:07.57,0:00:08.14,N,,0,0,0,,Bir yaşındasın. Annenle birlikte {\c&H2BE6FF&\fscx114\fscy114}geçirdiğin{\r} son aylar bunlar.
+Dialogue: 0,0:00:08.14,0:00:08.35,N,,0,0,0,,Bir yaşındasın. Annenle birlikte geçirdiğin {\c&H2BE6FF&\fscx114\fscy114}son{\r} aylar bunlar.
+Dialogue: 0,0:00:08.35,0:00:08.66,N,,0,0,0,,Bir yaşındasın. Annenle birlikte geçirdiğin son {\c&H2BE6FF&\fscx114\fscy114}aylar{\r} bunlar.
+Dialogue: 0,0:00:08.66,0:00:09.47,N,,0,0,0,,Bir yaşındasın. Annenle birlikte geçirdiğin son aylar {\c&H2BE6FF&\fscx114\fscy114}bunlar.{\r}
+Dialogue: 0,0:00:09.57,0:00:09.79,N,,0,0,0,,{\c&H2BE6FF&\fscx114\fscy114}Sen{\r} küçücükken annen seni ağzında taşır, birkaç günde bir yeni bir yuvaya götürürdü.
+Dialogue: 0,0:00:09.79,0:00:10.37,N,,0,0,0,,Sen {\c&H2BE6FF&\fscx114\fscy114}küçücükken{\r} annen seni ağzında taşır, birkaç günde bir yeni bir yuvaya götürürdü.
+Dialogue: 0,0:00:10.37,0:00:10.68,N,,0,0,0,,Sen küçücükken {\c&H2BE6FF&\fscx114\fscy114}annen{\r} seni ağzında taşır, birkaç günde bir yeni bir yuvaya götürürdü.
+Dialogue: 0,0:00:10.68,0:00:10.95,N,,0,0,0,,Sen küçücükken annen {\c&H2BE6FF&\fscx114\fscy114}seni{\r} ağzında taşır, birkaç günde bir yeni bir yuvaya götürürdü.
+Dialogue: 0,0:00:10.95,0:00:11.37,N,,0,0,0,,Sen küçücükken annen seni {\c&H2BE6FF&\fscx114\fscy114}ağzında{\r} taşır, birkaç günde bir yeni bir yuvaya götürürdü.
+Dialogue: 0,0:00:11.37,0:00:11.74,N,,0,0,0,,Sen küçücükken annen seni ağzında {\c&H2BE6FF&\fscx114\fscy114}taşır,{\r} birkaç günde bir yeni bir yuvaya götürürdü.
+Dialogue: 0,0:00:11.74,0:00:12.11,N,,0,0,0,,Sen küçücükken annen seni ağzında taşır, {\c&H2BE6FF&\fscx114\fscy114}birkaç{\r} günde bir yeni bir yuvaya götürürdü.
+Dialogue: 0,0:00:12.11,0:00:12.42,N,,0,0,0,,Sen küçücükken annen seni ağzında taşır, birkaç {\c&H2BE6FF&\fscx114\fscy114}günde{\r} bir yeni bir yuvaya götürürdü.
+Dialogue: 0,0:00:12.42,0:00:12.63,N,,0,0,0,,Sen küçücükken annen seni ağzında taşır, birkaç günde {\c&H2BE6FF&\fscx114\fscy114}bir{\r} yeni bir yuvaya götürürdü.
+Dialogue: 0,0:00:12.63,0:00:12.90,N,,0,0,0,,Sen küçücükken annen seni ağzında taşır, birkaç günde bir {\c&H2BE6FF&\fscx114\fscy114}yeni{\r} bir yuvaya götürürdü.
+Dialogue: 0,0:00:12.90,0:00:13.11,N,,0,0,0,,Sen küçücükken annen seni ağzında taşır, birkaç günde bir yeni {\c&H2BE6FF&\fscx114\fscy114}bir{\r} yuvaya götürürdü.
+Dialogue: 0,0:00:13.11,0:00:13.48,N,,0,0,0,,Sen küçücükken annen seni ağzında taşır, birkaç günde bir yeni bir {\c&H2BE6FF&\fscx114\fscy114}yuvaya{\r} götürürdü.
+Dialogue: 0,0:00:13.48,0:00:14.45,N,,0,0,0,,Sen küçücükken annen seni ağzında taşır, birkaç günde bir yeni bir yuvaya {\c&H2BE6FF&\fscx114\fscy114}götürürdü.{\r}
+Dialogue: 0,0:00:14.55,0:00:14.77,N,,0,0,0,,{\c&H2BE6FF&\fscx114\fscy114}Ama{\r} artık kendi başının çaresine bakmayı öğrenme zamanı.
+Dialogue: 0,0:00:14.77,0:00:15.08,N,,0,0,0,,Ama {\c&H2BE6FF&\fscx114\fscy114}artık{\r} kendi başının çaresine bakmayı öğrenme zamanı.
+Dialogue: 0,0:00:15.08,0:00:15.40,N,,0,0,0,,Ama artık {\c&H2BE6FF&\fscx114\fscy114}kendi{\r} başının çaresine bakmayı öğrenme zamanı.
+Dialogue: 0,0:00:15.40,0:00:15.82,N,,0,0,0,,Ama artık kendi {\c&H2BE6FF&\fscx114\fscy114}başının{\r} çaresine bakmayı öğrenme zamanı.
+Dialogue: 0,0:00:15.82,0:00:16.29,N,,0,0,0,,Ama artık kendi başının {\c&H2BE6FF&\fscx114\fscy114}çaresine{\r} bakmayı öğrenme zamanı.
+Dialogue: 0,0:00:16.29,0:00:16.71,N,,0,0,0,,Ama artık kendi başının çaresine {\c&H2BE6FF&\fscx114\fscy114}bakmayı{\r} öğrenme zamanı.
+Dialogue: 0,0:00:16.71,0:00:17.13,N,,0,0,0,,Ama artık kendi başının çaresine bakmayı {\c&H2BE6FF&\fscx114\fscy114}öğrenme{\r} zamanı.
+Dialogue: 0,0:00:17.13,0:00:17.95,N,,0,0,0,,Ama artık kendi başının çaresine bakmayı öğrenme {\c&H2BE6FF&\fscx114\fscy114}zamanı.{\r}
+Dialogue: 0,0:00:18.05,0:00:18.43,N,,0,0,0,,{\c&H2BE6FF&\fscx114\fscy114}Senin{\r} gizli bir zırhın var: derin. Çok kalın ve çok bol. Tıpkı sana büyük gelen bir kazak gibi.
+Dialogue: 0,0:00:18.43,0:00:18.82,N,,0,0,0,,Senin {\c&H2BE6FF&\fscx114\fscy114}gizli{\r} bir zırhın var: derin. Çok kalın ve çok bol. Tıpkı sana büyük gelen bir kazak gibi.
+Dialogue: 0,0:00:18.82,0:00:19.07,N,,0,0,0,,Senin gizli {\c&H2BE6FF&\fscx114\fscy114}bir{\r} zırhın var: derin. Çok kalın ve çok bol. Tıpkı sana büyük gelen bir kazak gibi.
+Dialogue: 0,0:00:19.07,0:00:19.52,N,,0,0,0,,Senin gizli bir {\c&H2BE6FF&\fscx114\fscy114}zırhın{\r} var: derin. Çok kalın ve çok bol. Tıpkı sana büyük gelen bir kazak gibi.
+Dialogue: 0,0:00:19.52,0:00:19.84,N,,0,0,0,,Senin gizli bir zırhın {\c&H2BE6FF&\fscx114\fscy114}var:{\r} derin. Çok kalın ve çok bol. Tıpkı sana büyük gelen bir kazak gibi.
+Dialogue: 0,0:00:19.84,0:00:20.29,N,,0,0,0,,Senin gizli bir zırhın var: {\c&H2BE6FF&\fscx114\fscy114}derin.{\r} Çok kalın ve çok bol. Tıpkı sana büyük gelen bir kazak gibi.
+Dialogue: 0,0:00:20.29,0:00:20.54,N,,0,0,0,,Senin gizli bir zırhın var: derin. {\c&H2BE6FF&\fscx114\fscy114}Çok{\r} kalın ve çok bol. Tıpkı sana büyük gelen bir kazak gibi.
+Dialogue: 0,0:00:20.54,0:00:20.93,N,,0,0,0,,Senin gizli bir zırhın var: derin. Çok {\c&H2BE6FF&\fscx114\fscy114}kalın{\r} ve çok bol. Tıpkı sana büyük gelen bir kazak gibi.
+Dialogue: 0,0:00:20.93,0:00:21.12,N,,0,0,0,,Senin gizli bir zırhın var: derin. Çok kalın {\c&H2BE6FF&\fscx114\fscy114}ve{\r} çok bol. Tıpkı sana büyük gelen bir kazak gibi.
+Dialogue: 0,0:00:21.12,0:00:21.38,N,,0,0,0,,Senin gizli bir zırhın var: derin. Çok kalın ve {\c&H2BE6FF&\fscx114\fscy114}çok{\r} bol. Tıpkı sana büyük gelen bir kazak gibi.
+Dialogue: 0,0:00:21.38,0:00:21.69,N,,0,0,0,,Senin gizli bir zırhın var: derin. Çok kalın ve çok {\c&H2BE6FF&\fscx114\fscy114}bol.{\r} Tıpkı sana büyük gelen bir kazak gibi.
+Dialogue: 0,0:00:21.69,0:00:22.08,N,,0,0,0,,Senin gizli bir zırhın var: derin. Çok kalın ve çok bol. {\c&H2BE6FF&\fscx114\fscy114}Tıpkı{\r} sana büyük gelen bir kazak gibi.
+Dialogue: 0,0:00:22.08,0:00:22.40,N,,0,0,0,,Senin gizli bir zırhın var: derin. Çok kalın ve çok bol. Tıpkı {\c&H2BE6FF&\fscx114\fscy114}sana{\r} büyük gelen bir kazak gibi.
+Dialogue: 0,0:00:22.40,0:00:22.78,N,,0,0,0,,Senin gizli bir zırhın var: derin. Çok kalın ve çok bol. Tıpkı sana {\c&H2BE6FF&\fscx114\fscy114}büyük{\r} gelen bir kazak gibi.
+Dialogue: 0,0:00:22.78,0:00:23.17,N,,0,0,0,,Senin gizli bir zırhın var: derin. Çok kalın ve çok bol. Tıpkı sana büyük {\c&H2BE6FF&\fscx114\fscy114}gelen{\r} bir kazak gibi.
+Dialogue: 0,0:00:23.17,0:00:23.42,N,,0,0,0,,Senin gizli bir zırhın var: derin. Çok kalın ve çok bol. Tıpkı sana büyük gelen {\c&H2BE6FF&\fscx114\fscy114}bir{\r} kazak gibi.
+Dialogue: 0,0:00:23.42,0:00:23.80,N,,0,0,0,,Senin gizli bir zırhın var: derin. Çok kalın ve çok bol. Tıpkı sana büyük gelen bir {\c&H2BE6FF&\fscx114\fscy114}kazak{\r} gibi.
+Dialogue: 0,0:00:23.80,0:00:24.57,N,,0,0,0,,Senin gizli bir zırhın var: derin. Çok kalın ve çok bol. Tıpkı sana büyük gelen bir kazak {\c&H2BE6FF&\fscx114\fscy114}gibi.{\r}
+Dialogue: 0,0:00:24.67,0:00:25.14,N,,0,0,0,,{\c&H2BE6FF&\fscx114\fscy114}Burnuna{\r} tatlı bir koku geliyor. Bir arı kovanı!
+Dialogue: 0,0:00:25.14,0:00:25.49,N,,0,0,0,,Burnuna {\c&H2BE6FF&\fscx114\fscy114}tatlı{\r} bir koku geliyor. Bir arı kovanı!
+Dialogue: 0,0:00:25.49,0:00:25.72,N,,0,0,0,,Burnuna tatlı {\c&H2BE6FF&\fscx114\fscy114}bir{\r} koku geliyor. Bir arı kovanı!
+Dialogue: 0,0:00:25.72,0:00:26.01,N,,0,0,0,,Burnuna tatlı bir {\c&H2BE6FF&\fscx114\fscy114}koku{\r} geliyor. Bir arı kovanı!
+Dialogue: 0,0:00:26.01,0:00:26.53,N,,0,0,0,,Burnuna tatlı bir koku {\c&H2BE6FF&\fscx114\fscy114}geliyor.{\r} Bir arı kovanı!
+Dialogue: 0,0:00:26.53,0:00:26.76,N,,0,0,0,,Burnuna tatlı bir koku geliyor. {\c&H2BE6FF&\fscx114\fscy114}Bir{\r} arı kovanı!
+Dialogue: 0,0:00:26.76,0:00:26.99,N,,0,0,0,,Burnuna tatlı bir koku geliyor. Bir {\c&H2BE6FF&\fscx114\fscy114}arı{\r} kovanı!
+Dialogue: 0,0:00:26.99,0:00:27.85,N,,0,0,0,,Burnuna tatlı bir koku geliyor. Bir arı {\c&H2BE6FF&\fscx114\fscy114}kovanı!{\r}
+Dialogue: 0,0:00:27.95,0:00:28.18,N,,0,0,0,,{\c&H2BE6FF&\fscx114\fscy114}Bal{\r} da yersin ama asıl sevdiğin, peteklerin içindeki arı larvaları.
+Dialogue: 0,0:00:28.18,0:00:28.35,N,,0,0,0,,Bal {\c&H2BE6FF&\fscx114\fscy114}da{\r} yersin ama asıl sevdiğin, peteklerin içindeki arı larvaları.
+Dialogue: 0,0:00:28.35,0:00:28.76,N,,0,0,0,,Bal da {\c&H2BE6FF&\fscx114\fscy114}yersin{\r} ama asıl sevdiğin, peteklerin içindeki arı larvaları.
+Dialogue: 0,0:00:28.76,0:00:28.99,N,,0,0,0,,Bal da yersin {\c&H2BE6FF&\fscx114\fscy114}ama{\r} asıl sevdiğin, peteklerin içindeki arı larvaları.
+Dialogue: 0,0:00:28.99,0:00:29.28,N,,0,0,0,,Bal da yersin ama {\c&H2BE6FF&\fscx114\fscy114}asıl{\r} sevdiğin, peteklerin içindeki arı larvaları.
+Dialogue: 0,0:00:29.28,0:00:29.86,N,,0,0,0,,Bal da yersin ama asıl {\c&H2BE6FF&\fscx114\fscy114}sevdiğin,{\r} peteklerin içindeki arı larvaları.
+Dialogue: 0,0:00:29.86,0:00:30.50,N,,0,0,0,,Bal da yersin ama asıl sevdiğin, {\c&H2BE6FF&\fscx114\fscy114}peteklerin{\r} içindeki arı larvaları.
+Dialogue: 0,0:00:30.50,0:00:31.03,N,,0,0,0,,Bal da yersin ama asıl sevdiğin, peteklerin {\c&H2BE6FF&\fscx114\fscy114}içindeki{\r} arı larvaları.
+Dialogue: 0,0:00:31.03,0:00:31.26,N,,0,0,0,,Bal da yersin ama asıl sevdiğin, peteklerin içindeki {\c&H2BE6FF&\fscx114\fscy114}arı{\r} larvaları.
+Dialogue: 0,0:00:31.26,0:00:32.29,N,,0,0,0,,Bal da yersin ama asıl sevdiğin, peteklerin içindeki arı {\c&H2BE6FF&\fscx114\fscy114}larvaları.{\r}
+Dialogue: 0,0:00:32.39,0:00:32.84,N,,0,0,0,,{\c&H2BE6FF&\fscx114\fscy114}Kovanı{\r} güçlü pençelerinle açıyorsun. Vızzz! Yüzlerce arı üstüne üşüşüyor.
+Dialogue: 0,0:00:32.84,0:00:33.23,N,,0,0,0,,Kovanı {\c&H2BE6FF&\fscx114\fscy114}güçlü{\r} pençelerinle açıyorsun. Vızzz! Yüzlerce arı üstüne üşüşüyor.
+Dialogue: 0,0:00:33.23,0:00:34.06,N,,0,0,0,,Kovanı güçlü {\c&H2BE6FF&\fscx114\fscy114}pençelerinle{\r} açıyorsun. Vızzz! Yüzlerce arı üstüne üşüşüyor.
+Dialogue: 0,0:00:34.06,0:00:34.77,N,,0,0,0,,Kovanı güçlü pençelerinle {\c&H2BE6FF&\fscx114\fscy114}açıyorsun.{\r} Vızzz! Yüzlerce arı üstüne üşüşüyor.
+Dialogue: 0,0:00:34.77,0:00:35.21,N,,0,0,0,,Kovanı güçlü pençelerinle açıyorsun. {\c&H2BE6FF&\fscx114\fscy114}Vızzz!{\r} Yüzlerce arı üstüne üşüşüyor.
+Dialogue: 0,0:00:35.21,0:00:35.79,N,,0,0,0,,Kovanı güçlü pençelerinle açıyorsun. Vızzz! {\c&H2BE6FF&\fscx114\fscy114}Yüzlerce{\r} arı üstüne üşüşüyor.
+Dialogue: 0,0:00:35.79,0:00:36.05,N,,0,0,0,,Kovanı güçlü pençelerinle açıyorsun. Vızzz! Yüzlerce {\c&H2BE6FF&\fscx114\fscy114}arı{\r} üstüne üşüşüyor.
+Dialogue: 0,0:00:36.05,0:00:36.50,N,,0,0,0,,Kovanı güçlü pençelerinle açıyorsun. Vızzz! Yüzlerce arı {\c&H2BE6FF&\fscx114\fscy114}üstüne{\r} üşüşüyor.
+Dialogue: 0,0:00:36.50,0:00:37.53,N,,0,0,0,,Kovanı güçlü pençelerinle açıyorsun. Vızzz! Yüzlerce arı üstüne {\c&H2BE6FF&\fscx114\fscy114}üşüşüyor.{\r}
+Dialogue: 0,0:00:37.63,0:00:37.85,N,,0,0,0,,{\c&H2BE6FF&\fscx114\fscy114}Ama{\r} kalın derin, iğnelerin çoğunu durduruyor. Sen de sabırla yemeğini bitiriyorsun.
+Dialogue: 0,0:00:37.85,0:00:38.19,N,,0,0,0,,Ama {\c&H2BE6FF&\fscx114\fscy114}kalın{\r} derin, iğnelerin çoğunu durduruyor. Sen de sabırla yemeğini bitiriyorsun.
+Dialogue: 0,0:00:38.19,0:00:38.58,N,,0,0,0,,Ama kalın {\c&H2BE6FF&\fscx114\fscy114}derin,{\r} iğnelerin çoğunu durduruyor. Sen de sabırla yemeğini bitiriyorsun.
+Dialogue: 0,0:00:38.58,0:00:39.14,N,,0,0,0,,Ama kalın derin, {\c&H2BE6FF&\fscx114\fscy114}iğnelerin{\r} çoğunu durduruyor. Sen de sabırla yemeğini bitiriyorsun.
+Dialogue: 0,0:00:39.14,0:00:39.53,N,,0,0,0,,Ama kalın derin, iğnelerin {\c&H2BE6FF&\fscx114\fscy114}çoğunu{\r} durduruyor. Sen de sabırla yemeğini bitiriyorsun.
+Dialogue: 0,0:00:39.53,0:00:40.21,N,,0,0,0,,Ama kalın derin, iğnelerin çoğunu {\c&H2BE6FF&\fscx114\fscy114}durduruyor.{\r} Sen de sabırla yemeğini bitiriyorsun.
+Dialogue: 0,0:00:40.21,0:00:40.43,N,,0,0,0,,Ama kalın derin, iğnelerin çoğunu durduruyor. {\c&H2BE6FF&\fscx114\fscy114}Sen{\r} de sabırla yemeğini bitiriyorsun.
+Dialogue: 0,0:00:40.43,0:00:40.60,N,,0,0,0,,Ama kalın derin, iğnelerin çoğunu durduruyor. Sen {\c&H2BE6FF&\fscx114\fscy114}de{\r} sabırla yemeğini bitiriyorsun.
+Dialogue: 0,0:00:40.60,0:00:41.05,N,,0,0,0,,Ama kalın derin, iğnelerin çoğunu durduruyor. Sen de {\c&H2BE6FF&\fscx114\fscy114}sabırla{\r} yemeğini bitiriyorsun.
+Dialogue: 0,0:00:41.05,0:00:41.55,N,,0,0,0,,Ama kalın derin, iğnelerin çoğunu durduruyor. Sen de sabırla {\c&H2BE6FF&\fscx114\fscy114}yemeğini{\r} bitiriyorsun.
+Dialogue: 0,0:00:41.55,0:00:42.73,N,,0,0,0,,Ama kalın derin, iğnelerin çoğunu durduruyor. Sen de sabırla yemeğini {\c&H2BE6FF&\fscx114\fscy114}bitiriyorsun.{\r}
+Dialogue: 0,0:00:42.83,0:00:43.20,N,,0,0,0,,{\c&H2BE6FF&\fscx114\fscy114}Biraz{\r} ileride çalılar hışırdıyor. Bu, kocaman bir engerek yılanı.
+Dialogue: 0,0:00:43.20,0:00:43.69,N,,0,0,0,,Biraz {\c&H2BE6FF&\fscx114\fscy114}ileride{\r} çalılar hışırdıyor. Bu, kocaman bir engerek yılanı.
+Dialogue: 0,0:00:43.69,0:00:44.18,N,,0,0,0,,Biraz ileride {\c&H2BE6FF&\fscx114\fscy114}çalılar{\r} hışırdıyor. Bu, kocaman bir engerek yılanı.
+Dialogue: 0,0:00:44.18,0:00:44.92,N,,0,0,0,,Biraz ileride çalılar {\c&H2BE6FF&\fscx114\fscy114}hışırdıyor.{\r} Bu, kocaman bir engerek yılanı.
+Dialogue: 0,0:00:44.92,0:00:45.16,N,,0,0,0,,Biraz ileride çalılar hışırdıyor. {\c&H2BE6FF&\fscx114\fscy114}Bu,{\r} kocaman bir engerek yılanı.
+Dialogue: 0,0:00:45.16,0:00:45.65,N,,0,0,0,,Biraz ileride çalılar hışırdıyor. Bu, {\c&H2BE6FF&\fscx114\fscy114}kocaman{\r} bir engerek yılanı.
+Dialogue: 0,0:00:45.65,0:00:45.90,N,,0,0,0,,Biraz ileride çalılar hışırdıyor. Bu, kocaman {\c&H2BE6FF&\fscx114\fscy114}bir{\r} engerek yılanı.
+Dialogue: 0,0:00:45.90,0:00:46.39,N,,0,0,0,,Biraz ileride çalılar hışırdıyor. Bu, kocaman bir {\c&H2BE6FF&\fscx114\fscy114}engerek{\r} yılanı.
+Dialogue: 0,0:00:46.39,0:00:47.27,N,,0,0,0,,Biraz ileride çalılar hışırdıyor. Bu, kocaman bir engerek {\c&H2BE6FF&\fscx114\fscy114}yılanı.{\r}
+Dialogue: 1,0:00:47.37,0:00:52.20,L,,0,0,0,,YILAN
+Dialogue: 0,0:00:47.37,0:00:47.99,Y,,0,0,0,,{\c&HFFFFFF&\fscx114\fscy114}Tısss...{\r} Küçük porsuk, yoluma çıkma! Benim zehrim çok güçlüdür!
+Dialogue: 0,0:00:47.99,0:00:48.41,Y,,0,0,0,,Tısss... {\c&HFFFFFF&\fscx114\fscy114}Küçük{\r} porsuk, yoluma çıkma! Benim zehrim çok güçlüdür!
+Dialogue: 0,0:00:48.41,0:00:48.97,Y,,0,0,0,,Tısss... Küçük {\c&HFFFFFF&\fscx114\fscy114}porsuk,{\r} yoluma çıkma! Benim zehrim çok güçlüdür!
+Dialogue: 0,0:00:48.97,0:00:49.45,Y,,0,0,0,,Tısss... Küçük porsuk, {\c&HFFFFFF&\fscx114\fscy114}yoluma{\r} çıkma! Benim zehrim çok güçlüdür!
+Dialogue: 0,0:00:49.45,0:00:49.94,Y,,0,0,0,,Tısss... Küçük porsuk, yoluma {\c&HFFFFFF&\fscx114\fscy114}çıkma!{\r} Benim zehrim çok güçlüdür!
+Dialogue: 0,0:00:49.94,0:00:50.36,Y,,0,0,0,,Tısss... Küçük porsuk, yoluma çıkma! {\c&HFFFFFF&\fscx114\fscy114}Benim{\r} zehrim çok güçlüdür!
+Dialogue: 0,0:00:50.36,0:00:50.84,Y,,0,0,0,,Tısss... Küçük porsuk, yoluma çıkma! Benim {\c&HFFFFFF&\fscx114\fscy114}zehrim{\r} çok güçlüdür!
+Dialogue: 0,0:00:50.84,0:00:51.12,Y,,0,0,0,,Tısss... Küçük porsuk, yoluma çıkma! Benim zehrim {\c&HFFFFFF&\fscx114\fscy114}çok{\r} güçlüdür!
+Dialogue: 0,0:00:51.12,0:00:52.20,Y,,0,0,0,,Tısss... Küçük porsuk, yoluma çıkma! Benim zehrim çok {\c&HFFFFFF&\fscx114\fscy114}güçlüdür!{\r}
+Dialogue: 0,0:00:52.30,0:00:52.54,N,,0,0,0,,{\c&H2BE6FF&\fscx114\fscy114}Ama{\r} sen geri adım atmıyorsun. Yılanlar, senin en sevdiğin yemeklerden biri.
+Dialogue: 0,0:00:52.54,0:00:52.78,N,,0,0,0,,Ama {\c&H2BE6FF&\fscx114\fscy114}sen{\r} geri adım atmıyorsun. Yılanlar, senin en sevdiğin yemeklerden biri.
+Dialogue: 0,0:00:52.78,0:00:53.09,N,,0,0,0,,Ama sen {\c&H2BE6FF&\fscx114\fscy114}geri{\r} adım atmıyorsun. Yılanlar, senin en sevdiğin yemeklerden biri.
+Dialogue: 0,0:00:53.09,0:00:53.39,N,,0,0,0,,Ama sen geri {\c&H2BE6FF&\fscx114\fscy114}adım{\r} atmıyorsun. Yılanlar, senin en sevdiğin yemeklerden biri.
+Dialogue: 0,0:00:53.39,0:00:54.12,N,,0,0,0,,Ama sen geri adım {\c&H2BE6FF&\fscx114\fscy114}atmıyorsun.{\r} Yılanlar, senin en sevdiğin yemeklerden biri.
+Dialogue: 0,0:00:54.12,0:00:54.73,N,,0,0,0,,Ama sen geri adım atmıyorsun. {\c&H2BE6FF&\fscx114\fscy114}Yılanlar,{\r} senin en sevdiğin yemeklerden biri.
+Dialogue: 0,0:00:54.73,0:00:55.09,N,,0,0,0,,Ama sen geri adım atmıyorsun. Yılanlar, {\c&H2BE6FF&\fscx114\fscy114}senin{\r} en sevdiğin yemeklerden biri.
+Dialogue: 0,0:00:55.09,0:00:55.27,N,,0,0,0,,Ama sen geri adım atmıyorsun. Yılanlar, senin {\c&H2BE6FF&\fscx114\fscy114}en{\r} sevdiğin yemeklerden biri.
+Dialogue: 0,0:00:55.27,0:00:55.82,N,,0,0,0,,Ama sen geri adım atmıyorsun. Yılanlar, senin en {\c&H2BE6FF&\fscx114\fscy114}sevdiğin{\r} yemeklerden biri.
+Dialogue: 0,0:00:55.82,0:00:56.55,N,,0,0,0,,Ama sen geri adım atmıyorsun. Yılanlar, senin en sevdiğin {\c&H2BE6FF&\fscx114\fscy114}yemeklerden{\r} biri.
+Dialogue: 0,0:00:56.55,0:00:57.30,N,,0,0,0,,Ama sen geri adım atmıyorsun. Yılanlar, senin en sevdiğin yemeklerden {\c&H2BE6FF&\fscx114\fscy114}biri.{\r}
+Dialogue: 0,0:00:57.40,0:00:57.72,N,,0,0,0,,{\c&H2BE6FF&\fscx114\fscy114}Hızlı{\r} bir hamle yapıyorsun. Ama yılan da seni yanağından ısırıyor.
+Dialogue: 0,0:00:57.72,0:00:57.93,N,,0,0,0,,Hızlı {\c&H2BE6FF&\fscx114\fscy114}bir{\r} hamle yapıyorsun. Ama yılan da seni yanağından ısırıyor.
+Dialogue: 0,0:00:57.93,0:00:58.24,N,,0,0,0,,Hızlı bir {\c&H2BE6FF&\fscx114\fscy114}hamle{\r} yapıyorsun. Ama yılan da seni yanağından ısırıyor.
+Dialogue: 0,0:00:58.24,0:00:58.87,N,,0,0,0,,Hızlı bir hamle {\c&H2BE6FF&\fscx114\fscy114}yapıyorsun.{\r} Ama yılan da seni yanağından ısırıyor.
+Dialogue: 0,0:00:58.87,0:00:59.08,N,,0,0,0,,Hızlı bir hamle yapıyorsun. {\c&H2BE6FF&\fscx114\fscy114}Ama{\r} yılan da seni yanağından ısırıyor.
+Dialogue: 0,0:00:59.08,0:00:59.40,N,,0,0,0,,Hızlı bir hamle yapıyorsun. Ama {\c&H2BE6FF&\fscx114\fscy114}yılan{\r} da seni yanağından ısırıyor.
+Dialogue: 0,0:00:59.40,0:00:59.56,N,,0,0,0,,Hızlı bir hamle yapıyorsun. Ama yılan {\c&H2BE6FF&\fscx114\fscy114}da{\r} seni yanağından ısırıyor.
+Dialogue: 0,0:00:59.56,0:00:59.82,N,,0,0,0,,Hızlı bir hamle yapıyorsun. Ama yılan da {\c&H2BE6FF&\fscx114\fscy114}seni{\r} yanağından ısırıyor.
+Dialogue: 0,0:00:59.82,0:01:00.40,N,,0,0,0,,Hızlı bir hamle yapıyorsun. Ama yılan da seni {\c&H2BE6FF&\fscx114\fscy114}yanağından{\r} ısırıyor.
+Dialogue: 0,0:01:00.40,0:01:01.32,N,,0,0,0,,Hızlı bir hamle yapıyorsun. Ama yılan da seni yanağından {\c&H2BE6FF&\fscx114\fscy114}ısırıyor.{\r}
+Dialogue: 0,0:01:01.42,0:01:01.83,N,,0,0,0,,{\c&H2BE6FF&\fscx114\fscy114}Başın{\r} dönüyor ve olduğun yerde uyuyakalıyorsun. Zzz...
+Dialogue: 0,0:01:01.83,0:01:02.37,N,,0,0,0,,Başın {\c&H2BE6FF&\fscx114\fscy114}dönüyor{\r} ve olduğun yerde uyuyakalıyorsun. Zzz...
+Dialogue: 0,0:01:02.37,0:01:02.57,N,,0,0,0,,Başın dönüyor {\c&H2BE6FF&\fscx114\fscy114}ve{\r} olduğun yerde uyuyakalıyorsun. Zzz...
+Dialogue: 0,0:01:02.57,0:01:03.11,N,,0,0,0,,Başın dönüyor ve {\c&H2BE6FF&\fscx114\fscy114}olduğun{\r} yerde uyuyakalıyorsun. Zzz...
+Dialogue: 0,0:01:03.11,0:01:03.52,N,,0,0,0,,Başın dönüyor ve olduğun {\c&H2BE6FF&\fscx114\fscy114}yerde{\r} uyuyakalıyorsun. Zzz...
+Dialogue: 0,0:01:03.52,0:01:04.67,N,,0,0,0,,Başın dönüyor ve olduğun yerde {\c&H2BE6FF&\fscx114\fscy114}uyuyakalıyorsun.{\r} Zzz...
+Dialogue: 0,0:01:04.67,0:01:05.53,N,,0,0,0,,Başın dönüyor ve olduğun yerde uyuyakalıyorsun. {\c&H2BE6FF&\fscx114\fscy114}Zzz...{\r}
+Dialogue: 0,0:01:05.63,0:01:06.02,N,,0,0,0,,{\c&H2BE6FF&\fscx114\fscy114}Birkaç{\r} saat sonra gözlerini açıyorsun. Vücudun yılan zehrine biraz dayanıklı, ama tamamen değil. Bu sefer şanslıydın.
+Dialogue: 0,0:01:06.02,0:01:06.29,N,,0,0,0,,Birkaç {\c&H2BE6FF&\fscx114\fscy114}saat{\r} sonra gözlerini açıyorsun. Vücudun yılan zehrine biraz dayanıklı, ama tamamen değil. Bu sefer şanslıydın.
+Dialogue: 0,0:01:06.29,0:01:06.63,N,,0,0,0,,Birkaç saat {\c&H2BE6FF&\fscx114\fscy114}sonra{\r} gözlerini açıyorsun. Vücudun yılan zehrine biraz dayanıklı, ama tamamen değil. Bu sefer şanslıydın.
+Dialogue: 0,0:01:06.63,0:01:07.18,N,,0,0,0,,Birkaç saat sonra {\c&H2BE6FF&\fscx114\fscy114}gözlerini{\r} açıyorsun. Vücudun yılan zehrine biraz dayanıklı, ama tamamen değil. Bu sefer şanslıydın.
+Dialogue: 0,0:01:07.18,0:01:07.79,N,,0,0,0,,Birkaç saat sonra gözlerini {\c&H2BE6FF&\fscx114\fscy114}açıyorsun.{\r} Vücudun yılan zehrine biraz dayanıklı, ama tamamen değil. Bu sefer şanslıydın.
+Dialogue: 0,0:01:07.79,0:01:08.24,N,,0,0,0,,Birkaç saat sonra gözlerini açıyorsun. {\c&H2BE6FF&\fscx114\fscy114}Vücudun{\r} yılan zehrine biraz dayanıklı, ama tamamen değil. Bu sefer şanslıydın.
+Dialogue: 0,0:01:08.24,0:01:08.57,N,,0,0,0,,Birkaç saat sonra gözlerini açıyorsun. Vücudun {\c&H2BE6FF&\fscx114\fscy114}yılan{\r} zehrine biraz dayanıklı, ama tamamen değil. Bu sefer şanslıydın.
+Dialogue: 0,0:01:08.57,0:01:09.01,N,,0,0,0,,Birkaç saat sonra gözlerini açıyorsun. Vücudun yılan {\c&H2BE6FF&\fscx114\fscy114}zehrine{\r} biraz dayanıklı, ama tamamen değil. Bu sefer şanslıydın.
+Dialogue: 0,0:01:09.01,0:01:09.35,N,,0,0,0,,Birkaç saat sonra gözlerini açıyorsun. Vücudun yılan zehrine {\c&H2BE6FF&\fscx114\fscy114}biraz{\r} dayanıklı, ama tamamen değil. Bu sefer şanslıydın.
+Dialogue: 0,0:01:09.35,0:01:09.96,N,,0,0,0,,Birkaç saat sonra gözlerini açıyorsun. Vücudun yılan zehrine biraz {\c&H2BE6FF&\fscx114\fscy114}dayanıklı,{\r} ama tamamen değil. Bu sefer şanslıydın.
+Dialogue: 0,0:01:09.96,0:01:10.18,N,,0,0,0,,Birkaç saat sonra gözlerini açıyorsun. Vücudun yılan zehrine biraz dayanıklı, {\c&H2BE6FF&\fscx114\fscy114}ama{\r} tamamen değil. Bu sefer şanslıydın.
+Dialogue: 0,0:01:10.18,0:01:10.62,N,,0,0,0,,Birkaç saat sonra gözlerini açıyorsun. Vücudun yılan zehrine biraz dayanıklı, ama {\c&H2BE6FF&\fscx114\fscy114}tamamen{\r} değil. Bu sefer şanslıydın.
+Dialogue: 0,0:01:10.62,0:01:11.01,N,,0,0,0,,Birkaç saat sonra gözlerini açıyorsun. Vücudun yılan zehrine biraz dayanıklı, ama tamamen {\c&H2BE6FF&\fscx114\fscy114}değil.{\r} Bu sefer şanslıydın.
+Dialogue: 0,0:01:11.01,0:01:11.18,N,,0,0,0,,Birkaç saat sonra gözlerini açıyorsun. Vücudun yılan zehrine biraz dayanıklı, ama tamamen değil. {\c&H2BE6FF&\fscx114\fscy114}Bu{\r} sefer şanslıydın.
+Dialogue: 0,0:01:11.18,0:01:11.51,N,,0,0,0,,Birkaç saat sonra gözlerini açıyorsun. Vücudun yılan zehrine biraz dayanıklı, ama tamamen değil. Bu {\c&H2BE6FF&\fscx114\fscy114}sefer{\r} şanslıydın.
+Dialogue: 0,0:01:11.51,0:01:12.57,N,,0,0,0,,Birkaç saat sonra gözlerini açıyorsun. Vücudun yılan zehrine biraz dayanıklı, ama tamamen değil. Bu sefer {\c&H2BE6FF&\fscx114\fscy114}şanslıydın.{\r}
+Dialogue: 0,0:01:12.67,0:01:12.94,N,,0,0,0,,{\c&H2BE6FF&\fscx114\fscy114}Gece{\r} yaklaşırken yerde bir yemek buluyorsun. Ama başka biri de onu istiyor.
+Dialogue: 0,0:01:12.94,0:01:13.60,N,,0,0,0,,Gece {\c&H2BE6FF&\fscx114\fscy114}yaklaşırken{\r} yerde bir yemek buluyorsun. Ama başka biri de onu istiyor.
+Dialogue: 0,0:01:13.60,0:01:13.92,N,,0,0,0,,Gece yaklaşırken {\c&H2BE6FF&\fscx114\fscy114}yerde{\r} bir yemek buluyorsun. Ama başka biri de onu istiyor.
+Dialogue: 0,0:01:13.92,0:01:14.14,N,,0,0,0,,Gece yaklaşırken yerde {\c&H2BE6FF&\fscx114\fscy114}bir{\r} yemek buluyorsun. Ama başka biri de onu istiyor.
+Dialogue: 0,0:01:14.14,0:01:14.47,N,,0,0,0,,Gece yaklaşırken yerde bir {\c&H2BE6FF&\fscx114\fscy114}yemek{\r} buluyorsun. Ama başka biri de onu istiyor.
+Dialogue: 0,0:01:14.47,0:01:15.12,N,,0,0,0,,Gece yaklaşırken yerde bir yemek {\c&H2BE6FF&\fscx114\fscy114}buluyorsun.{\r} Ama başka biri de onu istiyor.
+Dialogue: 0,0:01:15.12,0:01:15.34,N,,0,0,0,,Gece yaklaşırken yerde bir yemek buluyorsun. {\c&H2BE6FF&\fscx114\fscy114}Ama{\r} başka biri de onu istiyor.
+Dialogue: 0,0:01:15.34,0:01:15.66,N,,0,0,0,,Gece yaklaşırken yerde bir yemek buluyorsun. Ama {\c&H2BE6FF&\fscx114\fscy114}başka{\r} biri de onu istiyor.
+Dialogue: 0,0:01:15.66,0:01:15.94,N,,0,0,0,,Gece yaklaşırken yerde bir yemek buluyorsun. Ama başka {\c&H2BE6FF&\fscx114\fscy114}biri{\r} de onu istiyor.
+Dialogue: 0,0:01:15.94,0:01:16.10,N,,0,0,0,,Gece yaklaşırken yerde bir yemek buluyorsun. Ama başka biri {\c&H2BE6FF&\fscx114\fscy114}de{\r} onu istiyor.
+Dialogue: 0,0:01:16.10,0:01:16.32,N,,0,0,0,,Gece yaklaşırken yerde bir yemek buluyorsun. Ama başka biri de {\c&H2BE6FF&\fscx114\fscy114}onu{\r} istiyor.
+Dialogue: 0,0:01:16.32,0:01:17.20,N,,0,0,0,,Gece yaklaşırken yerde bir yemek buluyorsun. Ama başka biri de onu {\c&H2BE6FF&\fscx114\fscy114}istiyor.{\r}
+Dialogue: 1,0:01:17.30,0:01:21.98,L,,0,0,0,,ASLAN
+Dialogue: 0,0:01:17.30,0:01:17.60,A,,0,0,0,,{\c&HFFFFFF&\fscx114\fscy114}Hey{\r} ufaklık! Ben aslanım, savananın kralı! O yemek benim!
+Dialogue: 0,0:01:17.60,0:01:18.27,A,,0,0,0,,Hey {\c&HFFFFFF&\fscx114\fscy114}ufaklık!{\r} Ben aslanım, savananın kralı! O yemek benim!
+Dialogue: 0,0:01:18.27,0:01:18.56,A,,0,0,0,,Hey ufaklık! {\c&HFFFFFF&\fscx114\fscy114}Ben{\r} aslanım, savananın kralı! O yemek benim!
+Dialogue: 0,0:01:18.56,0:01:19.23,A,,0,0,0,,Hey ufaklık! Ben {\c&HFFFFFF&\fscx114\fscy114}aslanım,{\r} savananın kralı! O yemek benim!
+Dialogue: 0,0:01:19.23,0:01:19.97,A,,0,0,0,,Hey ufaklık! Ben aslanım, {\c&HFFFFFF&\fscx114\fscy114}savananın{\r} kralı! O yemek benim!
+Dialogue: 0,0:01:19.97,0:01:20.49,A,,0,0,0,,Hey ufaklık! Ben aslanım, savananın {\c&HFFFFFF&\fscx114\fscy114}kralı!{\r} O yemek benim!
+Dialogue: 0,0:01:20.49,0:01:20.64,A,,0,0,0,,Hey ufaklık! Ben aslanım, savananın kralı! {\c&HFFFFFF&\fscx114\fscy114}O{\r} yemek benim!
+Dialogue: 0,0:01:20.64,0:01:21.09,A,,0,0,0,,Hey ufaklık! Ben aslanım, savananın kralı! O {\c&HFFFFFF&\fscx114\fscy114}yemek{\r} benim!
+Dialogue: 0,0:01:21.09,0:01:21.98,A,,0,0,0,,Hey ufaklık! Ben aslanım, savananın kralı! O yemek {\c&HFFFFFF&\fscx114\fscy114}benim!{\r}
+Dialogue: 0,0:01:22.08,0:01:22.37,N,,0,0,0,,{\c&H2BE6FF&\fscx114\fscy114}Genç{\r} aslan senden kat kat ağır. Ama sen tüylerini kabartıyor, dimdik duruyor ve hırlıyorsun.
+Dialogue: 0,0:01:22.37,0:01:22.72,N,,0,0,0,,Genç {\c&H2BE6FF&\fscx114\fscy114}aslan{\r} senden kat kat ağır. Ama sen tüylerini kabartıyor, dimdik duruyor ve hırlıyorsun.
+Dialogue: 0,0:01:22.72,0:01:23.13,N,,0,0,0,,Genç aslan {\c&H2BE6FF&\fscx114\fscy114}senden{\r} kat kat ağır. Ama sen tüylerini kabartıyor, dimdik duruyor ve hırlıyorsun.
+Dialogue: 0,0:01:23.13,0:01:23.36,N,,0,0,0,,Genç aslan senden {\c&H2BE6FF&\fscx114\fscy114}kat{\r} kat ağır. Ama sen tüylerini kabartıyor, dimdik duruyor ve hırlıyorsun.
+Dialogue: 0,0:01:23.36,0:01:23.60,N,,0,0,0,,Genç aslan senden kat {\c&H2BE6FF&\fscx114\fscy114}kat{\r} ağır. Ama sen tüylerini kabartıyor, dimdik duruyor ve hırlıyorsun.
+Dialogue: 0,0:01:23.60,0:01:23.95,N,,0,0,0,,Genç aslan senden kat kat {\c&H2BE6FF&\fscx114\fscy114}ağır.{\r} Ama sen tüylerini kabartıyor, dimdik duruyor ve hırlıyorsun.
+Dialogue: 0,0:01:23.95,0:01:24.18,N,,0,0,0,,Genç aslan senden kat kat ağır. {\c&H2BE6FF&\fscx114\fscy114}Ama{\r} sen tüylerini kabartıyor, dimdik duruyor ve hırlıyorsun.
+Dialogue: 0,0:01:24.18,0:01:24.41,N,,0,0,0,,Genç aslan senden kat kat ağır. Ama {\c&H2BE6FF&\fscx114\fscy114}sen{\r} tüylerini kabartıyor, dimdik duruyor ve hırlıyorsun.
+Dialogue: 0,0:01:24.41,0:01:24.99,N,,0,0,0,,Genç aslan senden kat kat ağır. Ama sen {\c&H2BE6FF&\fscx114\fscy114}tüylerini{\r} kabartıyor, dimdik duruyor ve hırlıyorsun.
+Dialogue: 0,0:01:24.99,0:01:25.69,N,,0,0,0,,Genç aslan senden kat kat ağır. Ama sen tüylerini {\c&H2BE6FF&\fscx114\fscy114}kabartıyor,{\r} dimdik duruyor ve hırlıyorsun.
+Dialogue: 0,0:01:25.69,0:01:26.10,N,,0,0,0,,Genç aslan senden kat kat ağır. Ama sen tüylerini kabartıyor, {\c&H2BE6FF&\fscx114\fscy114}dimdik{\r} duruyor ve hırlıyorsun.
+Dialogue: 0,0:01:26.10,0:01:26.56,N,,0,0,0,,Genç aslan senden kat kat ağır. Ama sen tüylerini kabartıyor, dimdik {\c&H2BE6FF&\fscx114\fscy114}duruyor{\r} ve hırlıyorsun.
+Dialogue: 0,0:01:26.56,0:01:26.74,N,,0,0,0,,Genç aslan senden kat kat ağır. Ama sen tüylerini kabartıyor, dimdik duruyor {\c&H2BE6FF&\fscx114\fscy114}ve{\r} hırlıyorsun.
+Dialogue: 0,0:01:26.74,0:01:27.89,N,,0,0,0,,Genç aslan senden kat kat ağır. Ama sen tüylerini kabartıyor, dimdik duruyor ve {\c&H2BE6FF&\fscx114\fscy114}hırlıyorsun.{\r}
+Dialogue: 1,0:01:27.99,0:01:31.75,L,,0,0,0,,ASLAN
+Dialogue: 0,0:01:27.99,0:01:28.18,A,,0,0,0,,{\c&HFFFFFF&\fscx114\fscy114}Bu{\r} ufaklık neden kaçmıyor? Hem de çok kötü kokuyor!
+Dialogue: 0,0:01:28.18,0:01:28.70,A,,0,0,0,,Bu {\c&HFFFFFF&\fscx114\fscy114}ufaklık{\r} neden kaçmıyor? Hem de çok kötü kokuyor!
+Dialogue: 0,0:01:28.70,0:01:29.09,A,,0,0,0,,Bu ufaklık {\c&HFFFFFF&\fscx114\fscy114}neden{\r} kaçmıyor? Hem de çok kötü kokuyor!
+Dialogue: 0,0:01:29.09,0:01:29.74,A,,0,0,0,,Bu ufaklık neden {\c&HFFFFFF&\fscx114\fscy114}kaçmıyor?{\r} Hem de çok kötü kokuyor!
+Dialogue: 0,0:01:29.74,0:01:30.00,A,,0,0,0,,Bu ufaklık neden kaçmıyor? {\c&HFFFFFF&\fscx114\fscy114}Hem{\r} de çok kötü kokuyor!
+Dialogue: 0,0:01:30.00,0:01:30.19,A,,0,0,0,,Bu ufaklık neden kaçmıyor? Hem {\c&HFFFFFF&\fscx114\fscy114}de{\r} çok kötü kokuyor!
+Dialogue: 0,0:01:30.19,0:01:30.45,A,,0,0,0,,Bu ufaklık neden kaçmıyor? Hem de {\c&HFFFFFF&\fscx114\fscy114}çok{\r} kötü kokuyor!
+Dialogue: 0,0:01:30.45,0:01:30.78,A,,0,0,0,,Bu ufaklık neden kaçmıyor? Hem de çok {\c&HFFFFFF&\fscx114\fscy114}kötü{\r} kokuyor!
+Dialogue: 0,0:01:30.78,0:01:31.75,A,,0,0,0,,Bu ufaklık neden kaçmıyor? Hem de çok kötü {\c&HFFFFFF&\fscx114\fscy114}kokuyor!{\r}
+Dialogue: 0,0:01:31.85,0:01:32.45,N,,0,0,0,,{\c&H2BE6FF&\fscx114\fscy114}Kuyruğunun{\r} altından kötü bir koku saldın. Mesaj çok açık: Beni rahat bırak!
+Dialogue: 0,0:01:32.45,0:01:32.95,N,,0,0,0,,Kuyruğunun {\c&H2BE6FF&\fscx114\fscy114}altından{\r} kötü bir koku saldın. Mesaj çok açık: Beni rahat bırak!
+Dialogue: 0,0:01:32.95,0:01:33.22,N,,0,0,0,,Kuyruğunun altından {\c&H2BE6FF&\fscx114\fscy114}kötü{\r} bir koku saldın. Mesaj çok açık: Beni rahat bırak!
+Dialogue: 0,0:01:33.22,0:01:33.44,N,,0,0,0,,Kuyruğunun altından kötü {\c&H2BE6FF&\fscx114\fscy114}bir{\r} koku saldın. Mesaj çok açık: Beni rahat bırak!
+Dialogue: 0,0:01:33.44,0:01:33.72,N,,0,0,0,,Kuyruğunun altından kötü bir {\c&H2BE6FF&\fscx114\fscy114}koku{\r} saldın. Mesaj çok açık: Beni rahat bırak!
+Dialogue: 0,0:01:33.72,0:01:34.15,N,,0,0,0,,Kuyruğunun altından kötü bir koku {\c&H2BE6FF&\fscx114\fscy114}saldın.{\r} Mesaj çok açık: Beni rahat bırak!
+Dialogue: 0,0:01:34.15,0:01:34.48,N,,0,0,0,,Kuyruğunun altından kötü bir koku saldın. {\c&H2BE6FF&\fscx114\fscy114}Mesaj{\r} çok açık: Beni rahat bırak!
+Dialogue: 0,0:01:34.48,0:01:34.70,N,,0,0,0,,Kuyruğunun altından kötü bir koku saldın. Mesaj {\c&H2BE6FF&\fscx114\fscy114}çok{\r} açık: Beni rahat bırak!
+Dialogue: 0,0:01:34.70,0:01:35.03,N,,0,0,0,,Kuyruğunun altından kötü bir koku saldın. Mesaj çok {\c&H2BE6FF&\fscx114\fscy114}açık:{\r} Beni rahat bırak!
+Dialogue: 0,0:01:35.03,0:01:35.31,N,,0,0,0,,Kuyruğunun altından kötü bir koku saldın. Mesaj çok açık: {\c&H2BE6FF&\fscx114\fscy114}Beni{\r} rahat bırak!
+Dialogue: 0,0:01:35.31,0:01:35.64,N,,0,0,0,,Kuyruğunun altından kötü bir koku saldın. Mesaj çok açık: Beni {\c&H2BE6FF&\fscx114\fscy114}rahat{\r} bırak!
+Dialogue: 0,0:01:35.64,0:01:36.42,N,,0,0,0,,Kuyruğunun altından kötü bir koku saldın. Mesaj çok açık: Beni rahat {\c&H2BE6FF&\fscx114\fscy114}bırak!{\r}
+Dialogue: 0,0:01:36.52,0:01:36.82,N,,0,0,0,,{\c&H2BE6FF&\fscx114\fscy114}Aslan{\r} seni yakalasa bile, bol derinin içinde dönüp karşılık verebilirsin.
+Dialogue: 0,0:01:36.82,0:01:37.08,N,,0,0,0,,Aslan {\c&H2BE6FF&\fscx114\fscy114}seni{\r} yakalasa bile, bol derinin içinde dönüp karşılık verebilirsin.
+Dialogue: 0,0:01:37.08,0:01:37.54,N,,0,0,0,,Aslan seni {\c&H2BE6FF&\fscx114\fscy114}yakalasa{\r} bile, bol derinin içinde dönüp karşılık verebilirsin.
+Dialogue: 0,0:01:37.54,0:01:37.85,N,,0,0,0,,Aslan seni yakalasa {\c&H2BE6FF&\fscx114\fscy114}bile,{\r} bol derinin içinde dönüp karşılık verebilirsin.
+Dialogue: 0,0:01:37.85,0:01:38.05,N,,0,0,0,,Aslan seni yakalasa bile, {\c&H2BE6FF&\fscx114\fscy114}bol{\r} derinin içinde dönüp karşılık verebilirsin.
+Dialogue: 0,0:01:38.05,0:01:38.46,N,,0,0,0,,Aslan seni yakalasa bile, bol {\c&H2BE6FF&\fscx114\fscy114}derinin{\r} içinde dönüp karşılık verebilirsin.
+Dialogue: 0,0:01:38.46,0:01:38.82,N,,0,0,0,,Aslan seni yakalasa bile, bol derinin {\c&H2BE6FF&\fscx114\fscy114}içinde{\r} dönüp karşılık verebilirsin.
+Dialogue: 0,0:01:38.82,0:01:39.12,N,,0,0,0,,Aslan seni yakalasa bile, bol derinin içinde {\c&H2BE6FF&\fscx114\fscy114}dönüp{\r} karşılık verebilirsin.
+Dialogue: 0,0:01:39.12,0:01:39.58,N,,0,0,0,,Aslan seni yakalasa bile, bol derinin içinde dönüp {\c&H2BE6FF&\fscx114\fscy114}karşılık{\r} verebilirsin.
+Dialogue: 0,0:01:39.58,0:01:40.70,N,,0,0,0,,Aslan seni yakalasa bile, bol derinin içinde dönüp karşılık {\c&H2BE6FF&\fscx114\fscy114}verebilirsin.{\r}
+Dialogue: 1,0:01:40.80,0:01:45.39,L,,0,0,0,,ASLAN
+Dialogue: 0,0:01:40.80,0:01:41.21,A,,0,0,0,,{\c&HFFFFFF&\fscx114\fscy114}Tamam,{\r} tamam! Bu yemek için bu kadar uğraşa değmez. Hoşça kal ufaklık.
+Dialogue: 0,0:01:41.21,0:01:41.63,A,,0,0,0,,Tamam, {\c&HFFFFFF&\fscx114\fscy114}tamam!{\r} Bu yemek için bu kadar uğraşa değmez. Hoşça kal ufaklık.
+Dialogue: 0,0:01:41.63,0:01:41.80,A,,0,0,0,,Tamam, tamam! {\c&HFFFFFF&\fscx114\fscy114}Bu{\r} yemek için bu kadar uğraşa değmez. Hoşça kal ufaklık.
+Dialogue: 0,0:01:41.80,0:01:42.16,A,,0,0,0,,Tamam, tamam! Bu {\c&HFFFFFF&\fscx114\fscy114}yemek{\r} için bu kadar uğraşa değmez. Hoşça kal ufaklık.
+Dialogue: 0,0:01:42.16,0:01:42.46,A,,0,0,0,,Tamam, tamam! Bu yemek {\c&HFFFFFF&\fscx114\fscy114}için{\r} bu kadar uğraşa değmez. Hoşça kal ufaklık.
+Dialogue: 0,0:01:42.46,0:01:42.63,A,,0,0,0,,Tamam, tamam! Bu yemek için {\c&HFFFFFF&\fscx114\fscy114}bu{\r} kadar uğraşa değmez. Hoşça kal ufaklık.
+Dialogue: 0,0:01:42.63,0:01:42.99,A,,0,0,0,,Tamam, tamam! Bu yemek için bu {\c&HFFFFFF&\fscx114\fscy114}kadar{\r} uğraşa değmez. Hoşça kal ufaklık.
+Dialogue: 0,0:01:42.99,0:01:43.40,A,,0,0,0,,Tamam, tamam! Bu yemek için bu kadar {\c&HFFFFFF&\fscx114\fscy114}uğraşa{\r} değmez. Hoşça kal ufaklık.
+Dialogue: 0,0:01:43.40,0:01:43.88,A,,0,0,0,,Tamam, tamam! Bu yemek için bu kadar uğraşa {\c&HFFFFFF&\fscx114\fscy114}değmez.{\r} Hoşça kal ufaklık.
+Dialogue: 0,0:01:43.88,0:01:44.23,A,,0,0,0,,Tamam, tamam! Bu yemek için bu kadar uğraşa değmez. {\c&HFFFFFF&\fscx114\fscy114}Hoşça{\r} kal ufaklık.
+Dialogue: 0,0:01:44.23,0:01:44.47,A,,0,0,0,,Tamam, tamam! Bu yemek için bu kadar uğraşa değmez. Hoşça {\c&HFFFFFF&\fscx114\fscy114}kal{\r} ufaklık.
+Dialogue: 0,0:01:44.47,0:01:45.39,A,,0,0,0,,Tamam, tamam! Bu yemek için bu kadar uğraşa değmez. Hoşça kal {\c&HFFFFFF&\fscx114\fscy114}ufaklık.{\r}
+Dialogue: 0,0:01:45.49,0:01:45.68,N,,0,0,0,,{\c&H2BE6FF&\fscx114\fscy114}Ve{\r} aslan homurdanarak uzaklaşıyor.
+Dialogue: 0,0:01:45.68,0:01:46.06,N,,0,0,0,,Ve {\c&H2BE6FF&\fscx114\fscy114}aslan{\r} homurdanarak uzaklaşıyor.
+Dialogue: 0,0:01:46.06,0:01:46.88,N,,0,0,0,,Ve aslan {\c&H2BE6FF&\fscx114\fscy114}homurdanarak{\r} uzaklaşıyor.
+Dialogue: 0,0:01:46.88,0:01:48.09,N,,0,0,0,,Ve aslan homurdanarak {\c&H2BE6FF&\fscx114\fscy114}uzaklaşıyor.{\r}
+Dialogue: 0,0:01:48.19,0:01:48.43,N,,0,0,0,,{\c&H2BE6FF&\fscx114\fscy114}Ama{\r} bil bakalım ne? Bal porsukları her kavgaya girmez. Tehlike çok büyükse hemen bir yuvaya koşarlar.
+Dialogue: 0,0:01:48.43,0:01:48.67,N,,0,0,0,,Ama {\c&H2BE6FF&\fscx114\fscy114}bil{\r} bakalım ne? Bal porsukları her kavgaya girmez. Tehlike çok büyükse hemen bir yuvaya koşarlar.
+Dialogue: 0,0:01:48.67,0:01:49.16,N,,0,0,0,,Ama bil {\c&H2BE6FF&\fscx114\fscy114}bakalım{\r} ne? Bal porsukları her kavgaya girmez. Tehlike çok büyükse hemen bir yuvaya koşarlar.
+Dialogue: 0,0:01:49.16,0:01:49.41,N,,0,0,0,,Ama bil bakalım {\c&H2BE6FF&\fscx114\fscy114}ne?{\r} Bal porsukları her kavgaya girmez. Tehlike çok büyükse hemen bir yuvaya koşarlar.
+Dialogue: 0,0:01:49.41,0:01:49.65,N,,0,0,0,,Ama bil bakalım ne? {\c&H2BE6FF&\fscx114\fscy114}Bal{\r} porsukları her kavgaya girmez. Tehlike çok büyükse hemen bir yuvaya koşarlar.
+Dialogue: 0,0:01:49.65,0:01:50.32,N,,0,0,0,,Ama bil bakalım ne? Bal {\c&H2BE6FF&\fscx114\fscy114}porsukları{\r} her kavgaya girmez. Tehlike çok büyükse hemen bir yuvaya koşarlar.
+Dialogue: 0,0:01:50.32,0:01:50.57,N,,0,0,0,,Ama bil bakalım ne? Bal porsukları {\c&H2BE6FF&\fscx114\fscy114}her{\r} kavgaya girmez. Tehlike çok büyükse hemen bir yuvaya koşarlar.
+Dialogue: 0,0:01:50.57,0:01:51.06,N,,0,0,0,,Ama bil bakalım ne? Bal porsukları her {\c&H2BE6FF&\fscx114\fscy114}kavgaya{\r} girmez. Tehlike çok büyükse hemen bir yuvaya koşarlar.
+Dialogue: 0,0:01:51.06,0:01:51.54,N,,0,0,0,,Ama bil bakalım ne? Bal porsukları her kavgaya {\c&H2BE6FF&\fscx114\fscy114}girmez.{\r} Tehlike çok büyükse hemen bir yuvaya koşarlar.
+Dialogue: 0,0:01:51.54,0:01:52.03,N,,0,0,0,,Ama bil bakalım ne? Bal porsukları her kavgaya girmez. {\c&H2BE6FF&\fscx114\fscy114}Tehlike{\r} çok büyükse hemen bir yuvaya koşarlar.
+Dialogue: 0,0:01:52.03,0:01:52.28,N,,0,0,0,,Ama bil bakalım ne? Bal porsukları her kavgaya girmez. Tehlike {\c&H2BE6FF&\fscx114\fscy114}çok{\r} büyükse hemen bir yuvaya koşarlar.
+Dialogue: 0,0:01:52.28,0:01:52.77,N,,0,0,0,,Ama bil bakalım ne? Bal porsukları her kavgaya girmez. Tehlike çok {\c&H2BE6FF&\fscx114\fscy114}büyükse{\r} hemen bir yuvaya koşarlar.
+Dialogue: 0,0:01:52.77,0:01:53.13,N,,0,0,0,,Ama bil bakalım ne? Bal porsukları her kavgaya girmez. Tehlike çok büyükse {\c&H2BE6FF&\fscx114\fscy114}hemen{\r} bir yuvaya koşarlar.
+Dialogue: 0,0:01:53.13,0:01:53.38,N,,0,0,0,,Ama bil bakalım ne? Bal porsukları her kavgaya girmez. Tehlike çok büyükse hemen {\c&H2BE6FF&\fscx114\fscy114}bir{\r} yuvaya koşarlar.
+Dialogue: 0,0:01:53.38,0:01:53.80,N,,0,0,0,,Ama bil bakalım ne? Bal porsukları her kavgaya girmez. Tehlike çok büyükse hemen bir {\c&H2BE6FF&\fscx114\fscy114}yuvaya{\r} koşarlar.
+Dialogue: 0,0:01:53.80,0:01:54.80,N,,0,0,0,,Ama bil bakalım ne? Bal porsukları her kavgaya girmez. Tehlike çok büyükse hemen bir yuvaya {\c&H2BE6FF&\fscx114\fscy114}koşarlar.{\r}
+Dialogue: 0,0:01:54.90,0:01:55.31,N,,0,0,0,,{\c&H2BE6FF&\fscx114\fscy114}Gerçek{\r} cesaret, hiç korkmamak değil. Ne zaman duracağını, ne zaman kaçacağını bilmektir.
+Dialogue: 0,0:01:55.31,0:01:55.84,N,,0,0,0,,Gerçek {\c&H2BE6FF&\fscx114\fscy114}cesaret,{\r} hiç korkmamak değil. Ne zaman duracağını, ne zaman kaçacağını bilmektir.
+Dialogue: 0,0:01:55.84,0:01:56.07,N,,0,0,0,,Gerçek cesaret, {\c&H2BE6FF&\fscx114\fscy114}hiç{\r} korkmamak değil. Ne zaman duracağını, ne zaman kaçacağını bilmektir.
+Dialogue: 0,0:01:56.07,0:01:56.65,N,,0,0,0,,Gerçek cesaret, hiç {\c&H2BE6FF&\fscx114\fscy114}korkmamak{\r} değil. Ne zaman duracağını, ne zaman kaçacağını bilmektir.
+Dialogue: 0,0:01:56.65,0:01:57.06,N,,0,0,0,,Gerçek cesaret, hiç korkmamak {\c&H2BE6FF&\fscx114\fscy114}değil.{\r} Ne zaman duracağını, ne zaman kaçacağını bilmektir.
+Dialogue: 0,0:01:57.06,0:01:57.23,N,,0,0,0,,Gerçek cesaret, hiç korkmamak değil. {\c&H2BE6FF&\fscx114\fscy114}Ne{\r} zaman duracağını, ne zaman kaçacağını bilmektir.
+Dialogue: 0,0:01:57.23,0:01:57.58,N,,0,0,0,,Gerçek cesaret, hiç korkmamak değil. Ne {\c&H2BE6FF&\fscx114\fscy114}zaman{\r} duracağını, ne zaman kaçacağını bilmektir.
+Dialogue: 0,0:01:57.58,0:01:58.28,N,,0,0,0,,Gerçek cesaret, hiç korkmamak değil. Ne zaman {\c&H2BE6FF&\fscx114\fscy114}duracağını,{\r} ne zaman kaçacağını bilmektir.
+Dialogue: 0,0:01:58.28,0:01:58.46,N,,0,0,0,,Gerçek cesaret, hiç korkmamak değil. Ne zaman duracağını, {\c&H2BE6FF&\fscx114\fscy114}ne{\r} zaman kaçacağını bilmektir.
+Dialogue: 0,0:01:58.46,0:01:58.81,N,,0,0,0,,Gerçek cesaret, hiç korkmamak değil. Ne zaman duracağını, ne {\c&H2BE6FF&\fscx114\fscy114}zaman{\r} kaçacağını bilmektir.
+Dialogue: 0,0:01:58.81,0:01:59.45,N,,0,0,0,,Gerçek cesaret, hiç korkmamak değil. Ne zaman duracağını, ne zaman {\c&H2BE6FF&\fscx114\fscy114}kaçacağını{\r} bilmektir.
+Dialogue: 0,0:01:59.45,0:02:00.48,N,,0,0,0,,Gerçek cesaret, hiç korkmamak değil. Ne zaman duracağını, ne zaman kaçacağını {\c&H2BE6FF&\fscx114\fscy114}bilmektir.{\r}
+Dialogue: 0,0:02:00.58,0:02:01.08,N,,0,0,0,,{\c&H2BE6FF&\fscx114\fscy114}Guinness{\r} Rekorlar Kitabı seni, dünyanın en korkusuz hayvanı seçti.
+Dialogue: 0,0:02:01.08,0:02:01.58,N,,0,0,0,,Guinness {\c&H2BE6FF&\fscx114\fscy114}Rekorlar{\r} Kitabı seni, dünyanın en korkusuz hayvanı seçti.
+Dialogue: 0,0:02:01.58,0:02:01.97,N,,0,0,0,,Guinness Rekorlar {\c&H2BE6FF&\fscx114\fscy114}Kitabı{\r} seni, dünyanın en korkusuz hayvanı seçti.
+Dialogue: 0,0:02:01.97,0:02:02.30,N,,0,0,0,,Guinness Rekorlar Kitabı {\c&H2BE6FF&\fscx114\fscy114}seni,{\r} dünyanın en korkusuz hayvanı seçti.
+Dialogue: 0,0:02:02.30,0:02:02.80,N,,0,0,0,,Guinness Rekorlar Kitabı seni, {\c&H2BE6FF&\fscx114\fscy114}dünyanın{\r} en korkusuz hayvanı seçti.
+Dialogue: 0,0:02:02.80,0:02:02.96,N,,0,0,0,,Guinness Rekorlar Kitabı seni, dünyanın {\c&H2BE6FF&\fscx114\fscy114}en{\r} korkusuz hayvanı seçti.
+Dialogue: 0,0:02:02.96,0:02:03.46,N,,0,0,0,,Guinness Rekorlar Kitabı seni, dünyanın en {\c&H2BE6FF&\fscx114\fscy114}korkusuz{\r} hayvanı seçti.
+Dialogue: 0,0:02:03.46,0:02:03.91,N,,0,0,0,,Guinness Rekorlar Kitabı seni, dünyanın en korkusuz {\c&H2BE6FF&\fscx114\fscy114}hayvanı{\r} seçti.
+Dialogue: 0,0:02:03.91,0:02:04.69,N,,0,0,0,,Guinness Rekorlar Kitabı seni, dünyanın en korkusuz hayvanı {\c&H2BE6FF&\fscx114\fscy114}seçti.{\r}
+Dialogue: 0,0:02:04.79,0:02:05.16,N,,0,0,0,,{\c&H2BE6FF&\fscx114\fscy114}Çünkü{\r} sen bir bal porsuğusun!
+Dialogue: 0,0:02:05.16,0:02:05.40,N,,0,0,0,,Çünkü {\c&H2BE6FF&\fscx114\fscy114}sen{\r} bir bal porsuğusun!
+Dialogue: 0,0:02:05.40,0:02:05.64,N,,0,0,0,,Çünkü sen {\c&H2BE6FF&\fscx114\fscy114}bir{\r} bal porsuğusun!
+Dialogue: 0,0:02:05.64,0:02:05.89,N,,0,0,0,,Çünkü sen bir {\c&H2BE6FF&\fscx114\fscy114}bal{\r} porsuğusun!
+Dialogue: 0,0:02:05.89,0:02:07.01,N,,0,0,0,,Çünkü sen bir bal {\c&H2BE6FF&\fscx114\fscy114}porsuğusun!{\r}
