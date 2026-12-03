@@ -1,0 +1,26 @@
+N|Sen bir ahtapotsun! Ve okyanusun en usta kılık değiştirenlerinden birisin.
+N|Altı aylıksın. Kayalık sahil sularında, taşların altındaki bir yuvada tek başına yaşıyorsun.
+N|Sekiz kolun var ve her kolunda yüzlerce vantuz. Vantuzlarınla dokunduğun şeyin tadını bile alabiliyorsun.
+N|Üstelik üç kalbin var! Kanın da kırmızı değil, mavi.
+N|Bugün karnın aç. Kum üstünde bir yengeç görüyorsun.
+N|Kollarınla yavaşça yaklaşıyor, hop diye yakalıyorsun. Afiyet olsun!
+N|Ama birden etrafına kocaman bir gölge düşüyor.
+K|Hımm... Burada lezzetli bir ahtapot kokusu var. Neredesin bakalım?
+N|Bir köpekbalığı! Ama sen hiç telaşlanmıyorsun.
+N|Derinin hemen altındaki minik renk keseleri sayesinde, göz açıp kapayıncaya kadar rengini değiştiriyorsun.
+N|Artık kayayla aynı renktesin. Hatta derini pütür pütür yapıp kaya gibi görünüyorsun.
+K|Nereye kayboldu bu? Sadece taş görüyorum!
+N|Köpekbalığı burnunu kayaya iyice yaklaştırıyor. Fark edildin!
+N|Hemen planın ikinci kısmı: Fışşş! Suya kocaman bir mürekkep bulutu fışkırtıyorsun.
+K|Hey! Hiçbir şey göremiyorum! Bu hiç adil değil!
+N|Mürekkep bulutunun arkasında, vücudundan su püskürterek roket gibi kaçıyorsun.
+N|Önünde küçücük bir kaya deliği var. Köpekbalığı oraya sığmaz.
+N|Ama sen sığarsın! Çünkü vücudunda hiç kemik yok. En sert parçan, gagaya benzeyen ağzın.
+N|Önce kolların, sonra başın... Vücudunu sıkıştırıp deliğe süzülüyorsun.
+K|Tamam, kazandın ufaklık. Ben gidip başka yerde yemek arayayım.
+N|Köpekbalığı kuyruğunu sallayarak uzaklaşıyor.
+N|Hadi toparlayalım! Renk değiştirdin, kaya gibi göründün.
+N|Mürekkep fışkırttın, roket gibi kaçtın ve minicik bir delikten geçtin.
+N|Bilim insanları ahtapotların çok zeki olduğunu söylüyor. Bazıları kavanoz kapağını bile açabiliyor.
+N|Güç her zaman büyük olmak değildir. Bazen en büyük güç, akıllı olmaktır.
+N|Çünkü sen bir ahtapotsun!

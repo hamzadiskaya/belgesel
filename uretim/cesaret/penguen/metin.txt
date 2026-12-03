@@ -1,0 +1,25 @@
+N|Sen bir imparator penguensin! Ve dünyanın en sabırlı babalarından birisin.
+N|Antarktika'da kış başlıyor. Burası dünyanın en soğuk kıtası.
+N|Eşin bir yumurta yumurtladı ve onu sana dikkatle verdi.
+N|Yumurtayı ayaklarının üstüne alıyor ve karnındaki sıcak deri kıvrımıyla örtüyorsun.
+N|Yumurta buza değerse çok çabuk soğur. O yüzden onu hiç yere bırakmıyorsun.
+N|Eşin ise yemek bulmak için denize gidiyor. Şimdi her şey sana emanet.
+N|Günler geçiyor. Hava eksi kırk dereceye kadar düşebiliyor. Rüzgar uğulduyor.
+N|Ama sen yalnız değilsin! Yüzlerce baba penguen sıkı sıkı birbirine sokuluyor.
+N|Ortadakiler ısınınca kenara, kenardakiler ortaya geçiyor. Böylece herkes sırayla ısınıyor.
+N|Bu kocaman sarılmanın içi, dışarıdan daha sıcak.
+N|Peki ne yiyorsun? Hiçbir şey! Yaklaşık iki ay boyunca hiç yemek yemeden yumurtanı bekliyorsun.
+N|Kar fırtınası esiyor. Sen gözlerini kapatıp sabırla bekliyorsun.
+N|Sonra bir gün, ayaklarının üstünde bir şey kıpırdıyor. Çıt! Çıt!
+Y|Merhaba baba! Burası çok soğuk! Ve ben çok acıktım!
+N|Yavrun yumurtadan çıktı! Ama annesi daha gelmedi.
+N|Endişelenme. Kursağında yavrun için özel, besleyici bir sıvı hazırlayabiliyorsun.
+N|Onunla yavrunu birkaç gün idare edebilirsin.
+Y|Baba, annem ne zaman gelecek?
+N|Tam o sırada uzaktan tanıdık bir ses duyuluyor. Annesi geldi!
+N|Her imparator penguenin kendine özgü bir çağrısı vardır. Sen ve eşin, binlerce penguenin arasında birbirinizi sesinizden tanırsınız.
+N|Annesi karnını balık, kalamar ve krille doyurmuş. Şimdi yavruyu o besleyecek.
+N|Sen de nihayet denize gidip yemek yiyebilirsin. Bunu çok hak ettin!
+N|Hadi toparlayalım! Yumurtayı ayaklarında taşıdın, fırtınada arkadaşlarınla sarıldın ve aylarca sabrettin.
+N|Bazen kahraman olmak, en zor zamanlarda vazgeçmemektir.
+N|Çünkü sen bir imparator penguensin!

@@ -1,0 +1,3 @@
+{"scenes":[2,3,5,12,20],"pops":[[0,"karadaki"],[1,"Bir"],[2,"dumanlı"],[3,"yarış"],[4,"siyah"],[5,"ceylan"],[8,"Saatte"],[9,"dümen"],[10,"krampon"],[11,"üç"],[15,"sırtlan"],[18,"akıllıca"],[21,"Hafif"]],
+ "fx":[["whoosh",7,"fırlıyorsun",0.7,0.7],["wind",8,"Saatte",6,0.18],["whoosh",9,"Keskin",0.5,0.4]],
+ "key":1.12,"bpm":104,"styles":{"S":["&H006FC9FF","SIRTLAN"]}}

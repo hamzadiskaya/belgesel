@@ -1,0 +1,25 @@
+N|Sen bir çitasın! Ve karadaki en hızlı hayvansın.
+N|Bir buçuk yaşındasın. Annen sana avlanmayı öğretiyor.
+N|Küçükken sırtında dumanlı gri, kabarık tüyler vardı. Bazı bilim insanları bu tüylerin seni korumaya yardım ettiğini düşünüyor.
+N|Şimdi ise vücudun bir yarış arabası gibi. İnce bacaklar, hafif bir gövde, esnek bir omurga.
+N|Gözlerinin altındaki siyah çizgilere bak. Bunlar güneşin parlamasını azaltıyor olabilir.
+N|Annen uzun otların arasında bekliyor. Uzakta bir ceylan sürüsü var.
+N|Önce sessizce yaklaşıyorsun. Pati pati, sinsi sinsi...
+N|Ve birden fırlıyorsun! Sadece birkaç saniyede inanılmaz bir hıza ulaşıyorsun.
+N|Saatte yaklaşık yüz kilometre! Bu, otoyolda giden bir araba kadar hızlı.
+N|Uzun kuyruğun bir dümen gibi. Keskin dönüşlerde dengeni sağlıyor.
+N|Pençelerin de tam olarak içeri çekilmez. Tıpkı futbol ayakkabısının kramponları gibi yere tutunur.
+N|Ama bu süper hız çok uzun sürmez. Yaklaşık üç yüz metre sonra hızın düşer ve dinlenmen gerekir.
+N|Bu sefer başardın! Nefes nefese, akşam yemeğinin başına oturuyorsun.
+N|Ama otların arasından tuhaf bir kahkaha duyuluyor.
+S|Hi hi hi hi! Ne güzel yemek bulmuşsun! Şimdi o benim!
+N|Bir sırtlan! Benekli sırtlanlar çok güçlüdür ve genelde grup halinde yaşar.
+N|Sen çok hızlısın ama çok güçlü değilsin. Kavga edersen yaralanabilirsin.
+N|Yaralı bir çita hızlı koşamaz. Bu da avlanmayı çok zorlaştırır.
+N|Bu yüzden akıllıca bir karar veriyorsun. Yemeği bırakıp uzaklaşıyorsun.
+S|Hi hi hi! Teşekkürler hızlı arkadaş!
+N|Ama hiç üzülme. Yarın yine koşacaksın. Çünkü senin süper gücün hiç kaybolmaz.
+N|Hadi toparlayalım! Hafif gövde, dümen gibi kuyruk, krampon gibi pençeler.
+N|Ve gerektiğinde geri çekilmeyi bilen akıllı bir kafa.
+N|Doğada yalnızca birkaç bin çita kaldı. Onları korumak hepimizin görevi.
+N|Çünkü sen bir çitasın!

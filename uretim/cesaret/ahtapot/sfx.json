@@ -1,0 +1,3 @@
+{"scenes":[2,4,7,13,16,21],"pops":[[0,"AHTAPOT"],[1,"Altı"],[2,"Sekiz"],[3,"üç"],[3,"mavi"],[5,"hop"],[9,"Derinin"],[10,"pütür"],[12,"Fark"],[17,"kemik"],[21,"Renk"],[22,"Mürekkep"],[23,"zeki"]],
+ "fx":[["bubbles",0,"Sen",3.5,0.5],["puff",13,"Fışşş",1.2,0.7],["whoosh",15,"roket",0.8,0.5],["bubbles",15,"roket",2.5,0.5],["whoosh",18,"süzülüyorsun",0.6,0.4]],
+ "key":1.0,"bpm":92,"styles":{"K":["&H00F5C38E","KÖPEKBALIĞI"]}}
