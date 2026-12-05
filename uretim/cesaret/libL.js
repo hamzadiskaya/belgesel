@@ -1,0 +1,52 @@
+// ===== Yatay (1920x1080) kütüphane eklentileri =====
+const VW=1920, VH=1080;
+function deepL(t,glow=0.5,o={}){
+  let s=`<rect width="${VW}" height="${VH}" fill="url(#gDeep)"/>`;
+  if(o.top) s+=`<rect width="${VW}" height="500" fill="url(#gSunTop)"/>`;
+  for(let i=0;i<90;i++){const x=(rnd(i)*VW+Math.sin(t*0.4+i)*20).toFixed(0),y=((rnd(i+3)*VH+t*(14+rnd(i+6)*20))%VH).toFixed(0);s+=`<circle cx="${x}" cy="${y}" r="${1.5+rnd(i+1)*2.5}" fill="#cfe8ff" opacity="${0.25+rnd(i+2)*0.35}"/>`;}
+  for(let i=0;i<16;i++){const x=rnd(i+20)*VW+Math.sin(t*0.7+i*2)*40, y=80+rnd(i+30)*900+Math.cos(t*0.5+i)*30;const b=glow*(0.5+0.5*Math.sin(t*3+i*1.7));
+    s+=`<circle cx="${x.toFixed(0)}" cy="${y.toFixed(0)}" r="${(26+rnd(i)*26).toFixed(0)}" fill="url(#${i%3?'gBio':'gBioP'})" opacity="${b.toFixed(2)}"/><circle cx="${x.toFixed(0)}" cy="${y.toFixed(0)}" r="4" fill="#fff" opacity="${b.toFixed(2)}"/>`;}
+  return s;
+}
+function surfaceL(t){ // yüzeye yakın mavi su
+  let s=`<linearGradient id="gSurf" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5fd0f0"/><stop offset=".5" stop-color="#1f7fb0"/><stop offset="1" stop-color="#0d3b66"/></linearGradient><rect width="${VW}" height="${VH}" fill="url(#gSurf)"/>`;
+  for(let i=0;i<7;i++){const x=150+i*270+Math.sin(t*0.5+i)*40;s+=`<path d="M${x-50},0 L${x+50},0 L${x+200},${VH} L${x+20},${VH}Z" fill="url(#gRay)" opacity="${0.5+0.4*Math.sin(t+i)}"/>`;}
+  for(let i=0;i<20;i++){const x=rnd(i)*VW,y=VH-((t*70+rnd(i+3)*VH)%VH);s+=`<circle cx="${x.toFixed(0)}" cy="${y.toFixed(0)}" r="${4+rnd(i+7)*8}" fill="none" stroke="#dff7ff" stroke-width="3" opacity=".6"/>`;}
+  return s;
+}
+function vignetteL(){return `<radialGradient id="vgL" cx=".5" cy=".5" r=".75"><stop offset=".6" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".4"/></radialGradient><rect width="${VW}" height="${VH}" fill="url(#vgL)"/>`;}
+function titleL(txt){return `<g opacity=".95"><rect x="${VW-60-txt.length*22-60}" y="36" width="${txt.length*22+60}" height="62" rx="31" fill="#fff" stroke="${K}" stroke-width="5"/><text x="${VW-60-(txt.length*22+60)/2}" y="79" text-anchor="middle" font-size="34" fill="${K}" font-family="B" font-weight="800">${txt}</text></g>`;}
+function chapter(txt,t,t0,col='#ffd166'){ // bölüm başlığı (sol üst)
+  const k=pop(t,t0,0.4);if(k<=0)return'';const out=1-ph(t,t0+3.2,t0+3.6);if(out<=0)return'';
+  return `<g transform="translate(70,70) scale(${k*out})"><rect x="0" y="-10" width="${txt.length*26+70}" height="74" rx="18" fill="${col}" stroke="${K}" stroke-width="6"/><text x="${(txt.length*26+70)/2}" y="42" text-anchor="middle" font-size="44" fill="${K}" font-family="B" font-weight="800">${txt}</text></g>`;
+}
+function runFramesL(SC,ttl){window.frame=function(t){let i=0;for(let k=0;k<SC.length;k++)if(t>=SC[k][0])i=k;let body=SC[i][1](t);const tin=t-SC[i][0];
+  if(i>0&&tin<0.45){const prev=SC[i-1][1](t),r=ease(tin/0.45)*1300;body=prev+`<clipPath id="iris"><circle cx="960" cy="540" r="${r}"/></clipPath><g clip-path="url(#iris)">${body}</g><circle cx="960" cy="540" r="${r}" fill="none" stroke="#fff" stroke-width="${26*(1-tin/0.45)}"/>`;}
+  document.getElementById('v').innerHTML=DEFS+DEFS2+DEFS3+body+vignetteL()+titleL(ttl);};}
+// ---- sahne nesneleri ----
+function eggs(x,y,s,t,n=40){let g=`<g transform="translate(${x},${y}) scale(${s})"><ellipse rx="260" ry="150" fill="#bfe9ff" opacity=".18" stroke="#dff7ff" stroke-width="4" stroke-dasharray="12 10"/>`;
+  for(let i=0;i<n;i++){const a=rnd(i+300)*Math.PI*2,r=Math.sqrt(rnd(i+301))*220;g+=`<circle cx="${(Math.cos(a)*r).toFixed(0)}" cy="${(Math.sin(a)*r*0.55+Math.sin(t*1.5+i)*3).toFixed(0)}" r="${8+rnd(i)*4}" fill="#fffaf0" opacity=".9" stroke="#c7b99a" stroke-width="2"/>`;}return g+`</g>`;}
+function plankton(t,n=26,area=[0,0,VW,VH]){let s='';for(let i=0;i<n;i++){const x=area[0]+rnd(i+400)*area[2]+Math.sin(t*1.3+i)*30,y=area[1]+rnd(i+401)*area[3]+Math.cos(t+i)*20;
+  s+=`<g transform="translate(${x.toFixed(0)},${y.toFixed(0)}) rotate(${(t*40+i*30)%360})"><ellipse rx="10" ry="6" fill="#b8f08a" opacity=".85"/><path d="M-10,0 l-12,-8 M-10,0 l-12,8 M8,0 l12,-10" stroke="#b8f08a" stroke-width="2" opacity=".85"/></g>`;}return s;}
+function fish(x,y,s,t,col='#9cc7e8',flip=0){const w=Math.sin(t*8)*8;return `<g transform="translate(${x},${y}) scale(${s*(flip?-1:1)},${s})"><path d="M-60,0 L-95,${-28+w} L-95,${28+w}Z" fill="${col}" stroke="${K}" stroke-width="4"/><ellipse rx="64" ry="30" fill="${col}" stroke="${K}" stroke-width="4"/><path d="M-10,-28 l20,-22 l14,22" fill="${col}" stroke="${K}" stroke-width="4"/><circle cx="34" cy="-6" r="9" fill="#fff" stroke="${K}" stroke-width="3"/><circle cx="36" cy="-6" r="4"/><path d="M50,10 q6,4 12,0" stroke="${K}" stroke-width="3" fill="none"/></g>`;}
+function school(cx,cy,t,n=12,sc=0.6,dir=1){let s='';for(let i=0;i<n;i++){const ox=(rnd(i+500)-0.5)*420,oy=(rnd(i+501)-0.5)*240;s+=fish(cx+ox+Math.sin(t*2+i)*10,cy+oy+Math.cos(t*1.7+i)*8,sc,t+i,['#9cc7e8','#c6e3f5','#7fb3d9'][i%3],dir<0);}return s;}
+function beak(x,y,s,t){const o=Math.abs(Math.sin(t*3))*14;return `<g transform="translate(${x},${y}) scale(${s})"><path d="M-80,-20 Q-10,-110 90,-40 Q40,-30 10,${-6-o} Q-40,-10 -80,-20Z" fill="#3a2a1e" stroke="${K}" stroke-width="6"/><path d="M-80,10 Q-10,100 90,30 Q40,24 10,${6+o} Q-40,14 -80,10Z" fill="#4a372a" stroke="${K}" stroke-width="6"/><path d="M-50,-30 q30,-30 70,-20" stroke="#6b5240" stroke-width="5" fill="none"/></g>`;}
+function brainDiagram(x,y,s,t,food){let g=`<g transform="translate(${x},${y}) scale(${s})"><ellipse rx="200" ry="130" fill="#ffc2d1" stroke="${K}" stroke-width="8"/><ellipse rx="70" ry="44" fill="#1a2f4a" stroke="${K}" stroke-width="6"/>`;
+  for(let i=0;i<6;i++)g+=`<path d="M${-170+i*60},${-60+Math.sin(i)*20} q20,-20 40,0" stroke="#e89ab0" stroke-width="6" fill="none"/>`;
+  g+=`<path d="M0,-260 L0,260" stroke="#ff9a3c" stroke-width="40" stroke-linecap="round" opacity=".85"/>`;
+  if(food){const yy=-260+((t*120)%520);g+=`<circle cy="${yy.toFixed(0)}" r="16" fill="#7ac74f" stroke="${K}" stroke-width="4"/>`;}
+  g+=`<text y="200" text-anchor="middle" font-size="40" fill="#fff" stroke="${K}" stroke-width="6" paint-order="stroke" font-family="B" font-weight="800">BEYİN</text><text x="120" y="-200" font-size="34" fill="#fff" stroke="${K}" stroke-width="5" paint-order="stroke" font-family="B" font-weight="800">yemek borusu</text></g>`;return g;}
+function heartIcon(x,y,s,t,col='#ff5b7a',lab=''){const b=1+Math.max(0,Math.sin(t*9))*0.12;return `<g transform="translate(${x},${y}) scale(${s*b})"><path d="M0,30 C-70,-20 -50,-80 0,-50 C50,-80 70,-20 0,30Z" fill="${col}" stroke="${K}" stroke-width="7"/>${lab?`<text y="90" text-anchor="middle" font-size="34" fill="#fff" stroke="${K}" stroke-width="5" paint-order="stroke" font-family="B" font-weight="800">${lab}</text>`:''}</g>`;}
+function football(x,y,s){let g=`<g transform="translate(${x},${y}) scale(${s})"><circle r="110" fill="#fff" stroke="${K}" stroke-width="7"/><path d="M0,-36 L34,-11 L21,29 L-21,29 L-34,-11Z" fill="${K}"/>`;for(let i=0;i<5;i++){const a=-Math.PI/2+i*Math.PI*2/5;g+=`<path d="M${(Math.cos(a)*40).toFixed(0)},${(Math.sin(a)*40).toFixed(0)} L${(Math.cos(a)*95).toFixed(0)},${(Math.sin(a)*95).toFixed(0)}" stroke="${K}" stroke-width="5"/>`;}return g+`</g>`;}
+function depthMeter(x,y,t,from,to,cur){const h=700;let g=`<g transform="translate(${x},${y})"><rect x="-40" y="0" width="80" height="${h}" rx="40" fill="#0a1830" stroke="#fff" stroke-width="6"/>`;
+  [[0,'0 m'],[300,'300 m'],[1000,'1000 m']].forEach(([d,l])=>{const yy=d/1100*h;g+=`<path d="M40,${yy} h30" stroke="#fff" stroke-width="5"/><text x="80" y="${yy+12}" font-size="34" fill="#fff" font-family="B" font-weight="800">${l}</text>`;});
+  g+=`<rect x="-30" y="${300/1100*h}" width="60" height="${700/1100*h}" rx="20" fill="#ff8a6a" opacity=".7"/><circle cy="${(cur/1100*h).toFixed(0)}" r="26" fill="#ffd166" stroke="${K}" stroke-width="5"/></g>`;return g;}
+function ship(x,y,s,t){const r=Math.sin(t*1.2)*4;return `<g transform="translate(${x},${y}) rotate(${r}) scale(${s})"><path d="M-220,0 L220,0 L170,90 L-170,90Z" fill="#8b5a2b" stroke="${K}" stroke-width="8"/><rect x="-10" y="-300" width="20" height="300" fill="#6b4220" stroke="${K}" stroke-width="5"/><path d="M10,-280 Q160,-180 10,-60Z" fill="#f4ead4" stroke="${K}" stroke-width="6"/><path d="M-10,-260 Q-140,-170 -10,-80Z" fill="#f4ead4" stroke="${K}" stroke-width="6"/><path d="M0,-300 l50,-20 l-50,-20Z" fill="#ff5b5b" stroke="${K}" stroke-width="4"/></g>`;}
+function storyWaves(t){let s=`<rect width="${VW}" height="${VH}" fill="#2a3f66"/><rect y="560" width="${VW}" height="520" fill="#1b4f7a"/>`;for(let k=0;k<4;k++){let d=`M0,${560+k*40}`;for(let i=0;i<=24;i++)d+=` L${i*80},${560+k*40+Math.sin(t*1.5+i*0.8+k)*14}`;s+=`<path d="${d}" stroke="#7fb8e0" stroke-width="6" fill="none" opacity="${0.8-k*0.15}"/>`;}return s;}
+function bottle(x,y,s,rot=0){return `<g transform="translate(${x},${y}) rotate(${rot}) scale(${s})"><rect x="-22" y="-60" width="44" height="110" rx="14" fill="#9fe0ff" opacity=".85" stroke="${K}" stroke-width="5"/><rect x="-12" y="-82" width="24" height="24" rx="5" fill="#3b82f6" stroke="${K}" stroke-width="4"/><rect x="-22" y="-20" width="44" height="30" fill="#fff" opacity=".7"/></g>`;}
+function bag(x,y,s,t){const w=Math.sin(t*2)*10;return `<g transform="translate(${x},${y}) scale(${s})"><path d="M-50,-60 Q-60,${20+w} -40,70 Q0,${80-w} 40,70 Q60,${20-w} 50,-60 Q30,-40 20,-60 Q0,-30 -20,-60Z" fill="#f2f2f2" opacity=".75" stroke="${K}" stroke-width="4"/></g>`;}
+function binIcon(x,y,s){return `<g transform="translate(${x},${y}) scale(${s})"><path d="M-80,-60 L80,-60 L60,120 L-60,120Z" fill="#7ac74f" stroke="${K}" stroke-width="8"/><rect x="-95" y="-90" width="190" height="34" rx="10" fill="#5fae3a" stroke="${K}" stroke-width="7"/><path d="M-30,0 l20,30 l40,-50" stroke="#fff" stroke-width="12" fill="none" stroke-linecap="round"/></g>`;}
+function beach(t){let s=`<rect width="${VW}" height="${VH}" fill="#9fd8ff"/><circle cx="1600" cy="180" r="90" fill="#fff4b0"/><rect y="420" width="${VW}" height="260" fill="#3fa9e0"/>`;
+  for(let i=0;i<3;i++){let d=`M0,${600+i*30}`;for(let j=0;j<=24;j++)d+=` L${j*80},${600+i*30+Math.sin(t*2+j*0.7+i)*10}`;s+=`<path d="${d}" stroke="#fff" stroke-width="6" fill="none" opacity=".7"/>`;}
+  s+=`<path d="M0,660 Q960,610 1920,660 L1920,1080 L0,1080Z" fill="#f3d9a0"/>`;return s;}
+function camL(inner,z=1,cx=960,cy=540){return `<g transform="translate(960,540) scale(${z}) translate(${-cx},${-cy})">${inner}</g>`;}

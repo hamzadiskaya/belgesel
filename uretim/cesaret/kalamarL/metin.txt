@@ -1,0 +1,61 @@
+N|Sen bir dev kalamar olarak doğdun!
+N|Ama doğduğun yer, kocaman bir okyanusun derin ve karanlık suları.
+N|Annen yumurtalarını bıraktı. Her biri bir kum tanesi kadar küçüktü.
+N|Bilim insanları bir annenin beş kilogramdan fazla yumurta taşıyabildiğini biliyor. Yani belki de milyonlarca minik yumurta!
+N|Ve bir gün, çıt! Yumurtadan minicik bir yavru olarak çıkıyorsun.
+N|Henüz çok küçüksün ve tek başınasın. Kendi başının çaresine bakmalısın.
+N|Bilim insanları, yavruların suda süzülen minik canlılarla beslendiğini düşünüyor.
+N|Bilim insanları dev kalamar yavrularını çok nadir görebildi. Birkaç yavru, Yeni Zelanda açıklarında bulundu.
+N|Zamanla büyüyorsun. Hem de çok büyük!
+N|Bilim insanları, dev kalamarların yaklaşık üç yaşında yetişkin olduğunu düşünüyor.
+N|Yetişkin olduğunda, uzun kollarınla birlikte neredeyse bir okul otobüsü kadar uzun olabilirsin!
+N|Peki kaç yıl yaşarsın? Bunu kimse tam bilmiyor. Bilim insanları hâlâ araştırıyor.
+N|Hadi şimdi vücuduna yakından bakalım!
+N|Uzun bir gövden var. Buna manto denir. Arka ucunda iki küçük yüzgecin var.
+N|Sekiz kolun var. Bir de çok daha uzun, iki tane avlama kolun.
+N|Avlama kollarının ucu, vantuzlarla dolu bir kürek gibi.
+N|Her vantuzun kenarında minik, dişli bir halka var. Yakaladığın şey kolay kolay kurtulamaz.
+N|Kollarının ortasında gizli bir ağzın var. Tıpkı bir papağan gagası gibi sert ve keskin!
+N|Dilinde de dişli bir şerit var. Yiyeceğin küçük parçalara ayrılır.
+N|İşin en ilginç yanı ne biliyor musun? Yemek borun, beyninin tam ortasından geçer!
+N|Bu yüzden büyük lokmaları yutamazsın. Her şeyi küçük küçük kesmen gerekir.
+N|Üstelik üç kalbin var! İkisi kanı solungaçlarına, biri de bütün vücuduna pompalar.
+N|Kanın da mavi! Çünkü kanındaki özel madde, içinde bakır taşır.
+N|Ve şimdi en meşhur özelliğin: gözlerin!
+N|Dev kalamarın gözleri, hayvanlar dünyasının en büyük gözleri arasındadır. Her biri bir yemek tabağı kadar!
+N|Yaklaşık yirmi yedi santimetre. Bir futbol topundan bile büyük!
+N|Peki neden bu kadar büyük gözlere ihtiyacın var?
+N|Çünkü yaşadığın yer çok karanlık. Güneş ışığı bu derinliğe çok az ulaşır.
+N|Bilim insanları dev kalamarın yaklaşık üç yüz ile bin metre derinlikte yaşadığını düşünüyor.
+N|Burada bazı canlılar kendi ışığını üretir. Buna biyolüminesans denir.
+N|Karnın acıktı! Dev kalamarlar balıklarla beslenir. Bazen başka kalamarları da yiyebilir.
+N|Sessizce bekliyorsun. Karanlıkta bir balık sürüsü yaklaşıyor.
+N|Bilim insanları dev kalamarın yalnız avlandığını düşünüyor. Belki de karanlıkta sessizce bekliyor.
+N|Ve birden, şap! Uzun avlama kolların ileri fırlıyor!
+N|Vantuzlu kürekler balığı yakalıyor ve gagana getiriyor. Afiyet olsun!
+N|Ama okyanusun derinliklerinde, senden de büyük bir dev dolaşıyor.
+N|Bu bir kaşalot! Dişli balinaların en büyüğü ve dev kalamarların en büyük düşmanı.
+B|Klik... klik... klik... Karanlıkta bir şey var. Seni sesimle bulacağım!
+N|Kaşalotlar, sesin yankısını dinleyerek karanlıkta yollarını bulur.
+N|Ama kaşalot yüzerken, etrafındaki ışıklı canlılar parlamaya başlıyor.
+N|Bilim insanları, kocaman gözlerinin tam da bu ışıkları uzaktan görmek için olabileceğini düşünüyor.
+N|Kaşalotu erkenden fark ettin! Vücudundan su fışkırtıp roket gibi uzaklaşıyorsun.
+B|Hey! Nereye kayboldu? Bu kalamar çok hızlı!
+N|Kaşalot yine de yaklaşırsa, uzun kollarınla ve vantuzlarınla karşı koyarsın.
+N|Bazı kaşalotların derisinde, kalamar vantuzlarından kalmış yuvarlak izler bulunur.
+B|Tamam, tamam! Bugünlük pes ediyorum. Zaten nefes almam lazım!
+N|Kaşalot nefes almak için yüzeye çıkmak zorunda. Yukarı doğru yüzüp gidiyor.
+N|Biliyor musun? Eski Kuzey efsanelerinde, Kraken adında dev bir deniz canavarı anlatılır.
+N|Bazı bilim insanları, bu hikayelerin dev kalamarlardan esinlenmiş olabileceğini düşünüyor.
+N|Ama sen bir canavar değilsin. Sadece çok gizemli ve kolay görünmeyen bir hayvansın.
+N|İnsanlar seni uzun yıllar boyunca, sadece kıyıya vuran kalamarlardan tanıdı.
+N|Canlı bir dev kalamar ilk kez 2004 yılında, Japonya açıklarında fotoğraflandı.
+N|Doğal ortamında ilk video ise 2012 yılında çekildi. Bilim insanları ışıklı, elektronik bir denizanası yemi kullandı.
+N|Bir de akraban var: koloso kalamar. O senden daha kısa ama daha ağır olabilir.
+N|Hadi toparlayalım! Kum tanesi kadar bir yumurtadan çıktın ve kocaman bir deniz devine dönüştün.
+N|On kolun, tabak kadar gözlerin, üç kalbin ve mavi kanın var. Kaşalottan kaçmayı da çok iyi biliyorsun.
+N|Dev kalamarlar okyanusun derinliklerinde yaşar. Ama denize atılan çöpler oraya kadar inebilir.
+N|Plastik çöpleri denize atmamak, okyanusu ve dev kalamarları korumaya yardım eder.
+N|Sen de plajda çöplerini toplayarak okyanusa yardım edebilirsin!
+N|Okyanusun derinlikleri hâlâ sırlarla dolu. Ve sen, o sırların en büyüklerinden birisin.
+N|Çünkü sen bir dev kalamarsın!
