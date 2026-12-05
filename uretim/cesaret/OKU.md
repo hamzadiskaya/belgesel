@@ -10,3 +10,4 @@
 - mix2.py <klasör> (sfx.json: geçiş, pop, efekt; müzik anahtarı/bpm) → mix.wav + sub.ass.
 - build.py <klasör> → v.html → node ../bp/r30v.js (1080×1920) → ffmpeg ass + mix.
 - Not: karakterleri altyazı bandının (y>1440) üstünde tut.
+- Dev kalamar (2026-12-05, Barış'ın isteği): chars3.js (dev kalamar, kaşalot, derin deniz, denizanası, otobüs); kaşalot sesi B = Bariton king (KptSjXRPFHt1Dn4BqM8V).

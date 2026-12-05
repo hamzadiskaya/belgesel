@@ -58,4 +58,4 @@ const E=i=>ST[i]+DUR[i];
 const W=(i,sub)=>{const k=Math.max(0,TX[i].indexOf(sub));return ST[i]+DUR[i]*k/TX[i].length;};
 function runFrames(SC,ttl){window.frame=function(t){let i=0;for(let k=0;k<SC.length;k++)if(t>=SC[k][0])i=k;let body=SC[i][1](t);const tin=t-SC[i][0];
   if(i>0&&tin<0.45){const prev=SC[i-1][1](t),r=ease(tin/0.45)*1400;body=prev+`<clipPath id="iris"><circle cx="540" cy="900" r="${r}"/></clipPath><g clip-path="url(#iris)">${body}</g><circle cx="540" cy="900" r="${r}" fill="none" stroke="#fff" stroke-width="${30*(1-tin/0.45)}"/>`;}
-  document.getElementById('v').innerHTML=DEFS+DEFS2+body+vignette()+title(ttl);};}
+  document.getElementById('v').innerHTML=DEFS+DEFS2+DEFS3+body+vignette()+title(ttl);};}

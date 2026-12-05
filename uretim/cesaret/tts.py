@@ -1,7 +1,7 @@
 import json,urllib.request,os,subprocess
 K=open(os.path.expanduser('~/.el/key')).read().strip()
 import sys
-V={'N':('X6EHbOBe9sjpG7kyfrOA',0.5,1.10),'K':('cPBqJ26VaZXIGAxXxtvc',0.35,1.05),'S':('xROJDAAwVXltxzeQxuFL',0.3,1.05),'Y':('qHjcDL87pelA6RkUz0Ij',0.35,1.0)}
+V={'N':('X6EHbOBe9sjpG7kyfrOA',0.5,1.10),'K':('cPBqJ26VaZXIGAxXxtvc',0.35,1.05),'S':('xROJDAAwVXltxzeQxuFL',0.3,1.05),'Y':('qHjcDL87pelA6RkUz0Ij',0.35,1.0),'B':('KptSjXRPFHt1Dn4BqM8V',0.4,1.0)}
 os.chdir(sys.argv[1])
 os.makedirs('raw',exist_ok=True);os.makedirs('aud',exist_ok=True)
 L=[l.split('|',1) for l in open('metin.txt',encoding='utf-8').read().splitlines() if l.strip()]

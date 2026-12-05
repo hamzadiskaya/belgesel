@@ -1,0 +1,3 @@
+{"scenes":[1,2,3,6,9,17,22],"pops":[[0,"dev"],[1,"kum"],[2,"otobüsü"],[3,"Sekiz"],[3,"Toplam"],[4,"dişli"],[5,"üç"],[5,"mavi"],[6,"büyük"],[6,"tabak"],[8,"ışığını"],[12,"yankısını"],[18,"izler"],[23,"On"],[23,"tabak"],[23,"roket"]],
+ "fx":[["bubbles",0,"Sen",4,0.5],["whoosh",15,"roket",0.9,0.7],["bubbles",15,"roket",3,0.6],["whoosh",20,"Yukarı",1.2,0.4]],
+ "key":0.84,"bpm":80,"styles":{"B":["&H00E6D2B4","KAŞALOT"]}}
