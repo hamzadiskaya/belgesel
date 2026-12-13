@@ -1,0 +1,55 @@
+N|Sen bir aksolotl olarak doğdun!
+N|Doğduğun yer, Meksika'da kocaman bir şehrin kenarında, eski bir gölden kalan kanallar. Adı Soçimilko.
+N|Burada su serin ve sakin. Kanalların arasında, insanların çiçek ve sebze yetiştirdiği küçük adalar var.
+N|Annen yumurtalarını tek tek, su bitkilerinin yapraklarına yapıştırdı. Yüzlerce yumurta!
+N|Yaklaşık iki hafta sonra, çıt! Minicik bir yavru olarak yumurtadan çıkıyorsun.
+N|Bu kanallarda saklanmak çok önemli. Çünkü yumurtalar ve yavrular, bazı balıklar için lezzetli bir lokma.
+N|Daha birkaç günlükken, suda süzülen minicik canlıları yakalayıp yemeye başlıyorsun.
+N|Hadi şimdi sana yakından bakalım!
+N|Başının iki yanında, tüy gibi görünen altı tane solungacın var. Suyun içindeki oksijeni bunlarla alıyorsun.
+N|Ama bir de akciğerlerin var. Bazen yüzeye çıkıp hızlıca bir yudum hava alıyorsun.
+N|Gözlerinin göz kapağı yok. Yani gözlerini hiç kırpmıyorsun!
+N|Doğada rengin koyu. Kahverengi, gri, üstünde de minik altın benekler. Böylece çamurlu dipte kolay kolay görünmüyorsun.
+N|Evlerde gördüğümüz pembe aksolotllar ise, insanların yetiştirdiği aksolotllar.
+N|Peki seni bu kadar özel yapan ne?
+N|Çoğu semender büyüyünce suyu terk eder ve karaya çıkar. Ama sen, ömür boyu suda kalırsın.
+N|Büyürsün, ama solungaçların ve yüzgeçli kuyruğun hep seninle kalır. Sanki hiç büyümeyen bir yavru gibi!
+N|Büyüdükçe, dört minik bacağınla dipte yürüyerek dolaşıyorsun.
+N|Bu yüzden sana yürüyen balık da derler. Ama aslında balık değilsin, bir semendersin.
+N|Peki ne yersin?
+N|Sen bir avcısın. Solucanları, böcek larvalarını, minik kabukluları, salyangozları ve küçük balıkları seversin.
+N|Avını görünce ağzını birden açıyorsun. Su ve av, hop diye içeri çekiliyor!
+N|Dişlerin çok küçük. Avını çiğnemezsin, bütün olarak yutarsın.
+N|Bazen yemeğinle birlikte minik çakıl taşlarını da yutuverirsin.
+N|Şimdi gelelim en şaşırtıcı yeteneğine!
+N|Diyelim ki bir balık, bacağını ısırıp kopardı. Ne olur?
+N|Hiç endişelenme! Birkaç hafta ya da birkaç ay içinde, yerine yepyeni bir bacak çıkar. Kemikleriyle, kaslarıyla, parmaklarıyla!
+N|Kuyruğunu da yeniden yapabilirsin. İçindeki sinirleriyle birlikte!
+N|Hatta gözün zarar görürse, gözünün içindeki, görmeni sağlayan ince tabakayı bile yeniden yapabilirsin.
+N|Yumurtadan yeni çıkmış minik bir yavruyken ise, gözünün içindeki minik merceği bile baştan yapabilirsin!
+N|Kalbinin ve beyninin bazı parçalarını bile onarabilirsin.
+N|Bilim insanları bunu nasıl yaptığını anlamak için seni yıllardır inceliyor. Belki bir gün bu sır, insanlara da yardım eder.
+N|Bir buçuk yaşına geldiğinde artık yetişkinsin.
+N|Boyun yaklaşık yirmi üç santimetre. Yani bir kurşun kalemden daha uzun!
+N|Doğada on, on beş yıl kadar yaşayabilirsin.
+N|Ama hayat bu kanallarda hiç kolay değil.
+N|Eskiden bu kanallarda pek az düşmanın vardı. Sadece balıkçıl gibi bazı su kuşları seni avlayabilirdi.
+N|Sonra kanallara, yemek için yetiştirilsin diye sazan ve tilapya balıkları bırakıldı.
+N|Bu balıklar kanallarda çok çoğaldı. Aksolotl yumurtalarını ve yavrularını yiyorlar. Senin yiyeceklerini de kapıyorlar.
+N|Şehir büyüdükçe kanalların suyu azaldı ve kirlendi.
+N|Bir de insanlar var. Yıllarca aksolotllar, kanallardan yakalandı.
+N|Bazıları yemek için pazarlarda satıldı. Bazıları ilaç yapmak için, bazıları da evde beslemek için.
+N|Bugün dünyadaki evlerde ve laboratuvarlarda çok sayıda aksolotl var. Ama hepsi insanların yetiştirdiği aksolotllar.
+N|Doğada ise çok az aksolotl kaldı. Bilim insanları, belki bin taneden bile az kaldığını düşünüyor.
+N|Bu yüzden doğadaki aksolotllar, nesli tükenmek üzere olan hayvanlar arasında ve koruma altında.
+N|Ama umut var! Bazı çiftçiler adalarının etrafındaki kanalları temiz tutuyor ve aksolotllar için güvenli sığınaklar yapıyor.
+N|Bilim insanları da kanallardaki yabancı balıkları azaltmak için çalışıyor.
+N|Hadi toparlayalım!
+N|Meksika'nın kanallarında doğdun. Ömür boyu suda yaşarsın; tüy gibi solungaçların ve yürüyen bacakların var.
+N|Kopan bacağını, kuyruğunu, hatta gözünün bir kısmını yeniden yapabilirsin. Ama doğada çok az kaldın.
+N|Peki biz ne yapabiliriz?
+N|Bir gün aksolotl beslemek istersen, yetiştirilmiş olanını seçmelisin. Ve evdeki bir hayvanı asla doğaya bırakmamalısın.
+N|Suyu boşa harcamazsak ve çöpleri yere atmazsak, göller ve kanallar temiz kalır.
+N|Belki bir gün sen de, onları korumak için çalışan bir bilim insanı olursun!
+N|Kaybettiğini yeniden yapan, hep gülümseyen küçük su dostu.
+N|Çünkü sen bir aksolotlsun!

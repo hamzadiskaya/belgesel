@@ -22,7 +22,7 @@ function chapter(txt,t,t0,col='#ffd166'){ // bölüm başlığı (sol üst)
 }
 function runFramesL(SC,ttl){window.frame=function(t){let i=0;for(let k=0;k<SC.length;k++)if(t>=SC[k][0])i=k;let body=SC[i][1](t);const tin=t-SC[i][0];
   if(i>0&&tin<0.45){const prev=SC[i-1][1](t),r=ease(tin/0.45)*1300;body=prev+`<clipPath id="iris"><circle cx="960" cy="540" r="${r}"/></clipPath><g clip-path="url(#iris)">${body}</g><circle cx="960" cy="540" r="${r}" fill="none" stroke="#fff" stroke-width="${26*(1-tin/0.45)}"/>`;}
-  document.getElementById('v').innerHTML=DEFS+DEFS2+DEFS3+body+vignetteL()+titleL(ttl);};}
+  document.getElementById('v').innerHTML=DEFS+DEFS2+DEFS3+(typeof DEFS4!=='undefined'?DEFS4:'')+body+vignetteL()+titleL(ttl);};}
 // ---- sahne nesneleri ----
 function eggs(x,y,s,t,n=40){let g=`<g transform="translate(${x},${y}) scale(${s})"><ellipse rx="260" ry="150" fill="#bfe9ff" opacity=".18" stroke="#dff7ff" stroke-width="4" stroke-dasharray="12 10"/>`;
   for(let i=0;i<n;i++){const a=rnd(i+300)*Math.PI*2,r=Math.sqrt(rnd(i+301))*220;g+=`<circle cx="${(Math.cos(a)*r).toFixed(0)}" cy="${(Math.sin(a)*r*0.55+Math.sin(t*1.5+i)*3).toFixed(0)}" r="${8+rnd(i)*4}" fill="#fffaf0" opacity=".9" stroke="#c7b99a" stroke-width="2"/>`;}return g+`</g>`;}

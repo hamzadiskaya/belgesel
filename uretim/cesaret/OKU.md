@@ -12,3 +12,4 @@
 - Not: karakterleri altyazı bandının (y>1440) üstünde tut.
 - Dev kalamar (2026-12-05, Barış'ın isteği): chars3.js (dev kalamar, kaşalot, derin deniz, denizanası, otobüs); kaşalot sesi B = Bariton king (KptSjXRPFHt1Dn4BqM8V).
 - Yatay uzun belgesel (1920x1080, ~5 dk): build2.py <klasör> land, ttsL.py (anlatıcı hız 1.03), mix2L.py (yatay altyazı), r30h.js. İlk örnek: kalamarL (Dev Kalamar, 2026-12-05).
+- Aksolotl (2026-12-13, Barış'ın isteği): chars4.js (aksolotl yabani/pembe, Soçimilko kanalı canalL, yüzey xochiL, sazan, tilapya, balıkçıl, yiyecekler, tank, pazar). Yatay, 4:44. Altyazıda Soçimilko → Xochimilco (sed).
