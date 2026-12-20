@@ -20,8 +20,13 @@ function chapter(txt,t,t0,col='#ffd166'){ // bölüm başlığı (sol üst)
   const k=pop(t,t0,0.4);if(k<=0)return'';const out=1-ph(t,t0+3.2,t0+3.6);if(out<=0)return'';
   return `<g transform="translate(70,70) scale(${k*out})"><rect x="0" y="-10" width="${txt.length*26+70}" height="74" rx="18" fill="${col}" stroke="${K}" stroke-width="6"/><text x="${(txt.length*26+70)/2}" y="42" text-anchor="middle" font-size="44" fill="${K}" font-family="B" font-weight="800">${txt}</text></g>`;
 }
-function runFramesL(SC,ttl){window.frame=function(t){let i=0;for(let k=0;k<SC.length;k++)if(t>=SC[k][0])i=k;let body=SC[i][1](t);const tin=t-SC[i][0];
-  if(i>0&&tin<0.45){const prev=SC[i-1][1](t),r=ease(tin/0.45)*1300;body=prev+`<clipPath id="iris"><circle cx="960" cy="540" r="${r}"/></clipPath><g clip-path="url(#iris)">${body}</g><circle cx="960" cy="540" r="${r}" fill="none" stroke="#fff" stroke-width="${26*(1-tin/0.45)}"/>`;}
+function camMove(i,t,SC){const st=SC[i][0],en=(SC[i+1]?SC[i+1][0]:(window.TOT||st+30));const u=Math.max(0,Math.min(1,(t-st)/Math.max(1,en-st)));const dir=i%2?1:-1;
+  let z=1.03+0.09*u,cx=960+dir*70*(u-0.5),cy=540+18*Math.sin(u*Math.PI*2)+8*Math.sin(t*0.9),rot=0;
+  if(window.ST&&t<ST[1]+1){const k=Math.max(0,Math.min(1,t/(ST[1]+1)));const e=1-Math.pow(1-k,3);z=1.28-0.25*e+0.015*Math.sin(t*2.2);cx=960+150*(1-e)*Math.cos(t*0.7);cy=580-40*e+12*Math.sin(t*1.6);rot=-2*(1-e)+0.6*Math.sin(t*1.3);}
+  return [z,cx,cy,rot];}
+function camWrap(body,c){return `<g transform="translate(960,540) rotate(${c[3].toFixed(2)}) scale(${c[0].toFixed(4)}) translate(${(-c[1]).toFixed(1)},${(-c[2]).toFixed(1)})">${body}</g>`;}
+function runFramesL(SC,ttl){window.frame=function(t){let i=0;for(let k=0;k<SC.length;k++)if(t>=SC[k][0])i=k;const NOCAM=window.NOCAM;let body=SC[i][1](t);if(!NOCAM)body=camWrap(body,camMove(i,t,SC));const tin=t-SC[i][0];
+  if(i>0&&tin<0.45){let prev=SC[i-1][1](t);if(!NOCAM)prev=camWrap(prev,camMove(i-1,t,SC));const r=ease(tin/0.45)*1300;body=prev+`<clipPath id="iris"><circle cx="960" cy="540" r="${r}"/></clipPath><g clip-path="url(#iris)">${body}</g><circle cx="960" cy="540" r="${r}" fill="none" stroke="#fff" stroke-width="${26*(1-tin/0.45)}"/>`;}
   document.getElementById('v').innerHTML=DEFS+DEFS2+DEFS3+(typeof DEFS4!=='undefined'?DEFS4:'')+(typeof DEFS5!=='undefined'?DEFS5:'')+(typeof DEFS6!=='undefined'?DEFS6:'')+(typeof DEFS7!=='undefined'?DEFS7:'')+body+vignetteL()+titleL(ttl);};}
 // ---- sahne nesneleri ----
 function eggs(x,y,s,t,n=40){let g=`<g transform="translate(${x},${y}) scale(${s})"><ellipse rx="260" ry="150" fill="#bfe9ff" opacity=".18" stroke="#dff7ff" stroke-width="4" stroke-dasharray="12 10"/>`;
