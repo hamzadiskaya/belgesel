@@ -57,7 +57,7 @@ En üstteki boş kutu sıradaki belgeseldir. Kullanıcı istediği zaman ekleyeb
 - [x] Fok (Akdeniz foku) — 2026-12-21 (Fahrettin sesi)
 - [x] Mors — 2026-12-21 (Fahrettin sesi)
 - [x] Pelikan — 2026-12-21 (Fahrettin sesi)
-- [ ] Papağan (Hamza istedi 40)
+- [x] Papağan — 2026-12-21 (Fahrettin sesi, hareketli)
 - [x] Sinek kuşu — 2026-12-21 (Fahrettin sesi)
 - [ ] Devekuşu (Hamza istedi 40)
 - [ ] Leylek (göç) (Hamza istedi 40)
