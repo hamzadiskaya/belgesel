@@ -54,7 +54,7 @@ En üstteki boş kutu sıradaki belgeseldir. Kullanıcı istediği zaman ekleyeb
 - [x] Yengeç — 2026-12-21 (Fahrettin sesi)
 - [x] Somon — 2026-12-21 (Fahrettin sesi)
 - [x] Orka — 2026-12-21 (Fahrettin sesi)
-- [ ] Fok (Hamza istedi 40)
+- [x] Fok (Akdeniz foku) — 2026-12-21 (Fahrettin sesi)
 - [ ] Mors (Hamza istedi 40)
 - [ ] Pelikan (Hamza istedi 40)
 - [ ] Papağan (Hamza istedi 40)
