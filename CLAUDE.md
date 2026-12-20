@@ -4,14 +4,13 @@ Marka adı: **Basitçe Hayvanlar** (eski adı "Barış'ın Belgeselleri" artık 
 Bu depo hem siteyi (GitHub Pages: https://hamzadiskaya.github.io/belgesel/) hem de belgesel üretim hattını tutar.
 Kullanıcı: Hamza (Türkçe konuş). Oğlu Barış hayvanları ve bilimi seviyor. Belgeseller "Balina olarak doğdun" kanalı tarzında.
 
-## Hikaye kuralları
-- İkinci tekil şahıs: "Sen bir … olarak doğdun!" ile başla; finalde "Çünkü sen bir …sın!" ile bitir.
-- Bilgiler hikayenin içine örülür. "Süper güç 1", "kural 2" gibi sayma/etiket YOK.
-- Her yaşam evresinde hayvanın yaşı söylenir (1 aylık, 6 aylık, 2 yaşında…).
-- Hedef süre ~6 dk: ~5.600–6.000 karakter, 55–65 satır. ps.txt'de HER SATIR BİR SAHNE.
-- Sondan önce "Hadi toparlayalım!" diye 2 satırlık özet; varsa koruma/tehdit bölümü + çocukların yapabileceği bir şey.
-- Final sahnesine çocuk karikatürü KOYMA (kullanıcı istemiyor). İnsan gerekiyorsa (kedi, köpek, bekçi, ölçek) basit insan çiz (`person()` örneklerde var).
-- Bilgiler kaynakla doğrulanır (web araması). Tartışmalı bilgi yumuşatılır ("bilim insanları hâlâ araştırıyor").
+## Hikaye kuralları ve yazarlar (2026-12-20'den itibaren)
+Hikayeleri artık ana oturum DEĞİL, 3 yazar ajanından biri yazar (Agent aracı, model sonnet). Profiller: `uretim/yazarlar/` (ortak.md + kasif.md / bilimkurdu.md / masalci.md).
+- Yazar hem ortak.md'yi hem kendi profilini okur, web'den araştırır, `<is>/ps.txt` + `kaynaklar.md` + `notlar.md` yazar.
+- Süre: malzeme yetiyorsa 8–10 dk (7.000–9.000 karakter, 75–100 satır); azsa 6 dk'ya inebilir.
+- Akış: yazar → bilgi kontrolcüsü (haiku, kontrol.md) → YÖNETİCİ (sonnet, `uretim/yazarlar/yonetici.md`; düzeltmeleri uygular, ps.txt son hal, rapor yonetici.md) → kullanıcı onayı.
+- Seslendirme kullanıcı "seslendir" diyene kadar YAPILMAZ (ElevenLabs kredisi bekleniyor).
+- Final sahnesine çocuk karikatürü KOYMA. İnsan gerekiyorsa basit insan çiz (`person()` örneklerde var).
 
 ## Hikaye kontrolcüsü (zorunlu)
 Hikaye yazıldıktan sonra, hikayeyi YAZMAMIŞ ayrı bir ajan (Agent aracı, ucuz model yeterli) şunu yapar:
