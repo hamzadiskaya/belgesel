@@ -48,7 +48,7 @@ En üstteki boş kutu sıradaki belgeseldir. Kullanıcı istediği zaman ekleyeb
 - [x] At — 2026-12-20 (geçici ses)
 - [x] Tavuk — 2026-12-20 (geçici ses)
 - [x] Örümcek — 2026-12-20 (geçici ses)
-- [ ] Salyangoz (Hamza istedi 40)
+- [x] Salyangoz — 2026-12-20 (Fahrettin sesi)
 - [ ] Denizyıldızı (Hamza istedi 40)
 - [ ] Deniz anası (Hamza istedi 40)
 - [ ] Yengeç (Hamza istedi 40)
