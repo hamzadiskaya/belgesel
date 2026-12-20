@@ -12,3 +12,4 @@ Dinleyici: 5 yaşındaki Barış ve onun gibi çocuklar. Anlatıcı: Ömür (sı
 - Korkutucu sahneler (av, ölüm) yumuşak ama dürüst anlatılır; kan/acı detayı yok.
 - Okunuşu zor yabancı adlar için TTS'e okunuş yazımı kullan (ör. "Soçimilko"), `notlar.md`ye doğru yazımı not et.
 - Final sahnesinde çocuk karikatürü önerme.
+- Araştırmada Exa arama araçları (exa:search / exa-agent) varsa kullan; WebSearch yedek.
