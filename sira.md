@@ -51,7 +51,7 @@ En üstteki boş kutu sıradaki belgeseldir. Kullanıcı istediği zaman ekleyeb
 - [x] Salyangoz — 2026-12-20 (Fahrettin sesi)
 - [x] Denizyıldızı — 2026-12-20 (Fahrettin sesi)
 - [x] Deniz anası — 2026-12-20 (Fahrettin sesi)
-- [ ] Yengeç (Hamza istedi 40)
+- [x] Yengeç — 2026-12-21 (Fahrettin sesi)
 - [ ] Somon (nehirden okyanusa) (Hamza istedi 40)
 - [ ] Orka (katil balina) (Hamza istedi 40)
 - [ ] Fok (Hamza istedi 40)
