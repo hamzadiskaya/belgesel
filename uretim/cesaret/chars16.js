@@ -13,7 +13,7 @@ function storkNest(x,y,s){let g=`<g transform="translate(${x},${y}) scale(${s})"
 function villageL(t,o={}){let s=`<rect width="${VW}" height="${VH}" fill="${o.dusk?'#ffc08a':o.night?'#1b2640':'#bfe6ff'}"/>`;if(o.night)for(let i=0;i<40;i++)s+=`<circle cx="${rnd(i)*VW}" cy="${rnd(i+3)*400}" r="2" fill="#fff"/>`;
   s+=`<path d="M0,700 Q960,650 1920,700 L1920,${VH} L0,${VH}Z" fill="${o.night?'#2a4a2a':'#9fcf6a'}"/>`;
   const house=(x,w,h,c)=>`<g transform="translate(${x},760)"><rect x="${-w/2}" y="${-h}" width="${w}" height="${h}" fill="${c}" stroke="${K}" stroke-width="6"/><path d="M${-w/2-30},${-h} L0,${-h-110} L${w/2+30},${-h}Z" fill="#c0503a" stroke="${K}" stroke-width="6"/><rect x="-30" y="-90" width="60" height="90" fill="#6a4a2a"/><rect x="${-w/2+30}" y="${-h+40}" width="50" height="50" fill="${o.night?'#ffd23f':'#bfe6ff'}" stroke="${K}" stroke-width="4"/></g>`;
-  s+=house(300,320,220,'#f4e4c8')+house(1500,300,200,'#e8d8f0');if(o.chimney!==0)s+=`<rect x="900" y="260" width="60" height="520" fill="#9a8a7a" stroke="${K}" stroke-width="6"/>`;return s;}
+  s+=house(300,320,220,'#f4e4c8')+house(1500,300,200,'#e8d8f0');if(o.chimney!==0)s+=`<rect x="900" y="520" width="60" height="260" fill="#9a8a7a" stroke="${K}" stroke-width="6"/>`;return s;}
 function frogS(x,y,s){return frog(x,y,s);}
 function komodo(x,y,s,o={}){const t=o.t||0,flip=o.flip?-1:1,baby=o.baby,walk=o.walk?Math.sin(t*5):0,tongue=o.tongue?Math.max(0,Math.sin(t*6)):0,C=baby?'#6a8a3a':'#6a6a4a',D=baby?'#ffd23f':'#4a4a3a';
   let g=`<g transform="translate(${x},${y}) rotate(${o.rot||0}) scale(${s*flip},${s})">`;

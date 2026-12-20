@@ -60,7 +60,7 @@ En üstteki boş kutu sıradaki belgeseldir. Kullanıcı istediği zaman ekleyeb
 - [x] Papağan — 2026-12-21 (Fahrettin sesi, hareketli)
 - [x] Sinek kuşu — 2026-12-21 (Fahrettin sesi)
 - [x] Devekuşu — 2026-12-21 (Fahrettin sesi, hareketli)
-- [ ] Leylek (göç) (Hamza istedi 40)
+- [x] Leylek (göç) (Hamza istedi 40) — 2026-12-21
 - [ ] Komodo ejderi (Hamza istedi 40)
 - [x] Aksolotl (Hamza istedi 40) — 2026-12-13 (yatay, Barış istedi)
 - [ ] Ateş böceği (Hamza istedi 40)
