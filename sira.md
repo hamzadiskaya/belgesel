@@ -63,7 +63,7 @@ En üstteki boş kutu sıradaki belgeseldir. Kullanıcı istediği zaman ekleyeb
 - [x] Leylek (göç) (Hamza istedi 40) — 2026-12-21
 - [x] Komodo ejderi (Hamza istedi 40) — 2026-12-21
 - [x] Aksolotl (Hamza istedi 40) — 2026-12-13 (yatay, Barış istedi)
-- [ ] Ateş böceği (Hamza istedi 40)
+- [x] Ateş böceği (Hamza istedi 40) — 2026-12-21
 - [ ] Yusufçuk (Hamza istedi 40)
 - [ ] Köstebek (Hamza istedi 40)
 - [ ] Kunduz (Hamza istedi 40)
