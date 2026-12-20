@@ -46,7 +46,7 @@ En üstteki boş kutu sıradaki belgeseldir. Kullanıcı istediği zaman ekleyeb
 - [x] Koala — 2026-12-20 (geçici ses)
 - [x] Tavşan — 2026-12-20 (geçici ses)
 - [x] At — 2026-12-20 (geçici ses)
-- [ ] Tavuk (yumurtadan civcive) (Hamza istedi 40)
+- [x] Tavuk — 2026-12-20 (geçici ses)
 - [ ] Örümcek (Hamza istedi 40)
 - [ ] Salyangoz (Hamza istedi 40)
 - [ ] Denizyıldızı (Hamza istedi 40)
