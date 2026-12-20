@@ -42,7 +42,7 @@ En üstteki boş kutu sıradaki belgeseldir. Kullanıcı istediği zaman ekleyeb
 - [x] Su aygırı (Hamza istedi 40) (2026-12-02)
 - [x] Gergedan (Hamza istedi 40) (2026-12-02)
 - [x] Kakadu — 2026-12-20 (geçici robot ses; Ömür sesi kredi gelince)
-- [~] Orangutan (Hamza istedi 40)
+- [x] Orangutan — 2026-12-20 (geçici ses)
 - [~] Koala (Hamza istedi 40)
 - [~] Tavşan (Hamza istedi 40)
 - [ ] At (taydan ata) (Hamza istedi 40)
