@@ -65,7 +65,7 @@ En üstteki boş kutu sıradaki belgeseldir. Kullanıcı istediği zaman ekleyeb
 - [x] Aksolotl (Hamza istedi 40) — 2026-12-13 (yatay, Barış istedi)
 - [x] Ateş böceği (Hamza istedi 40) — 2026-12-21
 - [x] Yusufçuk (Hamza istedi 40) — 2026-12-21
-- [ ] Köstebek (Hamza istedi 40)
+- [x] Köstebek (Hamza istedi 40) — 2026-12-21
 - [ ] Kunduz (Hamza istedi 40)
 - [ ] Karıncayiyen (Hamza istedi 40)
 - [ ] Lemur (Hamza istedi 40)
