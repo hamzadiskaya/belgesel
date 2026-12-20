@@ -61,7 +61,7 @@ En üstteki boş kutu sıradaki belgeseldir. Kullanıcı istediği zaman ekleyeb
 - [ ] Devekuşu (Hamza istedi 40)
 - [ ] Leylek (göç) (Hamza istedi 40)
 - [ ] Komodo ejderi (Hamza istedi 40)
-- [ ] Aksolotl (Hamza istedi 40)
+- [x] Aksolotl (Hamza istedi 40) — 2026-12-13 (yatay, Barış istedi)
 - [ ] Ateş böceği (Hamza istedi 40)
 - [ ] Yusufçuk (Hamza istedi 40)
 - [ ] Köstebek (Hamza istedi 40)
