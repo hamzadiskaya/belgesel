@@ -4,17 +4,17 @@
 Birleştirme Mac'te yapılır (Mac'te ffmpeg var):  youtube_mac.sh  → ~/Downloads/YouTube/<Dosya>-YouTube.mp4"""
 import json,os,re,subprocess,sys
 U=os.path.dirname(os.path.abspath(__file__));R=os.path.dirname(U);O='/home/claude/is/youtube';os.makedirs(O,exist_ok=True)
-EMO={'bozayi':'🐻','tilki':'🦊','piton':'🐍','karga':'🐦‍⬛','panda':'🐼','penguen':'🐧','kaplumbaga':'🐢','ornitorenk':'🦆','samur':'🦦','flamingo':'🦩','bocek':'🐛','kedi':'🐱','sifonafor':'🪼','sincap':'🐿️','balporsugu':'🦡','ahtapot':'🐙','zebra':'🦓','zurafa':'🦒','kopek':'🐶','ari':'🐝','balina':'🐋','kopekbaligi':'🦈','denizati':'🐴','fener':'🐟','aslan':'🦁','goril':'🦍','kanguru':'🦘','kirpi':'🦔','tembel':'🦥','bukalemun':'🦎','baykus':'🦉','yarasa':'🦇','ugur':'🐞','karinca':'🐜','kurbaga':'🐸','timsah':'🐊','deve':'🐫','tardigrad':'🔬','fil':'🐘','cita':'🐆','kutupayisi':'🐻‍❄️','yunus':'🐬','kelebek':'🦋','kartal':'🦅','kaplan':'🐯','kurt':'🐺','suaygiri':'🦛','gergedan':'🦏'}
+EMO={'kakadu':'🦜','orangutan':'🦧','koala':'🐨','tavsan':'🐇','at':'🐴','tavuk':'🐔','orumcek':'🕷️','bozayi':'🐻','tilki':'🦊','piton':'🐍','karga':'🐦‍⬛','panda':'🐼','penguen':'🐧','kaplumbaga':'🐢','ornitorenk':'🦆','samur':'🦦','flamingo':'🦩','bocek':'🐛','kedi':'🐱','sifonafor':'🪼','sincap':'🐿️','balporsugu':'🦡','ahtapot':'🐙','zebra':'🦓','zurafa':'🦒','kopek':'🐶','ari':'🐝','balina':'🐋','kopekbaligi':'🦈','denizati':'🐴','fener':'🐟','aslan':'🦁','goril':'🦍','kanguru':'🦘','kirpi':'🦔','tembel':'🦥','bukalemun':'🦎','baykus':'🦉','yarasa':'🦇','ugur':'🐞','karinca':'🐜','kurbaga':'🐸','timsah':'🐊','deve':'🐫','tardigrad':'🔬','fil':'🐘','cita':'🐆','kutupayisi':'🐻‍❄️','yunus':'🐬','kelebek':'🦋','kartal':'🦅','kaplan':'🐯','kurt':'🐺','suaygiri':'🦛','gergedan':'🦏'}
 idx=open(f'{R}/index.html',encoding='utf-8').read()
 names={u:t for t,u in re.findall(r"\{t:'([^']*)',u:'([a-z0-9]+)/",idx)}
 fot=json.loads(re.search(r'window\.FOTO=(\{.*\});',open(f'{R}/fotolar.js',encoding='utf-8').read(),re.S).group(1))
 def tag(s):return '#'+re.sub(r'\s+','',s.lower().replace('İ','i').replace('I','ı'))
 for slug in sys.argv[1:]:
     ad=names[slug];e=EMO.get(slug,'🐾')
-    if not os.path.exists(f'{O}/{slug}-giris.mp4'):
+    if not os.environ.get('GIRIS_YOK') and not os.path.exists(f'{O}/{slug}-giris.mp4'):
         subprocess.run(['python3',f'{U}/giris.py',slug,ad,f'{O}/{slug}-giris.mp4'],check=True)
     page=open(f'{R}/{slug}/index.html',encoding='utf-8').read()
-    m=re.search(r'const TX=(\[.*?\]);',page,re.S);tx=json.loads(m.group(1)) if m else []
+    m=re.search(r'const TX=(\[.*?\]);',page,re.S) or re.search(r'"tx":\s*(\[.*?\])\s*[,}]',page,re.S);tx=json.loads(m.group(1)) if m else []
     k=next((i for i,l in enumerate(tx) if 'toparlay' in l.lower()),None)
     ozet=' '.join(tx[k:k+2]) if k is not None else ' '.join(tx[:2])
     ozet=re.sub(r'^Hadi toparlayalım!\s*','',ozet)

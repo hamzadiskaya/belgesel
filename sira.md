@@ -41,7 +41,7 @@ En üstteki boş kutu sıradaki belgeseldir. Kullanıcı istediği zaman ekleyeb
 - [x] Karga (zeki kuş) (Hamza öne aldı) (2026-12-01)
 - [x] Su aygırı (Hamza istedi 40) (2026-12-02)
 - [x] Gergedan (Hamza istedi 40) (2026-12-02)
-- [~] Kakadu (Hamza istedi, ÖNCELİK: tepesindeki sarı tüyler — ne anlattığı üzerinde çok dur)
+- [x] Kakadu — 2026-12-20 (geçici robot ses; Ömür sesi kredi gelince)
 - [~] Orangutan (Hamza istedi 40)
 - [~] Koala (Hamza istedi 40)
 - [~] Tavşan (Hamza istedi 40)
