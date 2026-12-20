@@ -35,6 +35,9 @@ sahneler.js şunları tanımlamalı:
 - İsteğe bağlı `kartResmi()` → ana sayfa kartı için 640×380 SVG (yoksa bilgi.json'daki `kapak` saniyesi kullanılır).
 Kural: Kartlar üst üste binmesin (`until` kullan), metin ekranda okunur olsun, hayvan sahne ortasında net görünsün.
 
+## Hareket (Hamza'nın özel ricası, 2026-12-21)
+Videolar 'resim slaytı' gibi durmasın: libL.js camMove her sahnede yavaş zoom/kaydırma yapar, girişte (ST[1]'e kadar) güçlü zoom-out. Her yeni belgeselde ilk sahnede hayvan GİRİŞ animasyonu olsun (koşarak/uçarak/yüzerek ekrana girsin), sahnelerde hayvanlar yürüsün/zıplasın/dönsün; sabit duran karakterden kaçın.
+
 ## Hat
 ```
 is=/home/claude/is/<slug>   # çalışma klasörü (depoya girmez)
