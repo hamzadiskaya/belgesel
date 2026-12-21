@@ -76,7 +76,7 @@ En üstteki boş kutu sıradaki belgeseldir. Kullanıcı istediği zaman ekleyeb
 - [x] Kar leoparı (Hamza istedi 40) — 2026-12-21
 - [x] Narval (Claude ekledi, sıra boşalınca) — 2026-12-21
 - [x] Kivi (Claude ekledi) — 2026-12-21
-- [ ] Vatoz (Claude ekledi)
+- [x] Vatoz (Claude ekledi) — 2026-12-21
 - [x] Ördek (Claude ekledi) — 2026-12-21
 - [x] İnek (Claude ekledi) — 2026-12-21
 - [ ] Tukan (Claude ekledi)
