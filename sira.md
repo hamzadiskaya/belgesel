@@ -93,7 +93,7 @@ En üstteki boş kutu sıradaki belgeseldir. Kullanıcı istediği zaman ekleyeb
 - [x] Kara kaplumbağası (Claude ekledi) — 2026-12-21
 - [x] Gekko (Claude ekledi) — 2026-12-21
 - [x] Bizon (Claude ekledi) — 2026-12-21
-- [ ] Saksağan (Claude ekledi)
+- [x] Saksağan (Claude ekledi) — 2026-12-21
 - [ ] Ren geyiği (Claude ekledi)
 - [ ] Muhabbet kuşu (Claude ekledi)
 - [ ] Peygamber devesi (Claude ekledi)
