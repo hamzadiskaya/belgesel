@@ -78,7 +78,7 @@ En üstteki boş kutu sıradaki belgeseldir. Kullanıcı istediği zaman ekleyeb
 - [x] Kivi (Claude ekledi) — 2026-12-21
 - [ ] Vatoz (Claude ekledi)
 - [x] Ördek (Claude ekledi) — 2026-12-21
-- [ ] İnek (Claude ekledi)
+- [x] İnek (Claude ekledi) — 2026-12-21
 - [ ] Tukan (Claude ekledi)
 - [ ] Keçi (Claude ekledi)
 - [ ] Kuğu (Claude ekledi)
