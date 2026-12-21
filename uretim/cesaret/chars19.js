@@ -1,0 +1,44 @@
+// ===== Pangolin, Şempanze, Kirpi balığı =====
+// Pangolin: o.t, o.walk, o.ball (0..1 kıvrılma), o.baby, o.flip, o.tongue, o.biped, o.hang, o.soft
+function pangolin(x,y,s,o={}){const t=o.t||0,fl=o.flip?-1:1,b=o.ball||0,w=o.walk?Math.sin(t*6)*12:0;const C=o.soft?'#f0c8b0':'#b88a5a',C2=o.soft?'#e0a890':'#8a6a3a';
+  let g=`<g transform="translate(${x},${y}) scale(${s*fl},${s})">`;
+  if(b>0.5){const r=130;g+=`<circle cy="-20" r="${r}" fill="${C}" stroke="${K}" stroke-width="${SW}"/>`;for(let j=0;j<4;j++)for(let i=0;i<8;i++){const a=i/8*Math.PI*2+j*0.4,rr=30+j*28;g+=`<path d="M${Math.cos(a)*rr},${-20+Math.sin(a)*rr} q${Math.cos(a+0.6)*24},${Math.sin(a+0.6)*24} ${Math.cos(a+0.3)*40},${Math.sin(a+0.3)*40}" stroke="${C2}" stroke-width="7" fill="none"/>`;}return g+'</g>';}
+  const rot=o.hang?90:o.biped?-35:0;g+=`<g transform="rotate(${rot} 0 0)">`;
+  if(!o.biped)g+=`<path d="M${-60+w},30 l0,60 M${60-w},30 l0,60" stroke="#5a4a3a" stroke-width="22" stroke-linecap="round"/>`;else g+=`<path d="M-80,40 l-10,70 M-40,40 l0,70" stroke="#5a4a3a" stroke-width="22" stroke-linecap="round"/>`;
+  g+=`<path d="M-100,-20 Q-280,${-40+Math.sin(t*2)*10} -360,${o.hang?-120:40} Q-300,60 -100,40Z" fill="${C}" stroke="${K}" stroke-width="6"/>`;
+  g+=`<ellipse cx="0" cy="0" rx="150" ry="80" fill="${C}" stroke="${K}" stroke-width="${SW}"/>`;
+  for(let r=0;r<3;r++)for(let i=0;i<7;i++)g+=`<path d="M${-130+i*40+r*12},${-60+r*34} q20,24 40,0" stroke="${C2}" stroke-width="6" fill="none"/>`;
+  for(let i=0;i<5;i++)g+=`<path d="M${-330+i*45},${-10+i*4} q18,20 36,0" stroke="${C2}" stroke-width="5" fill="none"/>`;
+  g+=`<path d="M130,-30 Q230,-20 270,20 Q230,40 130,40Z" fill="#d8b88a" stroke="${K}" stroke-width="6"/><circle cx="190" cy="0" r="7" fill="#111"/>`;
+  if(o.tongue)g+=`<path d="M268,24 Q${300+o.tongue*80},${40+Math.sin(t*10)*14} ${270+o.tongue*200},60" stroke="#e86a8a" stroke-width="7" fill="none" stroke-linecap="round"/>`;
+  g+=`<path d="M${100+w},40 l10,50 l26,4" stroke="#5a4a3a" stroke-width="18" stroke-linecap="round" fill="none"/><path d="M${136+w},94 l22,4 M${134+w},90 l20,-6" stroke="#eee" stroke-width="5"/>`;
+  return g+'</g></g>';}
+// Şempanze: o.t, o.walk, o.sit, o.baby, o.flip, o.stick (alet), o.stone, o.hoot, o.groom, o.wave
+function chimp(x,y,s,o={}){const t=o.t||0,fl=o.flip?-1:1,w=o.walk?Math.sin(t*6)*14:0,C='#2a2420',F='#d8b090';
+  let g=`<g transform="translate(${x},${y}) scale(${s*fl},${s})">`;
+  if(o.sit){g+=`<ellipse cx="0" cy="40" rx="110" ry="120" fill="${C}" stroke="${K}" stroke-width="${SW}"/><ellipse cx="-60" cy="140" rx="60" ry="30" fill="${C}"/><ellipse cx="60" cy="140" rx="60" ry="30" fill="${C}"/>`;
+    const ax=o.stick?90:o.stone?70:o.wave?100:60,ay=o.stick?-20:o.stone?60+Math.abs(Math.sin(t*6))*-50:o.wave?-120+Math.sin(t*8)*20:60;g+=`<path d="M70,-10 Q${ax+20},${(ay-10)/2} ${ax},${ay}" stroke="${C}" stroke-width="44" stroke-linecap="round" fill="none"/>`;
+    if(o.stick)g+=`<path d="M${ax},${ay} l140,80" stroke="#8a6a3a" stroke-width="8"/>`;if(o.stone)g+=`<ellipse cx="${ax}" cy="${ay-20}" rx="30" ry="22" fill="#888" stroke="${K}" stroke-width="5"/>`;
+    g+=`<path d="M-70,-10 Q-110,40 -60,80" stroke="${C}" stroke-width="44" stroke-linecap="round" fill="none"/>`;}
+  else{g+=`<path d="M${-70+w},30 l-6,110 M${40-w},30 l6,110" stroke="${C}" stroke-width="40" stroke-linecap="round"/><path d="M${80-w},-20 l20,150 M${120+w},-10 l10,140" stroke="${C}" stroke-width="40" stroke-linecap="round"/>`;g+=`<ellipse cx="0" cy="0" rx="140" ry="90" fill="${C}" stroke="${K}" stroke-width="${SW}" transform="rotate(-15)"/>`;}
+  const hx=o.sit?0:150,hy=o.sit?-110:-90;g+=`<g transform="translate(${hx},${hy})"><circle cx="-62" cy="-4" r="26" fill="${F}" stroke="${K}" stroke-width="5"/><circle cx="62" cy="-4" r="26" fill="${F}" stroke="${K}" stroke-width="5"/><circle r="72" fill="${C}" stroke="${K}" stroke-width="6"/><path d="M-50,-20 Q0,-40 50,-20 Q60,40 0,60 Q-60,40 -50,-20Z" fill="${F}" stroke="${K}" stroke-width="4"/><circle cx="-20" cy="-6" r="7" fill="#111"/><circle cx="20" cy="-6" r="7" fill="#111"/>${o.hoot?`<ellipse cx="0" cy="36" rx="${16+Math.abs(Math.sin(t*8))*8}" ry="${14+Math.abs(Math.sin(t*8))*8}" fill="#3a1a1a"/>`:`<path d="M-20,34 Q0,${o.happy?50:40} 20,34" stroke="${K}" stroke-width="4" fill="none"/>`}<path d="M-8,14 l-4,6 M8,14 l4,6" stroke="${K}" stroke-width="3"/></g>`;
+  if(o.baby)g+=`<g transform="translate(${o.sit?10:-20},${o.sit?40:-90}) scale(0.38)">${chimp(0,0,1,{t,sit:1,happy:1})}</g>`;
+  return g+'</g>';}
+function nest(x,y,s){let g=`<g transform="translate(${x},${y}) scale(${s})"><ellipse rx="200" ry="60" fill="#4a7a2a" stroke="${K}" stroke-width="6"/>`;for(let i=0;i<14;i++)g+=`<ellipse cx="${-170+i*26}" cy="${-30+Math.sin(i)*14}" rx="30" ry="14" fill="#6aa04a" stroke="${K}" stroke-width="3" transform="rotate(${i*30} ${-170+i*26} -30)"/>`;return g+'</g>';}
+function forestL(t,o={}){let s=`<rect width="${VW}" height="${VH}" fill="${o.night?'#1b2640':o.dusk?'#ffc89a':'#d8ecd0'}"/>`;for(let i=0;i<7;i++){const x=100+i*300;s+=`<rect x="${x-30}" y="0" width="60" height="${VH}" fill="#4a3a2a" opacity=".7"/><ellipse cx="${x}" cy="${80+(i%2)*60}" rx="200" ry="130" fill="#3a7a3a" opacity=".9"/>`;}s+=`<path d="M0,820 Q960,780 1920,820 L1920,${VH} L0,${VH}Z" fill="#5a7a3a"/>`;for(let i=0;i<30;i++)s+=`<path d="M${rnd(i)*VW},${VH} q${Math.sin(t+i)*10},-60 ${20},-${80+rnd(i+1)*60}" stroke="#3a6a2a" stroke-width="10" fill="none"/>`;for(let i=0;i<4;i++)s+=`<path d="M${200+i*480},0 q40,200 -20,400" stroke="#4a8a3a" stroke-width="8" fill="none"/>`;return s;}
+// Kirpi balığı: o.t, o.puff (0..1), o.flip, o.baby, o.larva, o.eat
+function porcupinefish(x,y,s,o={}){const t=o.t||0,fl=o.flip?-1:1,p=o.puff||0,fin=Math.sin(t*10)*14;
+  let g=`<g transform="translate(${x},${y}) scale(${s*fl},${s})">`;
+  if(o.larva){g+=`<ellipse rx="40" ry="34" fill="#f4e8c8" opacity=".8" stroke="${K}" stroke-width="3"/><circle cx="14" cy="-6" r="10" fill="#111"/>`;return g+'</g>';}
+  const rx=lerp(150,180,p),ry=lerp(90,170,p);
+  if(p<0.6)g+=`<path d="M${-rx+10},0 L${-rx-70},${-40+fin} L${-rx-70},${40+fin}Z" fill="#d8c080" stroke="${K}" stroke-width="5"/>`;
+  const sp=lerp(10,46,p);let spines='';for(let i=0;i<26;i++){const a=i/26*Math.PI*2;spines+=`<path d="M${Math.cos(a)*rx*0.9},${Math.sin(a)*ry*0.9} L${Math.cos(a)*(rx+sp)},${Math.sin(a)*(ry+sp)}" stroke="#7a6a4a" stroke-width="${p>0.5?7:5}" stroke-linecap="round"/>`;}g+=spines;
+  g+=`<ellipse rx="${rx}" ry="${ry}" fill="#e8d090" stroke="${K}" stroke-width="${SW}"/><path d="M${-rx*0.9},${ry*0.3} Q0,${ry*1.1} ${rx*0.9},${ry*0.3} Q0,${ry} ${-rx*0.9},${ry*0.3}Z" fill="#fff8ec"/>`;
+  for(let i=0;i<9;i++)g+=`<circle cx="${-rx*0.6+(i%3)*rx*0.4}" cy="${-ry*0.5+Math.floor(i/3)*ry*0.3}" r="${10+p*6}" fill="#6a5a3a"/>`;
+  g+=`<circle cx="${rx*0.5}" cy="${-ry*0.2}" r="${34+p*6}" fill="#fff" stroke="${K}" stroke-width="5"/><circle cx="${rx*0.55}" cy="${-ry*0.2}" r="${20}" fill="#1d1a16"/><circle cx="${rx*0.6}" cy="${-ry*0.26}" r="7" fill="#fff"/>`;
+  g+=`<path d="M${rx-10},${ry*0.15} q${o.eat?24+Math.abs(Math.sin(t*10))*10:14},8 0,${o.eat?30:18}" fill="#f4f4f4" stroke="${K}" stroke-width="4"/>`;
+  if(p<0.6)g+=`<ellipse cx="${rx*0.1}" cy="${ry*0.3}" rx="30" ry="14" fill="#d8c080" stroke="${K}" stroke-width="4" transform="rotate(${fin*2} ${rx*0.1} ${ry*0.3})"/>`;
+  return g+'</g>';}
+function reefL(t,o={}){let s=`<rect width="${VW}" height="${VH}" fill="${o.night?'#0a2a4a':'#2a8ab8'}"/>`;for(let i=0;i<6;i++)s+=`<path d="M${i*380},0 L${i*380+140},${VH}" stroke="#fff" stroke-width="40" opacity=".05"/>`;s+=`<path d="M0,900 Q480,860 960,900 T1920,880 L1920,${VH} L0,${VH}Z" fill="#e8d8a8"/>`;const cols=['#ff7a59','#ff9fb3','#ffd23f','#c9a0ff','#7ac74f'];for(let i=0;i<10;i++){const x=80+i*190,c=cols[i%5];s+=`<g transform="translate(${x},${900})">`+(i%2?`<path d="M0,0 L-10,-140 M0,-60 L-60,-160 M0,-80 L50,-180 M-10,-140 L-30,-220" stroke="${c}" stroke-width="26" stroke-linecap="round"/>`:`<ellipse cx="0" cy="-60" rx="90" ry="70" fill="${c}" stroke="${K}" stroke-width="5"/>${[0,1,2].map(j=>`<path d="M${-60+j*40},-70 q20,-20 40,0" stroke="${K}" stroke-width="3" fill="none"/>`).join('')}`)+`</g>`;}for(let i=0;i<12;i++){const u=((t*0.15+i/12)%1);s+=`<circle cx="${rnd(i)*VW}" cy="${VH-u*VH}" r="6" fill="#dff4ff" opacity=".6"/>`;}return s;}
+function openSeaL(t){let s=`<rect width="${VW}" height="${VH}" fill="#1a6a9a"/>`;for(let i=0;i<40;i++){const x=((rnd(i)*VW+t*20)%VW),y=rnd(i+3)*VH;s+=`<circle cx="${x}" cy="${y}" r="${3+rnd(i+1)*5}" fill="#bfe6ff" opacity=".5"/>`;}return s;}
+function smallFish(x,y,s,t,c='#ffd23f'){return `<g transform="translate(${x},${y}) scale(${s})"><path d="M-40,0 Q0,-26 40,0 Q0,26 -40,0Z" fill="${c}" stroke="${K}" stroke-width="3"/><path d="M-40,0 l-20,${-14+Math.sin(t*10)*6} l0,28Z" fill="${c}" stroke="${K}" stroke-width="3"/><circle cx="20" cy="-4" r="4" fill="#111"/></g>`;}

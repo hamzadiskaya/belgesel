@@ -70,7 +70,7 @@ En üstteki boş kutu sıradaki belgeseldir. Kullanıcı istediği zaman ekleyeb
 - [x] Karıncayiyen (Hamza istedi 40) — 2026-12-21
 - [x] Lemur (Hamza istedi 40) — 2026-12-21
 - [x] Kızıl panda (Hamza istedi 40) — 2026-12-21
-- [ ] Pangolin (Hamza istedi 40)
+- [x] Pangolin (Hamza istedi 40) — 2026-12-21
 - [ ] Şempanze (Hamza istedi 40)
 - [ ] Kirpi balığı (Hamza istedi 40)
 - [ ] Kar leoparı (Hamza istedi 40)
