@@ -118,7 +118,7 @@ En üstteki boş kutu sıradaki belgeseldir. Kullanıcı istediği zaman ekleyeb
 - [x] Kedi (2026-11-28)
 - [x] Mirket (Claude ekledi) — 2026-12-21
 - [x] Puma (Claude ekledi) — 2026-12-21
-- [ ] Albatros (Claude ekledi)
+- [x] Albatros (Claude ekledi) — 2026-12-21
 - [ ] Vaşak (Claude ekledi)
 - [ ] Ceylan (Claude ekledi)
 - [ ] Kangal köpeği (Claude ekledi)
