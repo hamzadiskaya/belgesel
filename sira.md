@@ -104,7 +104,7 @@ En üstteki boş kutu sıradaki belgeseldir. Kullanıcı istediği zaman ekleyeb
 - [x] Güvercin (Claude ekledi) — 2026-12-21
 - [x] Mürekkep balığı (Claude ekledi) — 2026-12-21
 - [x] Kapibara (Claude ekledi) — 2026-12-21
-- [ ] Deniz ineği (Claude ekledi)
+- [x] Deniz ineği (Claude ekledi) — 2026-12-21
 - [ ] Ağaçkakan (Claude ekledi)
 - [ ] Fenek tilkisi (Claude ekledi)
 - [ ] Balina köpekbalığı (Claude ekledi)
