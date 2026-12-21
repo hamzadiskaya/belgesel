@@ -111,7 +111,7 @@ En üstteki boş kutu sıradaki belgeseldir. Kullanıcı istediği zaman ekleyeb
 - [x] Okapi (Claude ekledi) — 2026-12-21
 - [x] Karakulak (Claude ekledi) — 2026-12-21
 - [x] Arıkuşu (Claude ekledi) — 2026-12-21
-- [ ] Kelaynak (Claude ekledi)
+- [x] Kelaynak (Claude ekledi) — 2026-12-21
 
 ## Yapılanlar
 - [x] Gümüş böceği, Flamingo, Deniz samuru, Ornitorenk, Deniz kaplumbağası, İmparator penguen, Dev panda (2026-11-29)
