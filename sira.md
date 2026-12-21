@@ -105,7 +105,7 @@ En üstteki boş kutu sıradaki belgeseldir. Kullanıcı istediği zaman ekleyeb
 - [x] Mürekkep balığı (Claude ekledi) — 2026-12-21
 - [x] Kapibara (Claude ekledi) — 2026-12-21
 - [x] Deniz ineği (Claude ekledi) — 2026-12-21
-- [ ] Ağaçkakan (Claude ekledi)
+- [x] Ağaçkakan (Claude ekledi) — 2026-12-21
 - [ ] Fenek tilkisi (Claude ekledi)
 - [ ] Balina köpekbalığı (Claude ekledi)
 - [ ] Okapi (Claude ekledi)
