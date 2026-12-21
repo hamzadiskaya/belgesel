@@ -82,7 +82,7 @@ En üstteki boş kutu sıradaki belgeseldir. Kullanıcı istediği zaman ekleyeb
 - [x] Tukan (Claude ekledi) — 2026-12-21
 - [x] Keçi (Claude ekledi) — 2026-12-21
 - [x] Kuğu (Claude ekledi) — 2026-12-21
-- [ ] Rakun (Claude ekledi)
+- [x] Rakun (Claude ekledi) — 2026-12-21
 - [ ] Tavus kuşu (Claude ekledi)
 - [ ] Alpaka (Claude ekledi)
 - [ ] Sırtlan (Claude ekledi)
