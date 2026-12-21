@@ -86,7 +86,7 @@ En üstteki boş kutu sıradaki belgeseldir. Kullanıcı istediği zaman ekleyeb
 - [x] Tavus kuşu (Claude ekledi) — 2026-12-21
 - [x] Alpaka (Claude ekledi) — 2026-12-21
 - [x] Sırtlan (Claude ekledi) — 2026-12-21
-- [ ] Jaguar (Claude ekledi)
+- [x] Jaguar (Claude ekledi) — 2026-12-21
 - [ ] Hamster (Claude ekledi)
 - [ ] Koyun (Claude ekledi)
 - [ ] Eşek (Claude ekledi)
