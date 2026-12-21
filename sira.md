@@ -68,7 +68,7 @@ En üstteki boş kutu sıradaki belgeseldir. Kullanıcı istediği zaman ekleyeb
 - [x] Köstebek (Hamza istedi 40) — 2026-12-21
 - [x] Kunduz (Hamza istedi 40) — 2026-12-21
 - [x] Karıncayiyen (Hamza istedi 40) — 2026-12-21
-- [ ] Lemur (Hamza istedi 40)
+- [x] Lemur (Hamza istedi 40) — 2026-12-21
 - [ ] Kızıl panda (Hamza istedi 40)
 - [ ] Pangolin (Hamza istedi 40)
 - [ ] Şempanze (Hamza istedi 40)
