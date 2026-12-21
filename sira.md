@@ -96,7 +96,7 @@ En üstteki boş kutu sıradaki belgeseldir. Kullanıcı istediği zaman ekleyeb
 - [x] Saksağan (Claude ekledi) — 2026-12-21
 - [x] Ren geyiği (Claude ekledi) — 2026-12-21
 - [x] Muhabbet kuşu (Claude ekledi) — 2026-12-21
-- [ ] Peygamber devesi (Claude ekledi)
+- [x] Peygamber devesi (Claude ekledi) — 2026-12-21
 - [ ] Leopar (Claude ekledi)
 - [ ] Japon balığı (Claude ekledi)
 - [ ] Yaban domuzu (Claude ekledi)
