@@ -106,9 +106,12 @@ En üstteki boş kutu sıradaki belgeseldir. Kullanıcı istediği zaman ekleyeb
 - [x] Kapibara (Claude ekledi) — 2026-12-21
 - [x] Deniz ineği (Claude ekledi) — 2026-12-21
 - [x] Ağaçkakan (Claude ekledi) — 2026-12-21
-- [ ] Fenek tilkisi (Claude ekledi)
+- [x] Fenek tilkisi (Claude ekledi) — 2026-12-21
 - [ ] Balina köpekbalığı (Claude ekledi)
 - [ ] Okapi (Claude ekledi)
+- [ ] Karakulak (Claude ekledi)
+- [ ] Arıkuşu (Claude ekledi)
+- [ ] Kelaynak (Claude ekledi)
 
 ## Yapılanlar
 - [x] Gümüş böceği, Flamingo, Deniz samuru, Ornitorenk, Deniz kaplumbağası, İmparator penguen, Dev panda (2026-11-29)
