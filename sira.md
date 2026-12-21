@@ -100,7 +100,7 @@ En üstteki boş kutu sıradaki belgeseldir. Kullanıcı istediği zaman ekleyeb
 - [x] Leopar (Claude ekledi) — 2026-12-21
 - [x] Japon balığı (Claude ekledi) — 2026-12-21
 - [x] Yaban domuzu (Claude ekledi) — 2026-12-21
-- [ ] Kutup tilkisi (Claude ekledi)
+- [x] Kutup tilkisi (Claude ekledi) — 2026-12-21
 - [ ] Güvercin (Claude ekledi)
 - [ ] Mürekkep balığı (Claude ekledi)
 - [ ] Kapibara (Claude ekledi)
