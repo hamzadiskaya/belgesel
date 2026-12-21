@@ -121,7 +121,7 @@ En üstteki boş kutu sıradaki belgeseldir. Kullanıcı istediği zaman ekleyeb
 - [x] Albatros (Claude ekledi) — 2026-12-21
 - [x] Vaşak (Claude ekledi) — 2026-12-21
 - [x] Ceylan (Claude ekledi) — 2026-12-21
-- [ ] Kangal köpeği (Claude ekledi)
+- [x] Kangal köpeği (Claude ekledi) — 2026-12-21
 - [ ] Su samuru (Claude ekledi)
 - [ ] Yalıçapkını (Claude ekledi)
 - [ ] Ateş semenderi (Claude ekledi)
