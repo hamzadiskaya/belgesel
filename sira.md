@@ -88,6 +88,12 @@ En üstteki boş kutu sıradaki belgeseldir. Kullanıcı istediği zaman ekleyeb
 - [x] Sırtlan (Claude ekledi) — 2026-12-21
 - [ ] Jaguar (Claude ekledi)
 - [ ] Hamster (Claude ekledi)
+- [ ] Koyun (Claude ekledi)
+- [ ] Eşek (Claude ekledi)
+- [ ] Kara kaplumbağası (Claude ekledi)
+- [ ] Gekko (Claude ekledi)
+- [ ] Bizon (Claude ekledi)
+- [ ] Saksağan (Claude ekledi)
 
 ## Yapılanlar
 - [x] Gümüş böceği, Flamingo, Deniz samuru, Ornitorenk, Deniz kaplumbağası, İmparator penguen, Dev panda (2026-11-29)
