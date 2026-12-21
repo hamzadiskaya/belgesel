@@ -71,9 +71,17 @@ En üstteki boş kutu sıradaki belgeseldir. Kullanıcı istediği zaman ekleyeb
 - [x] Lemur (Hamza istedi 40) — 2026-12-21
 - [x] Kızıl panda (Hamza istedi 40) — 2026-12-21
 - [x] Pangolin (Hamza istedi 40) — 2026-12-21
-- [ ] Şempanze (Hamza istedi 40)
+- [x] Şempanze (Hamza istedi 40) — 2026-12-21
 - [ ] Kirpi balığı (Hamza istedi 40)
 - [ ] Kar leoparı (Hamza istedi 40)
+- [ ] Narval (Claude ekledi, sıra boşalınca)
+- [ ] Kivi (Claude ekledi)
+- [ ] Vatoz (Claude ekledi)
+- [ ] Ördek (Claude ekledi)
+- [ ] İnek (Claude ekledi)
+- [ ] Tukan (Claude ekledi)
+- [ ] Keçi (Claude ekledi)
+- [ ] Kuğu (Claude ekledi)
 
 ## Yapılanlar
 - [x] Gümüş böceği, Flamingo, Deniz samuru, Ornitorenk, Deniz kaplumbağası, İmparator penguen, Dev panda (2026-11-29)
