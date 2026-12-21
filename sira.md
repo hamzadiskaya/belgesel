@@ -110,7 +110,7 @@ En üstteki boş kutu sıradaki belgeseldir. Kullanıcı istediği zaman ekleyeb
 - [x] Balina köpekbalığı (Claude ekledi) — 2026-12-21
 - [x] Okapi (Claude ekledi) — 2026-12-21
 - [x] Karakulak (Claude ekledi) — 2026-12-21
-- [ ] Arıkuşu (Claude ekledi)
+- [x] Arıkuşu (Claude ekledi) — 2026-12-21
 - [ ] Kelaynak (Claude ekledi)
 
 ## Yapılanlar
