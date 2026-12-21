@@ -120,7 +120,7 @@ En üstteki boş kutu sıradaki belgeseldir. Kullanıcı istediği zaman ekleyeb
 - [x] Puma (Claude ekledi) — 2026-12-21
 - [x] Albatros (Claude ekledi) — 2026-12-21
 - [x] Vaşak (Claude ekledi) — 2026-12-21
-- [ ] Ceylan (Claude ekledi)
+- [x] Ceylan (Claude ekledi) — 2026-12-21
 - [ ] Kangal köpeği (Claude ekledi)
 - [ ] Su samuru (Claude ekledi)
 - [ ] Yalıçapkını (Claude ekledi)
