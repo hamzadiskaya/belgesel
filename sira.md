@@ -82,6 +82,12 @@ En üstteki boş kutu sıradaki belgeseldir. Kullanıcı istediği zaman ekleyeb
 - [x] Tukan (Claude ekledi) — 2026-12-21
 - [ ] Keçi (Claude ekledi)
 - [ ] Kuğu (Claude ekledi)
+- [ ] Rakun (Claude ekledi)
+- [ ] Tavus kuşu (Claude ekledi)
+- [ ] Alpaka (Claude ekledi)
+- [ ] Sırtlan (Claude ekledi)
+- [ ] Jaguar (Claude ekledi)
+- [ ] Hamster (Claude ekledi)
 
 ## Yapılanlar
 - [x] Gümüş böceği, Flamingo, Deniz samuru, Ornitorenk, Deniz kaplumbağası, İmparator penguen, Dev panda (2026-11-29)
