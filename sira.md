@@ -99,10 +99,13 @@ En üstteki boş kutu sıradaki belgeseldir. Kullanıcı istediği zaman ekleyeb
 - [x] Peygamber devesi (Claude ekledi) — 2026-12-21
 - [x] Leopar (Claude ekledi) — 2026-12-21
 - [ ] Japon balığı (Claude ekledi)
-- [ ] Yaban domuzu (Claude ekledi)
+- [x] Yaban domuzu (Claude ekledi) — 2026-12-21
 - [ ] Kutup tilkisi (Claude ekledi)
 - [ ] Güvercin (Claude ekledi)
 - [ ] Mürekkep balığı (Claude ekledi)
+- [ ] Kapibara (Claude ekledi)
+- [ ] Deniz ineği (Claude ekledi)
+- [ ] Ağaçkakan (Claude ekledi)
 
 ## Yapılanlar
 - [x] Gümüş böceği, Flamingo, Deniz samuru, Ornitorenk, Deniz kaplumbağası, İmparator penguen, Dev panda (2026-11-29)
