@@ -91,7 +91,7 @@ En üstteki boş kutu sıradaki belgeseldir. Kullanıcı istediği zaman ekleyeb
 - [x] Koyun (Claude ekledi) — 2026-12-21
 - [x] Eşek (Claude ekledi) — 2026-12-21
 - [x] Kara kaplumbağası (Claude ekledi) — 2026-12-21
-- [ ] Gekko (Claude ekledi)
+- [x] Gekko (Claude ekledi) — 2026-12-21
 - [ ] Bizon (Claude ekledi)
 - [ ] Saksağan (Claude ekledi)
 - [ ] Ren geyiği (Claude ekledi)
