@@ -125,6 +125,6 @@ En üstteki boş kutu sıradaki belgeseldir. Kullanıcı istediği zaman ekleyeb
 - [x] Su samuru (Claude ekledi) — 2026-12-21
 - [x] Yalıçapkını (Claude ekledi) — 2026-12-21
 - [x] Ateş semenderi (Claude ekledi) — 2026-12-21
-- [ ] Turna (Claude ekledi)
+- [x] Turna (Claude ekledi) — 2026-12-21
 - [ ] Kokarca (Claude ekledi)
 - [ ] Tazmanya canavarı (Claude ekledi)
