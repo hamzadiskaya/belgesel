@@ -90,7 +90,7 @@ En üstteki boş kutu sıradaki belgeseldir. Kullanıcı istediği zaman ekleyeb
 - [x] Hamster (Claude ekledi) — 2026-12-21
 - [x] Koyun (Claude ekledi) — 2026-12-21
 - [x] Eşek (Claude ekledi) — 2026-12-21
-- [ ] Kara kaplumbağası (Claude ekledi)
+- [x] Kara kaplumbağası (Claude ekledi) — 2026-12-21
 - [ ] Gekko (Claude ekledi)
 - [ ] Bizon (Claude ekledi)
 - [ ] Saksağan (Claude ekledi)
