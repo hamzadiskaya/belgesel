@@ -89,7 +89,7 @@ En üstteki boş kutu sıradaki belgeseldir. Kullanıcı istediği zaman ekleyeb
 - [x] Jaguar (Claude ekledi) — 2026-12-21
 - [x] Hamster (Claude ekledi) — 2026-12-21
 - [x] Koyun (Claude ekledi) — 2026-12-21
-- [ ] Eşek (Claude ekledi)
+- [x] Eşek (Claude ekledi) — 2026-12-21
 - [ ] Kara kaplumbağası (Claude ekledi)
 - [ ] Gekko (Claude ekledi)
 - [ ] Bizon (Claude ekledi)
