@@ -119,6 +119,9 @@ En üstteki boş kutu sıradaki belgeseldir. Kullanıcı istediği zaman ekleyeb
 - [x] Mirket (Claude ekledi) — 2026-12-21
 - [x] Puma (Claude ekledi) — 2026-12-21
 - [x] Albatros (Claude ekledi) — 2026-12-21
-- [ ] Vaşak (Claude ekledi)
+- [x] Vaşak (Claude ekledi) — 2026-12-21
 - [ ] Ceylan (Claude ekledi)
 - [ ] Kangal köpeği (Claude ekledi)
+- [ ] Su samuru (Claude ekledi)
+- [ ] Yalıçapkını (Claude ekledi)
+- [ ] Ateş semenderi (Claude ekledi)
