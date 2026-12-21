@@ -74,7 +74,7 @@ En üstteki boş kutu sıradaki belgeseldir. Kullanıcı istediği zaman ekleyeb
 - [x] Şempanze (Hamza istedi 40) — 2026-12-21
 - [x] Kirpi balığı (Hamza istedi 40) — 2026-12-21
 - [x] Kar leoparı (Hamza istedi 40) — 2026-12-21
-- [ ] Narval (Claude ekledi, sıra boşalınca)
+- [x] Narval (Claude ekledi, sıra boşalınca) — 2026-12-21
 - [ ] Kivi (Claude ekledi)
 - [ ] Vatoz (Claude ekledi)
 - [ ] Ördek (Claude ekledi)
