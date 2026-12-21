@@ -116,6 +116,9 @@ En üstteki boş kutu sıradaki belgeseldir. Kullanıcı istediği zaman ekleyeb
 ## Yapılanlar
 - [x] Gümüş böceği, Flamingo, Deniz samuru, Ornitorenk, Deniz kaplumbağası, İmparator penguen, Dev panda (2026-11-29)
 - [x] Kedi (2026-11-28)
-- [ ] Mirket (Claude ekledi)
+- [x] Mirket (Claude ekledi) — 2026-12-21
 - [ ] Puma (Claude ekledi)
 - [ ] Albatros (Claude ekledi)
+- [ ] Vaşak (Claude ekledi)
+- [ ] Ceylan (Claude ekledi)
+- [ ] Kangal köpeği (Claude ekledi)
