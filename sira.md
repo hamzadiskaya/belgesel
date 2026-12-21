@@ -101,7 +101,7 @@ En üstteki boş kutu sıradaki belgeseldir. Kullanıcı istediği zaman ekleyeb
 - [x] Japon balığı (Claude ekledi) — 2026-12-21
 - [x] Yaban domuzu (Claude ekledi) — 2026-12-21
 - [x] Kutup tilkisi (Claude ekledi) — 2026-12-21
-- [ ] Güvercin (Claude ekledi)
+- [x] Güvercin (Claude ekledi) — 2026-12-21
 - [ ] Mürekkep balığı (Claude ekledi)
 - [ ] Kapibara (Claude ekledi)
 - [ ] Deniz ineği (Claude ekledi)
