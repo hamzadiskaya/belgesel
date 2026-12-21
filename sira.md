@@ -94,12 +94,15 @@ En üstteki boş kutu sıradaki belgeseldir. Kullanıcı istediği zaman ekleyeb
 - [x] Gekko (Claude ekledi) — 2026-12-21
 - [x] Bizon (Claude ekledi) — 2026-12-21
 - [x] Saksağan (Claude ekledi) — 2026-12-21
-- [ ] Ren geyiği (Claude ekledi)
+- [x] Ren geyiği (Claude ekledi) — 2026-12-21
 - [ ] Muhabbet kuşu (Claude ekledi)
 - [ ] Peygamber devesi (Claude ekledi)
 - [ ] Leopar (Claude ekledi)
 - [ ] Japon balığı (Claude ekledi)
 - [ ] Yaban domuzu (Claude ekledi)
+- [ ] Kutup tilkisi (Claude ekledi)
+- [ ] Güvercin (Claude ekledi)
+- [ ] Mürekkep balığı (Claude ekledi)
 
 ## Yapılanlar
 - [x] Gümüş böceği, Flamingo, Deniz samuru, Ornitorenk, Deniz kaplumbağası, İmparator penguen, Dev panda (2026-11-29)
